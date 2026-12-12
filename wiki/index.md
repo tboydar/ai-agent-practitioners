@@ -13,6 +13,7 @@
 | No individual credit? 找不到個人署名？ | [Skills · 技能](skills/by-name/README.md) · [Collections · 技能集](skills/README.md) · [Plugins · 外掛](plugins/README.md) |
 | Who wrote the article and who made the skill? 撰文者就是技能作者嗎？ | [Skill Creator case study · 署名與評估練習](topics/skill-creator.md) |
 | Where is the evidence? 如何查證？ | [Attribution · 署名原則](topics/attribution.md) · [Sources · 來源](../raw/README.md) · [Log · 日誌](../log.md) |
+| How do I update the wiki? 如何更新？ | [Maintenance prompts](../prompts/maintain.md) · [維護提示詞](../prompts/maintain.zh-TW.md) |
 
 ### Ask an agent · 交給代理查詢
 

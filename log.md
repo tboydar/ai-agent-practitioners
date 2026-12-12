@@ -22,3 +22,8 @@
   依公開署名建立 [483 篇雙語文章](wiki/topics/creators.md)，每篇比較兩項作品，附 Mermaid 圖解、對照練習及出處。可從[對話脈絡與跨工作階段記憶](wiki/people/mert-koseoglu/comparison.md)看如何依任務選擇工具。
 - Added checks for article coverage and bilingual task labels. Updated the description of `Pluviobyte/rnskill` to cover video production and software handoffs.<br>
   新增人物文章完整性和雙語任務標籤檢查。補充 `Pluviobyte/rnskill` 在影片製作與軟體開發的交接用途。
+
+## 2026-12-13 · Maintenance prompts / 維護提示詞
+
+- Added [copyable prompts](prompts/maintain.md) for refreshing both rankings, auditing sources, editing a single profile and submitting changes for review.<br>
+  新增[可直接複製的提示詞](prompts/maintain.zh-TW.md)，支援雙榜更新、唯讀查核、單一人物更新與開 PR 送審。
