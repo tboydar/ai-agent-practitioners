@@ -75,7 +75,7 @@
 | [SpaceZephyr/creator-buddy](../skills/creator-buddy/README.md) | [creator-buddy](../skills/creator-buddy/README.md) | Repurpose a researched article into social cards · 把有資料佐證的文章改製成社群圖卡 |
 | [NeoLabHQ/context-engineering-kit](../skills/context-engineering-kit/README.md) | [context-engineering-kit](../skills/context-engineering-kit/README.md) | Evaluate how context changes affect agent performance · 評估上下文變化對代理表現的影響 |
 | [hanzohanzhe/Grandet](../skills/grandet/README.md) | [Grandet](../skills/grandet/README.md) | Compare API prices for the same model · 比較不同供應商對同一模型的 API 報價 |
-| [Pluviobyte/rnskill](../people/雪踏乌云/README.md) | [雪踏乌云](../people/雪踏乌云/README.md) | Prepare a development handoff between coding sessions · 整理兩次開發工作之間的交接資料 |
+| [Pluviobyte/rnskill](../people/雪踏乌云/README.md) | [雪踏乌云](../people/雪踏乌云/README.md) | Coordinate handoffs across video production and development sessions · 整理影音製作與程式開發的交接資料 |
 | [callstackincubator/agent-skills](../skills/agent-skills-callstackincubator/README.md) | [agent-skills](../skills/agent-skills-callstackincubator/README.md) | Plan a React Native app upgrade · 規劃 React Native 應用程式升級 |
 | [JuneYaooo/gpt-image2-ppt-skills](../skills/gpt-image2-ppt-skills/README.md) | [gpt-image2-ppt-skills](../skills/gpt-image2-ppt-skills/README.md) | Design a deck from a licensed visual reference · 參考已授權的視覺範本設計簡報 |
 | [GanyuanRan/Aegis](../people/ganyuan-ran/README.md) | [Ganyuan Ran](../people/ganyuan-ran/README.md) | Connect each planned change to verification evidence · 為每項預計變更列出對應的驗證依據 |

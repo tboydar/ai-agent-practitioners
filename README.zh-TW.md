@@ -6,6 +6,16 @@
 
 **483 位人物與公開筆名** · **700 個技能專案** · **341 個外掛** · **27 種代理**
 
+## 比較兩種做法
+
+從[全部 483 篇創作者文章](wiki/topics/creators.md)挑一篇開始。每篇從公開作品介紹創作者，並選另一位創作者的相關作品對照，附上 Mermaid 選擇圖、兩個實作練習和原始來源。
+
+| 你碰到的問題 | 閱讀比較 |
+| --- | --- |
+| 團隊對「封存」的定義有共識嗎？怎麼把共識寫成可驗證的修改步驟？ | [Matt Pocock 與 Jesse Vincent](wiki/people/matt-pocock/comparison.md) |
+| 你要找的是今天建置紀錄裡的某一行，還是昨天對話中的決策理由？ | [Mert Köseoğlu 與 Alex Newman](wiki/people/mert-koseoglu/comparison.md) |
+| 畫面看起來很擠，是間距不一致，還是太多按鈕在搶注意力？ | [s13k 與 Edison Li](wiki/people/s13k/comparison.md) |
+
 ## 從任務開始
 
 | 想做的事 | 先讀誰 | 值得看的做法 |

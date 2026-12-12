@@ -6,6 +6,16 @@ Who built the skill? What did they use it for? Follow a creator across tools, lo
 
 **483 people and public aliases** · **700 skill projects** · **341 plugins** · **27 agents**
 
+## Compare two approaches
+
+Browse [all 483 creator articles](wiki/topics/creators.md). Each introduces a creator through a published project, compares it with a related work and includes a Mermaid decision diagram, two exercises and sources.
+
+| Question | Read the comparison |
+| --- | --- |
+| Does the team agree on what “archive” means? What would make the change testable? | [Matt Pocock and Jesse Vincent](wiki/people/matt-pocock/comparison.md) |
+| Are you looking for a line in today’s build log or a decision from yesterday’s conversation? | [Mert Köseoğlu and Alex Newman](wiki/people/mert-koseoglu/comparison.md) |
+| Does a screen feel crowded because the spacing varies or because too many buttons compete for attention? | [s13k and Edison Li](wiki/people/s13k/comparison.md) |
+
 ## Start with a task
 
 | What you want to do | Start here | Look for |

@@ -14,7 +14,9 @@ To suggest a correction, open a GitHub issue or pull request with the full repos
    將公開署名填入 `people`，未確認時留空陣列。在 `credit` 說明貢獻範圍，確認雙語傳達同一組事實。
 3. For an exercise, include an input, a concrete action and an observable outcome. For a personal-use claim, include the speaker’s public account in `practice_url`.<br>
    實作練習要交代輸入、具體動作和可驗收的結果。描述作者實際用法時，在 `practice_url` 附上本人的公開分享。
-4. Rebuild, review the diff and append a dated note to [log.md](log.md).<br>
+4. When adding or renaming a person, update [the article records](wiki/portraits.jsonl) and any references in `peer`. Choose a related task and explain a concrete choice. Check the two branches in the rendered Mermaid diagram.<br>
+   新增人物或更正姓名時，請更新[文章資料](wiki/portraits.jsonl)及 `peer` 引用。選擇相關任務，寫清楚讀者該如何取捨，並確認 Mermaid 圖的兩個分支呈現正確。
+5. Rebuild, review the diff and append a dated note to [log.md](log.md).<br>
    重建頁面、檢查差異，並在日誌末尾記下日期與變更。
 
 ```sh

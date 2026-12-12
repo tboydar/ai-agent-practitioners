@@ -26,10 +26,10 @@ def require(condition, message):
         raise SystemExit(message)
 
 
-def records(path):
+def records(path, key="repo"):
     rows = [json.loads(s) for s in Path(path).read_text(encoding="utf-8").splitlines()]
-    keyed = {x["repo"]: x for x in rows}
-    require(len(rows) == len(keyed), f"Duplicate repository in {path}")
+    keyed = {x[key]: x for x in rows}
+    require(len(rows) == len(keyed), f"Duplicate {key} in {path}")
     return keyed
 
 
@@ -58,7 +58,10 @@ def paired(pair):
 def add(path, title, body):
     require(path not in pages, "Page collision at " + path)
     nav = link("Home · 首頁", "README.md", path) + " / " + link("Wiki · 索引", "wiki/index.md", path)
-    pages[path] = f"{MARK}\n\n{nav}\n\n# {title}\n\n{body.strip()}\n"
+    mark = MARK
+    if path.startswith("wiki/people/") or path == "wiki/topics/creators.md":
+        mark += "\n<!-- Creator articles and introductions come from wiki/portraits.jsonl -->"
+    pages[path] = f"{mark}\n\n{nav}\n\n# {title}\n\n{body.strip()}\n"
 
 
 def table(headers, rows):
@@ -175,7 +178,7 @@ def references(repo, path):
     return " · ".join(links) + state(repo)
 
 
-def evidence(repo, path):
+def evidence(repo, path, *, exclude=()):
     item = wiki[repo]
     sha = github[repo]["commit"]
     if not sha:
@@ -183,8 +186,8 @@ def evidence(repo, path):
     file = item.get("file")
     url = "https://github.com/" + repo
     proof = item.get("source") or (f"{url}/blob/{sha}/{file}" if file else f"{url}/tree/{sha}")
-    sources = [f"[{file or 'Source · 出處'}]({proof})"]
-    if item.get("secondary"):
+    sources = [] if proof in exclude else [f"[{file or 'Source · 出處'}]({proof})"]
+    if item.get("secondary") and item["secondary"] not in exclude:
         sources.append("[Additional evidence · 補充證據](" + item["secondary"] + ")")
     if item.get("origin"):
         sources.append("[First commit · 初版提交](" + item["origin"] + ")")
@@ -240,12 +243,128 @@ def entry(repo, path):
     return "\n\n".join(body)
 
 
-def profiles():
+def story_path(name):
+    return f"wiki/people/{slug(name)}/comparison.md"
+
+
+def load_stories():
+    stories = records("wiki/portraits.jsonl", key="name")
+    require(stories.keys() == people.keys(),
+            f"Portrait coverage mismatch: {stories.keys() ^ people.keys()}")
+    for name, story in stories.items():
+        peer = story["peer"]
+        require(peer in people and set(people[name]).isdisjoint(people[peer]),
+                f"Select a different project for {name} and {peer}")
+        require(story["repo"] in people[name], f"Uncredited project for {name}")
+        project = github[story["repo"]]
+        require(project["commit"] and ("README.md" in project["files"] or story.get("source_file")),
+                f"Missing pinned project overview for {name}")
+        for field in ("intro", "comparison", "trial", "cue"):
+            pair = story[field]
+            require(isinstance(pair, list) and len(pair) == 2 and
+                    all(isinstance(s, str) and s.strip() and not re.search(r"[\n\r|]", s) for s in pair)
+                    and re.search("[A-Za-z]", pair[0]) and re.search("[一-鿿]", pair[1]),
+                    f"Invalid bilingual {field} for {name}")
+        require(all(name in s for s in story["intro"]), f"Check byline for {name}")
+        require(all(a != b for a, b in zip(story["cue"], stories[peer]["cue"])),
+                f"Indistinguishable choices for {name}")
+        for label in [name, *story["cue"]]:
+            require(not re.search(r'[<>"#&{}`\\]', label), f"Unsafe diagram label: {label}")
+    return stories
+
+
+def decision_diagram(left, right):
+    lines = ["```mermaid", "flowchart TD", '    Q["What do you need?<br/>你想做什麼？"]']
+    for branch, item in (("A", left), ("B", right)):
+        english, zh = item["cue"]
+        lines.append(f'    Q --> {branch}["{english}<br/>{zh}"]')
+        lines.append(f'    {branch} --> {branch}1["{item["name"]}"]')
+    return "\n".join([*lines, "```"])
+
+
+def speaker_account(item):
+    info = wiki[item["repo"]]
+    if info.get("speaker", info["people"][0]) == item["name"]:
+        return info.get("practice_url")
+
+
+def story_intro(item, path):
+    repo = item["repo"]
+    info = wiki[repo]
+    listing = references(repo, path)
+    if info.get("notice"):
+        listing += " · " + paired(info["notice"])
+    parts = [listing, *item["intro"]]
+    if info.get("tools"):
+        parts.append("**Tools & skills · 工具與技能**　" + info["tools"])
+    if speaker_account(item):
+        parts.extend(["**In their own account · 作者自述**", *info["practice"]])
+    return parts
+
+
+def story_sources(item, path):
+    repo = item["repo"]
+    rev = github[repo]["commit"]
+    file = item.get("source_file", "README.md")
+    source = f"https://github.com/{repo}/blob/{rev}/{file}"
+    info = wiki[repo]
+    practice = speaker_account(item)
+    label = repo + (" · First-person account · 作者自述" if source == practice else "")
+    parts = [f"- **{item['name']}**", f"[{label}]({source})"]
+    credit = evidence(repo, path, exclude=(source, practice))
+    if credit:
+        parts.append(credit)
+    if practice and practice != source:
+        parts.append(f"[First-person account · 作者自述]({practice})")
+    line = " · ".join(parts)
+    if info.get("credit"):
+        line += "<br>\n  " + "<br>\n  ".join(info["credit"])
+    elif len(info["people"]) > 1:
+        line += "<br>\n  Project credits · 專案署名　" + who(repo, path)
+    return line
+
+
+def comparisons(stories):
+    index = "wiki/topics/creators.md"
+    directory = []
+    for name in sorted(stories, key=str.casefold):
+        left = stories[name]
+        peer = left["peer"]
+        right = stories[peer]
+        path = story_path(name)
+        directory.append([link(name, path, index), paired(left["cue"]), peer, paired(right["cue"])])
+        links = [link("All comparisons · 比較文章總覽", index, path),
+                 link(name, person_path(name), path), link(peer, person_path(peer), path)]
+        parts = [" · ".join(links), f"## {left['repo']}", *story_intro(left, path),
+                 f"## Compared with {peer} · 與 {peer} 的作品比較",
+                 f"**{right['repo']}**", *story_intro(right, path),
+                 "### How to choose · 怎麼選", *left["comparison"], decision_diagram(left, right),
+                 "### Try it yourself · 對照練習"]
+        for item in (left, right):
+            parts.extend([f"**{item['name']} · {paired(item['cue'])}**", *item["trial"]])
+        parts.extend(["### Sources and credits · 來源與署名",
+                      "\n".join(story_sources(item, path) for item in (left, right)),
+                      "[Editorial exercises · 編輯設計的練習](../../topics/attribution.md) · " +
+                      link(f"Next · 延伸閱讀　{peer} × {right['peer']}", story_path(peer), path)])
+        add(path, f"{name} · {paired(left['cue'])}", "\n\n".join(parts))
+    intro = ("Choose a name to read a portrait, a comparison of two projects and a pair of practice tasks. "
+             "Each diagram maps a task to a creator. The exercises are suggestions for testing how each project fits your needs.\n\n"
+             "點選人名可閱讀人物介紹、兩項作品的比較與對照練習。圖中每條分支對應一項任務與一位創作者。"
+             "練習由編輯設計，尚未進行效能評比。\n\n"
+             "[People · 人物目錄](../people/README.md) · [Credits · 署名原則](attribution.md)")
+    add(index, f"Creator comparisons · 創作者比較 ({len(directory)})",
+        intro + "\n\n" + table(["Article · 文章", "Task · 任務", "Compare with · 比較對象",
+                               "Other task · 對照任務"], directory))
+
+
+def profiles(stories):
     for name, projects in people.items():
         path = person_path(name)
         group = link("People · 人物", "wiki/people/README.md", path)
         body = "\n\n---\n\n".join(entry(r, path) for r in projects)
-        add(path, name, group + "\n\n" + body)
+        story = stories[name]
+        comparison = link(f"Compare with {story['peer']} · 作品比較與圖解", story_path(name), path)
+        add(path, name, "\n\n".join([group + " · " + comparison, *story["intro"], body]))
     for repo, item in wiki.items():
         if item["people"]:
             continue
@@ -306,13 +425,15 @@ def names_index(unconfirmed=False):
     add(root, "Skill names · 技能名稱", intro + "\n\n" + table(["Range · 範圍", "Names · 名稱數"], groups))
 
 
-def catalog():
+def catalog(stories):
     path = "wiki/people/README.md"
     rows = []
     for n in sorted(people, key=str.casefold):
         projects = people[n]
-        rows.append([link(n, person_path(n), path), ", ".join(projects), paired(wiki[projects[0]]["task"])])
-    add(path, f"People · 人物 ({len(rows)})", table(["Name · 姓名", "Projects · 專案", "Example · 用途舉例"], rows))
+        rows.append([link(n, person_path(n), path), ", ".join(projects), paired(wiki[projects[0]]["task"]),
+                     link(stories[n]["peer"], story_path(n), path)])
+    add(path, f"People · 人物 ({len(rows)})", link("Read the comparisons · 閱讀比較文章", "wiki/topics/creators.md", path)
+        + "\n\n" + table(["Name · 姓名", "Projects · 專案", "Example · 用途舉例", "Compare with · 比較對象"], rows))
     for kind, title, dataset in [("skills", "Skills · 技能", skills), ("plugins", "Plugins · 外掛", plugins)]:
         rank_path = f"wiki/rankings/{kind}.md"
         unknown = f"wiki/{kind}/README.md"
@@ -408,6 +529,7 @@ def summaries():
         ("People and public aliases · 人物與公開筆名", len(people)),
         ("Skill projects by name · 依名稱收錄的技能專案", sum(not wiki[r]["people"] for r in skills)),
         ("Plugins by name · 依名稱收錄的外掛", sum(not wiki[r]["people"] for r in plugins)),
+        ("Creator comparisons · 創作者比較文章", len(people)),
         ("First-person accounts · 作者自述", len(entries)),
         ("Practice scenarios · 實作練習", sum("example" in x for x in wiki.values())),
         ("Agent labels · 代理標籤", len(agents)),
@@ -432,11 +554,13 @@ def main():
     args = parser.parse_args()
     load()
     route()
-    profiles()
+    stories = load_stories()
+    comparisons(stories)
+    profiles(stories)
     inventory_pages()
     names_index()
     names_index(unconfirmed=True)
-    catalog()
+    catalog(stories)
     summaries()
     for filename, text in pages.items():
         path = Path(filename)

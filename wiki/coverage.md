@@ -18,6 +18,7 @@ Skill snapshot · 技能快照 2026-12-11  /  Plugin snapshot · 外掛快照 20
 | People and public aliases · 人物與公開筆名 | 483 |
 | Skill projects by name · 依名稱收錄的技能專案 | 265 |
 | Plugins by name · 依名稱收錄的外掛 | 142 |
+| Creator comparisons · 創作者比較文章 | 483 |
 | First-person accounts · 作者自述 | 24 |
 | Practice scenarios · 實作練習 | 63 |
 | Agent labels · 代理標籤 | 27 |

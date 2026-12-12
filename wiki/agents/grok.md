@@ -62,7 +62,7 @@
 | [Besty0728/Unity-Skills](../people/betsy/README.md) | [Betsy](../people/betsy/README.md) | Automate repetitive scene edits in Unity · 自動執行 Unity 場景的重複編輯工作 |
 | [alexgaoth/awesome-reverse-engineered](../people/alex-gao/README.md) | [Alex Gao](../people/alex-gao/README.md) | Software analysis tool catalogue and references · 軟體分析工具目錄與參考資料 |
 | [hanzohanzhe/Grandet](../skills/grandet/README.md) | [Grandet](../skills/grandet/README.md) | Compare API prices for the same model · 比較不同供應商對同一模型的 API 報價 |
-| [Pluviobyte/rnskill](../people/雪踏乌云/README.md) | [雪踏乌云](../people/雪踏乌云/README.md) | Prepare a development handoff between coding sessions · 整理兩次開發工作之間的交接資料 |
+| [Pluviobyte/rnskill](../people/雪踏乌云/README.md) | [雪踏乌云](../people/雪踏乌云/README.md) | Coordinate handoffs across video production and development sessions · 整理影音製作與程式開發的交接資料 |
 | [devcelio/resume-template](../people/celio-b-junior/README.md) | [Celio B Junior](../people/celio-b-junior/README.md) | Tailor a LaTeX résumé to a job opening · 依職缺需求調整 LaTeX 履歷 |
 | [mrpaidsocial/arcads-claude-code-mrpaidsocial](../people/caleb-kruse/README.md) | [Caleb Kruse](../people/caleb-kruse/README.md) | Create matching ad images and videos in Arcads · 用 Arcads 製作相互搭配的廣告圖像與影片 |
 | [mohitagw15856/pm-claude-skills](../people/mohit-aggarwal/README.md) | [Mohit Aggarwal](../people/mohit-aggarwal/README.md) | Convert customer findings into a product update · 將客戶研究發現整理成產品進度報告 |

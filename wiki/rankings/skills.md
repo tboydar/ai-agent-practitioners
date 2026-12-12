@@ -409,7 +409,7 @@
 | 399 | [awesome-reverse-engineered](../people/alex-gao/README.md) | alexgaoth/awesome-reverse-engineered | [Alex Gao](../people/alex-gao/README.md) | Software analysis tool catalogue and references · 軟體分析工具目錄與參考資料 |
 | 400 | [Grandet](../skills/grandet/README.md) | hanzohanzhe/Grandet | — | Compare API prices for the same model · 比較不同供應商對同一模型的 API 報價 |
 | 401 | [cc-thinking-skills](../people/tj-boudreaux/README.md) | tjboudreaux/cc-thinking-skills | [TJ Boudreaux](../people/tj-boudreaux/README.md) | Compare decision options using several thinking frameworks · 用多種思考架構比較決策選項 |
-| 402 | [rnskill](../people/雪踏乌云/README.md) | Pluviobyte/rnskill | [雪踏乌云](../people/雪踏乌云/README.md) | Prepare a development handoff between coding sessions · 整理兩次開發工作之間的交接資料 |
+| 402 | [rnskill](../people/雪踏乌云/README.md) | Pluviobyte/rnskill | [雪踏乌云](../people/雪踏乌云/README.md) | Coordinate handoffs across video production and development sessions · 整理影音製作與程式開發的交接資料 |
 | 403 | [mex](../people/daksh-jaitly/README.md) | mex-memory/mex | [Daksh Jaitly](../people/daksh-jaitly/README.md) | Link project decisions to the relevant code · 將專案決策連結到相關程式碼 |
 | 404 | [resume-template](../people/celio-b-junior/README.md) | devcelio/resume-template | [Celio B Junior](../people/celio-b-junior/README.md) | Tailor a LaTeX résumé to a job opening · 依職缺需求調整 LaTeX 履歷 |
 | 405 | [zhengxi-views](../people/iiamyyy66/README.md) | lyra81604/zhengxi-views | [iiamyyy66](../people/iiamyyy66/README.md) | Trace a fund manager’s comments to published reports · 查找基金經理人觀點在公開報告中的原始出處 |

@@ -15,3 +15,10 @@
 
 - Added a [source comparison](wiki/topics/skill-creator.md) and a receipt exercise. Kept the existing project credits and ranking snapshots unchanged.<br>
   比對文章署名、市集負責人與技能定義，加入虛構收據的對照練習。沿用原有專案署名和榜單快照。
+
+## 2026-12-13 · Creator articles / 創作者介紹與比較
+
+- Published [483 bilingual articles](wiki/topics/creators.md), one for each public name. Each pairs two projects with a Mermaid diagram, exercises and sources. The [context and memory comparison](wiki/people/mert-koseoglu/comparison.md) shows how a task guides the choice.<br>
+  依公開署名建立 [483 篇雙語文章](wiki/topics/creators.md)，每篇比較兩項作品，附 Mermaid 圖解、對照練習及出處。可從[對話脈絡與跨工作階段記憶](wiki/people/mert-koseoglu/comparison.md)看如何依任務選擇工具。
+- Added checks for article coverage and bilingual task labels. Updated the description of `Pluviobyte/rnskill` to cover video production and software handoffs.<br>
+  新增人物文章完整性和雙語任務標籤檢查。補充 `Pluviobyte/rnskill` 在影片製作與軟體開發的交接用途。

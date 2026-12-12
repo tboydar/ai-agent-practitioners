@@ -399,7 +399,7 @@
 {"repo": "alexgaoth/awesome-reverse-engineered", "task": ["Software analysis tool catalogue and references", "軟體分析工具目錄與參考資料"], "people": ["Alex Gao"], "file": "LICENSE", "origin": "https://github.com/alexgaoth/awesome-reverse-engineered/commit/915383d750f43aa637a23a276e36aadfb3a8ddf5"}
 {"repo": "hanzohanzhe/Grandet", "task": ["Compare API prices for the same model", "比較不同供應商對同一模型的 API 報價"], "people": []}
 {"repo": "tjboudreaux/cc-thinking-skills", "task": ["Compare decision options using several thinking frameworks", "用多種思考架構比較決策選項"], "people": ["TJ Boudreaux"], "file": ".claude-plugin/plugin.json"}
-{"repo": "Pluviobyte/rnskill", "task": ["Prepare a development handoff between coding sessions", "整理兩次開發工作之間的交接資料"], "people": ["雪踏乌云"], "file": "README.md"}
+{"repo": "Pluviobyte/rnskill", "task": ["Coordinate handoffs across video production and development sessions", "整理影音製作與程式開發的交接資料"], "people": ["雪踏乌云"], "file": "README.md"}
 {"repo": "mex-memory/mex", "task": ["Link project decisions to the relevant code", "將專案決策連結到相關程式碼"], "people": ["Daksh Jaitly"], "file": "package.json"}
 {"repo": "devcelio/resume-template", "task": ["Tailor a LaTeX résumé to a job opening", "依職缺需求調整 LaTeX 履歷"], "people": ["Celio B Junior"], "file": ".claude-plugin/plugin.json"}
 {"repo": "lyra81604/zhengxi-views", "task": ["Trace a fund manager’s comments to published reports", "查找基金經理人觀點在公開報告中的原始出處"], "people": ["iiamyyy66"], "file": "LICENSE", "origin": "https://github.com/lyra81604/zhengxi-views/commit/b8cc174602b38f4ce3da115c1818acfd69ca2955"}

@@ -72,7 +72,7 @@
 | [Besty0728/Unity-Skills](../people/betsy/README.md) | [Betsy](../people/betsy/README.md) | Automate repetitive scene edits in Unity · 自動執行 Unity 場景的重複編輯工作 |
 | [hanzohanzhe/Grandet](../skills/grandet/README.md) | [Grandet](../skills/grandet/README.md) | Compare API prices for the same model · 比較不同供應商對同一模型的 API 報價 |
 | [tjboudreaux/cc-thinking-skills](../people/tj-boudreaux/README.md) | [TJ Boudreaux](../people/tj-boudreaux/README.md) | Compare decision options using several thinking frameworks · 用多種思考架構比較決策選項 |
-| [Pluviobyte/rnskill](../people/雪踏乌云/README.md) | [雪踏乌云](../people/雪踏乌云/README.md) | Prepare a development handoff between coding sessions · 整理兩次開發工作之間的交接資料 |
+| [Pluviobyte/rnskill](../people/雪踏乌云/README.md) | [雪踏乌云](../people/雪踏乌云/README.md) | Coordinate handoffs across video production and development sessions · 整理影音製作與程式開發的交接資料 |
 | [bubbuild/bub](../people/chojan-shang/README.md) | [Chojan Shang](../people/chojan-shang/README.md), [Frost Ming](../people/frost-ming/README.md), [Yihong](../people/yihong/README.md) | Extend a Python agent with custom tools · 為 Python 代理加入自訂工具 |
 | [feiskyer/claude-code-settings](../people/pengfei-ni/README.md) | [Pengfei Ni](../people/pengfei-ni/README.md) | Package a design review for agent handoff · 把設計審查整理成可交給代理的工作 |
 | [mohitagw15856/pm-claude-skills](../people/mohit-aggarwal/README.md) | [Mohit Aggarwal](../people/mohit-aggarwal/README.md) | Convert customer findings into a product update · 將客戶研究發現整理成產品進度報告 |
