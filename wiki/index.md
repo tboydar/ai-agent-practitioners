@@ -1,0 +1,21 @@
+# AI Agent Practitioners · AI 代理實戰人物誌
+
+[English](../README.md) · [繁體中文（台灣）](../README.zh-TW.md) · [Coverage · 收錄統計](coverage.md)
+
+| Question · 想查什麼 | Start here · 入口 |
+| --- | --- |
+| Who built it? 誰創作的？ | [People · 人物](people/README.md) · [First-person accounts · 作者自述](field-notes.md) |
+| What could I try? 可以怎麼用？ | [Exercises · 練習](examples.md) · [Workflow comparison · 工作流程比較](topics/workflows.md) |
+| Which agent? 使用哪個代理？ | [Agent directory · 代理目錄](agents/README.md) |
+| Which skill? 技能叫什麼？ | [Skill names · 技能名稱](names/README.md) · [Ranked collections · 專案排名](rankings/skills.md) |
+| Which plugin? 外掛叫什麼？ | [Plugin IDs · 外掛排名](rankings/plugins.md) |
+| No individual credit? 找不到個人署名？ | [Skills · 技能](skills/by-name/README.md) · [Collections · 技能集](skills/README.md) · [Plugins · 外掛](plugins/README.md) |
+| Where is the evidence? 如何查證？ | [Attribution · 署名原則](topics/attribution.md) · [Sources · 來源](../raw/README.md) · [Log · 日誌](../log.md) |
+
+### Ask an agent · 交給代理查詢
+
+> Compare the approaches of Matt Pocock and Jesse Vincent for a change to CSV export. Cite their project pages and original sources. Separate creator statements from the wiki’s examples.
+
+> 比較 Matt Pocock 和 Jesse Vincent 處理 CSV 匯出需求的做法。附上人物頁與原始來源，分清楚作者自述和 Wiki 設計的練習。
+
+[Maintenance schema · 維護規格](../AGENTS.md) · [Contribute · 參與編輯](../CONTRIBUTING.md)

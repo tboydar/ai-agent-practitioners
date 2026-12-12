@@ -1,0 +1,43 @@
+# AI Agent Practitioners
+
+**[繁體中文（台灣）](README.zh-TW.md)** · [Wiki](wiki/index.md) · [People](wiki/people/README.md) · [Agents](wiki/agents/README.md) · [Practice](wiki/examples.md)
+
+Who built the skill? What did they use it for? Follow a creator across tools, look up a plugin by name, or try a worked example with your own agent.
+
+**483 people and public aliases** · **700 skill projects** · **341 plugins** · **27 agents**
+
+## Start with a task
+
+| What you want to do | Start here | Look for |
+| --- | --- | --- |
+| Turn a fuzzy feature request into a test | [Matt Pocock](wiki/people/matt-pocock/README.md) | `grill-me` → `to-spec` → `tdd` |
+| Agree on a design before editing | [Jesse Vincent](wiki/people/jesse-vincent/README.md) | Superpowers, from brainstorming to a written plan |
+| Inspect a change in a running app | [Garry Tan](wiki/people/garry-tan/README.md) | gstack’s review and QA roles |
+| Investigate a long tool response | [Mert Köseoğlu](wiki/people/mert-koseoglu/README.md) | context-mode and SQLite full-text search |
+| Research what changed this month | [Matt Van Horn](wiki/people/matt-van-horn/README.md) | last30days and source comparison |
+| Explain a process visually | [Cathryn Lavery](wiki/people/cathryn-lavery/README.md) | From a diagram brief to SVG |
+| Present an illustrated article | [Jim Liu](wiki/people/jim-liu/README.md) · [歸藏](wiki/people/歸藏/README.md) | Article art and browser-based slides |
+
+Read a [side-by-side walkthrough](wiki/topics/workflows.md) or [look up a creator’s own account](wiki/field-notes.md). Each page pairs English with Traditional Chinese for Taiwan.
+
+## Browse the collection
+
+| Start from | Where to look |
+| --- | --- |
+| A person | [Creator directory](wiki/people/README.md), one folder per credited person or public alias |
+| A skill | [All skill names](wiki/names/README.md) · [Ranked repositories](wiki/rankings/skills.md) |
+| A plugin | [Plugin IDs and rank](wiki/rankings/plugins.md) |
+| No confirmed individual creator | [Skills by name](wiki/skills/by-name/README.md) · [Skill collections](wiki/skills/README.md) · [Plugins by name](wiki/plugins/README.md) |
+| An agent | [Claude Code](wiki/agents/claude-code.md) · [Codex](wiki/agents/codex.md) · [Cursor](wiki/agents/cursor.md) · [Copilot](wiki/agents/copilot.md) · [Gemini CLI](wiki/agents/gemini-cli.md) · [All agents](wiki/agents/README.md) |
+
+The **11 December 2026** snapshot combines [The Skill Leaderboard](https://www.skillleaderboard.com/) and [AI Plugin Rankings](https://github.com/thejesh23/ai-plugin-rankings/tree/c7fd149be7edf178b92bc41765178905cb91a77d). The [coverage report](wiki/coverage.md) separates projects, files, names and credits. Rankings and compatibility labels come from those sources. Check permissions and licensing before installing anything.
+
+A person can be credited for a collection that includes contributions by others. Each entry points to its evidence. The **Practice** sections are original exercises. The [attribution guide](wiki/topics/attribution.md) explains name collisions, adaptations and shared credits.
+
+## Maintain the wiki
+
+This repository follows [Andrej Karpathy’s LLM Wiki pattern](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f). It keeps [source records](raw/README.md), edited summaries, linked pages and a [change log](log.md) in Git. Open [AGENTS.md](AGENTS.md) for the schema or [CONTRIBUTING.md](CONTRIBUTING.md) to correct a credit.
+
+```sh
+python3 scripts/wiki.py --check
+```

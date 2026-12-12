@@ -1,0 +1,898 @@
+{"repo": "mattpocock/skills", "commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "obra/superpowers", "commit": "522986dabe61efd8bee711a6ffe30df679cf6195", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".codex-plugin/plugin.json", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "multica-ai/andrej-karpathy-skills", "commit": "2c606141936f1eeef17fa3043a72095b4765b9c2", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json"], "archived": false}
+{"repo": "DietrichGebert/ponytail", "commit": "4b36f09c2754e7663f93afe1ee8b79b684e59356", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "anthropics/skills", "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0", "files": ["README.md", ".claude-plugin/marketplace.json"], "archived": false}
+{"repo": "nextlevelbuilder/ui-ux-pro-max-skill", "commit": "d638695a5f42a9ccf347025b6703872183d86f1d", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "Graphify-Labs/graphify", "commit": "464e551a0dea57f821965c5b2085ab0aa99dfc53", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json", "pyproject.toml"], "archived": false}
+{"repo": "garrytan/gstack", "commit": "04fe900d96099ed9b5c499d22cf945ba72ff229b", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "Leonxlnx/taste-skill", "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "JuliusBrussee/caveman", "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".codex-plugin/plugin.json", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "pbakaus/impeccable", "commit": "d5d8b7526ed8818e8715ae446ed60dc3d949c900", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "addyosmani/agent-skills", "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "tt-a1i/archify", "commit": "e49d268e89f10970039b2e14975a2da39720fa73", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "heygen-com/hyperframes", "commit": "b221a4a7a73a32d8d6f6a6a1a28d05967656e76a", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".codex-plugin/plugin.json", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "Egonex-AI/Understand-Anything", "commit": "0d4ee57b5a517e674684ed7a14e027924878b1c2", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "career-ops-hq/career-ops", "commit": "3986e6ccd6982451b8f04f936e5b7b5bd02d8370", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "cloudflare/security-audit-skill", "commit": "b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "mvanhorn/last30days-skill", "commit": "3c8e96b510eff2d42de2b87468ea3210670a10b9", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json", "pyproject.toml"], "archived": false}
+{"repo": "cathrynlavery/diagram-design", "commit": "9584e10da966b7d30ccab60da14e852ffe00241a", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "ComposioHQ/awesome-claude-skills", "commit": "be2a406907dbc61b73e6827ded415c96139d13a2", "files": ["README.md"], "archived": false}
+{"repo": "blader/humanizer", "commit": "a32f24407364c74c812b43c15926d638bee1e072", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", "SKILL.md", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "Nutlope/hallmark", "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "ayghri/i-have-adhd", "commit": "658a9d0ff51e087300d864d8fa3569426337f997", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "coreyhaines31/marketingskills", "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "emilkowalski/skills", "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "Imbad0202/academic-research-skills", "commit": "945ab12a08a106dfe58a4233620371295ca59627", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "K-Dense-AI/scientific-agent-skills", "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368", "files": ["README.md", "pyproject.toml"], "archived": false}
+{"repo": "obsidianmd/obsidian-skills", "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "Yuan1z0825/nature-skills", "commit": "16c929d45e0f173009e6dc56c79e15058ce98060", "files": ["README.md", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "sickn33/agentic-awesome-skills", "commit": "7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "zhaoxuya520/reverse-skill", "commit": "b972ad0e90f26d8f044828f004da22a4a585da12", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "Donchitos/Claude-Code-Game-Studios", "commit": "abc0de79d6ceb0b5d7aa693945849b3937afbe6a", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "github/awesome-copilot", "commit": "661f6a79af554bc8dde726805b757a35b3a6224a", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "alchaincyf/nuwa-skill", "commit": "f6bd92f972c79cf40b967551170be16c8b2b0e51", "files": ["README.md", "package.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "virgiliojr94/book-to-skill", "commit": "9b81bceb3ea9637e1aaadc600957753a462c0054", "files": ["README.md", "SKILL.md", "pyproject.toml"], "archived": false}
+{"repo": "elementalsouls/Claude-BugHunter", "commit": "131310e46cb5bdf015adadbfbe8284db72ca84dd", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "mukul975/Anthropic-Cybersecurity-Skills", "commit": "87435c9b130524649ac81fbc06a886d074600ba5", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "vercel-labs/agent-skills", "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97", "files": ["README.md", "package.json"], "archived": false}
+{"repo": "AgriciDaniel/claude-seo", "commit": "b209a0976b2bf5b1363c537c2505a53c2680316f", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "alchaincyf/huashu-design", "commit": "43dc901889c24750a5661fd8defdd98695c57155", "files": ["README.md", "package.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "op7418/guizang-ppt-skill", "commit": "93d21bf4a73a851907a6eb00acbf30618236667a", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "wheresryan22/anatomy", "commit": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "alirezarezvani/claude-skills", "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json", "pyproject.toml"], "archived": false}
+{"repo": "openai/skills", "commit": "49f948faa9258a0c61caceaf225e179651397431", "files": ["README.md"], "archived": false}
+{"repo": "yikart/AiToEarn", "commit": "c794f67a98c0f3b89ac3376965d194150a0003d5", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "heydamir/unslop", "commit": "896748a3220f50b16070b065941d9abba9e9b4f3", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "phuryn/pm-skills", "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "earthtojake/text-to-cad", "commit": "644b13f8a41a7acc72084fa234176a861577904b", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".codex-plugin/plugin.json", ".cursor-plugin/plugin.json", "pyproject.toml"], "archived": false}
+{"repo": "OthmanAdi/planning-with-files", "commit": "0873f1d4c7d64894ecf8cccf1e62b37af69a689d", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "JimLiu/baoyu-skills", "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "lemomo-ai/lemo-opuscar", "commit": "439b98af08b04400f8fd8a8dd19cd773c0c96532", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "titanwings/distilly", "commit": "0afc45c29c360ba7bc8260f1bb0bf34e9155f4fa", "files": ["README.md", "package.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "Vincentwei1021/video-shotcraft", "commit": "904cc60a5948149c203b9368ac9e162433e880f4", "files": ["README.md", "package.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "google/skills", "commit": "28e9c53a55d63aba90db1b675ed06f24278a6455", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "op7418/Humanizer-zh", "commit": "f4518a8eab97b8bfebc66a89d34320a89bef6930", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "latent-spaces/brag", "commit": "06379432a9243c951dfcc051153be18d2d261044", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "KKKKhazix/khazix-skills", "commit": "d7d6b2b20e6372e9be012d57897b7113d49b4f96", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "wanshuiyin/Auto-claude-code-research-in-sleep", "commit": "ae2e4ae49d12ed8cce01f4927c43c7ade97271df", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "greensock/gsap-skills", "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "nexu-io/openmotion", "commit": "e71c2b6c21e99085bcd6e338b6f3af7a5b37a18c", "files": ["README.md", "package.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "muratcankoylan/Agent-Skills-for-Context-Engineering", "commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "janestreet/agent_skills", "commit": "45a7e47ad18b692e0df94df5619bc38b482f3d51", "files": ["README.md"], "archived": false}
+{"repo": "JuneYaooo/rea-video", "commit": "79840bd201216ffa040a9ac93d4eaf1a0cda0266", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json", "pyproject.toml"], "archived": false}
+{"repo": "google-labs-code/stitch-skills", "commit": "953d8f86cb1d19517afc93350e376b56778ee73e", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "composio-community/awesome-codex-skills", "commit": "0930e1373789d2eda449039f7ac154b33031de89", "files": ["README.md"], "archived": false}
+{"repo": "elayadesign/ai-design-skills", "commit": "456d9e0d3e2d84c748bb143c6ca3d90c45e16213", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "AgriciDaniel/claude-obsidian", "commit": "c4caf861f34bb53a6ee427b3722775e9a6122334", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "nidhinjs/prompt-master", "commit": "b9f82f6173b93bc6a2663c131262aa49150ca045", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "ConardLi/garden-skills", "commit": "9830193567905aa7102716c6b38c0702949c974d", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "erkamyaman/rust-anything", "commit": "6d41d65be6a8977829b41e23e8a70ad4aca7df54", "files": ["README.md", ".claude-plugin/marketplace.json"], "archived": false}
+{"repo": "Imbad0202/academic-research-skills-codex", "commit": "d300ddcccb3d0de6ea76c27b41b1c3da775e3d4b", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "Orchestra-Research/AI-Research-SKILLs", "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "HKUSTDial/Supervisor-Skills", "commit": "364d96236dab51eacbeb45bcfb56ebd7e3938d5c", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "genspark-ai/genoffice", "commit": "f444c55a2ca04a8581bf84645a9f95c64d1c65d3", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "handsomestWei/patent-disclosure-skill", "commit": "35af18deb96df8400281e161bdda060fa7b0da20", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "MiniMax-AI/skills", "commit": "02853d885acb1abc157477ce00c4d98a8ed14a71", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "jakubkrehel/skills", "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "kangarooking/cangjie-skill", "commit": "a28de55ba881b9928956a55048f743f7a9e3b23e", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "Jakeschincariol/instagram-agent-skill", "commit": "d03c56bb598be770c60b201f94237e5d1a4268a6", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "tw93/Kami", "commit": "e2e167c17a0646d49504cb030e044bc6cf659cb0", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "Jeffallan/claude-skills", "commit": "06f89ecb6b66044e720cc2d8c082546ee1c1e038", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "patch-gg/pixelfx", "commit": "5294518ce7c72e48b6100a744596e0acf57f2826", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "zubair-trabzada/geo-seo-claude", "commit": "989cae01e8ebbc42a9ec798eb9e7cb423f5ec89c", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "SnailSploit/Claude-Red", "commit": "6196ba7464662de34e8744d359f175d1a7bca530", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "Jakeschincariol/replica-skill", "commit": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills", "commit": "8a417253da24e8378b609f71fd68411e42d7da7f", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "chuspeeism/dashi-ppt-skill", "commit": "d2b75389ca056a3a8fb5b997b79a098acce0c189", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "mjmirza/app-store-compliance", "commit": "ad37ccff08d6aeb3d0eb7eeb8ab4e8145412eade", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "Jakeschincariol/day-trader-skill", "commit": "3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "AgriciDaniel/claude-ads", "commit": "660b53340df3a0fb58347d3b4ea5bd4feff3145b", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "nicobailon/visual-explainer", "commit": "916b21212eac7ed002d00ef5dd12695099775521", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "huggingface/skills", "commit": "b6c2970abe68217cdca8236c92c1cb82cbb1b0c7", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "slavingia/skills", "commit": "eb9f57fba03ddb0382ed3bfe6654d3d7df128c70", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json"], "archived": false}
+{"repo": "Agents365-ai/drawio-skill", "commit": "69013785844297f4604f77e2381026702688ea1c", "files": ["README.md", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "miqdadbadjuber/anti-slop", "commit": "aff9f88931fd0b168d4d350e6a94c17cd9682c7e", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".codex-plugin/plugin.json", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "kaomei/stickman-video-director", "commit": "638c095e301c4836c9d498816b77746dee65510e", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "RinDig/icm-architect", "commit": "8bc2f5610d3843b3ffa31a142effe6b6337fef3c", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "android/skills", "commit": "3b5552aefa4cdf0fe5996a002ff4dea7f0e14fe9", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "alchaincyf/zhangxuefeng-skill", "commit": "38bbd944e2ecbd7ec0232a7448fcb27ab4710da0", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "tradermonty/claude-trading-skills", "commit": "e7ef57c9f1a2e1fe252db2199de94f43701fcfee", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "tigerless-labs/autoharness", "commit": "9e75f5643d185b31cd31bf491b8c043371f23f51", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "anbeime/skill", "commit": "a3aa3a79027364541a84e13d876d52bf0887761d", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "rehan-remade/universal-modder", "commit": "a34eae75732d7fd5e7810abde188063e72829525", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json", ".cursor-plugin/plugin.json", "pyproject.toml"], "archived": false}
+{"repo": "MengTo/Skills", "commit": "cca600cf28d1787f155074d1e623317a72bfe113", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "Jakeschincariol/youtube-agent-skill", "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "eze-is/web-access", "commit": "d173a75978ceb2c63fa0b27f7408cd2bf7fe4310", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "SKILL.md"], "archived": false}
+{"repo": "lewislulu/html-ppt-skill", "commit": "fd1629067909ff55b36b905476de4e5f26062a1f", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "zenstory-ai/oh-story-claudecode", "commit": "305561ae8650007a51c39936c8a0fcd731111504", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "Ryze-AI-Adgent/marketing-engineering-skills", "commit": "07b47516f77d92e174a1069629e15297bdb07b58", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json"], "archived": false}
+{"repo": "ScrapeCreators/social-media-research-skills", "commit": "20905eda7cf7f77c806479e74f0cc7f98be41258", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "remotion-dev/skills", "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd", "files": ["README.md", "package.json"], "archived": false}
+{"repo": "kaankiziltug/logo-design-skill", "commit": "9e92d677c1c4b971c13f492d62d81a3de7d27442", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "mvschwarz/openrig", "commit": "ced62bde3bd65d47eb0cedee15985f850107d9a6", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "Master-cai/Research-Paper-Writing-Skills", "commit": "77e7c2c1ba06f7d71844873147665437a03aac1b", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "SimoneAvogadro/android-reverse-engineering-skill", "commit": "c3ab8ffdfd680a01f2ca871d0e7d3cac56bfad99", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "trailofbits/skills", "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "NomaDamas/k-skill", "commit": "4e3bb066c8bce18d88e414d8606b8b24077e172d", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "JetBrains/thinkrail", "commit": "d778a71661c2d412716a33dbfb1e01b2d301e55b", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "alchaincyf/huashu-art-motion", "commit": "ca7faa69ef7fd4e811a097ed4363d04810767157", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "ningzimu/codex-ppt-skill", "commit": "781c3cc1a29fe91bda3392b684d104a13342dace", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "op7418/guizang-social-card-skill", "commit": "64d02d435fb092d3b403455a875e842fc8f29b8b", "files": ["README.md", "package.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "Oldcircle/geo-sleuth", "commit": "4f62919e0df45241148ccdd681bf51521a644534", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "deanpeters/Product-Manager-Skills", "commit": "222e27f4101d38146583874a92720593679dd809", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "Adkid-Zephyr/anti-defensive-writing-Skill", "commit": "e65bd9d8bf8ed8b9af809e5aff8237d76370876d", "files": ["README.md", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "lijigang/ljg-skills", "commit": "76b5fb9b657f420287a421737a3a9778c9e53379", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "PleasePrompto/notebooklm-skill", "commit": "c80722d3f27d65e06b6579add201bf69b99101d0", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": true}
+{"repo": "wbh604/UZI-Skill", "commit": "0be0f05a58a6940547c6cfef44f55bd1794ba919", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", "SKILL.md", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "gepa-ai/gepa", "commit": "a1c0d0339aaac1b547448c3b7f0aa7eab63ecc47", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "Cocoon-AI/architecture-diagram-generator", "commit": "4b9087d55268c79a935105439dbcd37b630fc3f3", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "tw93/Waza", "commit": "2f8342772cb4bd42625604e75f04d26f94c973d1", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "dickwu/apple-design-skill", "commit": "244c4464ceac61de5aedbf5e406fe4734bade999", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "eternityspring/shuohao-skills", "commit": "53a3cc91143840576ce23df4343dd053ca95321a", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "htdt/godogen", "commit": "07eaa1d11e82dc15bfdee1fcda994ec09cb6d965", "files": ["README.md"], "archived": false}
+{"repo": "AIScientists-Dev/academic-humanizer", "commit": "4055cde3ef36c60e2deffde5eb73a50bc0d27c64", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "WorldFlowAI/everything-claude-code", "commit": "432485ba6b92c14fb357276a98957f348bcff9ee", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json"], "archived": false}
+{"repo": "danyuchn/asd-ste100-skill", "commit": "c5026c9e262e62bf8c500a46a195a92b2469765f", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "internet-court/internet-court-skill", "commit": "c8f47d490285843ffd0e2c6faedca9236e04c42d", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "alchaincyf/darwin-skill", "commit": "92669bde044441ad025b7ea223ae5523b84642b9", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "EL4CTEO/fast-anything", "commit": "b72f9e1af7571d3150bc01cde26d8c3db23b021e", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "larashero3-dotcom/lieflat-charts", "commit": "4b4e75bde11cbef44263de769f3705db54bbb277", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "epoko77-ai/im-not-ai", "commit": "06e8c3d63007343b04bc2640420b551dce3d27c0", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "anysearch-ai/anysearch-skill", "commit": "90fc1b192892ce90af86ba1b88b13e931794af6c", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "Hisn00w/ASu-skills", "commit": "5af1d1ba0173c627ceeb09e2fb3ea706f13a5752", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "uditgoenka/autoresearch", "commit": "3b18f5e030bb55a46ba4bab3b397e2bf49465cb0", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "QingYunA/answer-me-with-html", "commit": "735ae1ae60beef1b8d148855d6c655fe75752293", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "s1dashu/ip-as-logo-skill", "commit": "6e808f31f30f6a358ccacc85cc145573de3f74a2", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "backnotprop/pstack", "commit": "94ebba6275c36a116d99b2057deb94ae8123bcd4", "files": ["README.md", "LICENSE", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "arjun988/blender-skills", "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "SawyerHood/dev-browser", "commit": "520ba5cb4fa2856a501376cd8a62fe54a6576549", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "mromidev/claude-animated-shorts", "commit": "e3b817b6afc6cd413466d43f11ba31209e034bbf", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "twostraws/SwiftUI-Agent-Skill", "commit": "f2920b63995263f57b3e198674e89a602efba6d2", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "0x0funky/agent-sprite-forge", "commit": "7c9266a681eb78b0061fe3a497274b4576acf71a", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "wiltodelta/remove-ai-watermarks", "commit": "f37e41ff4253acaef1e910b29786c81191fca35b", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json", ".cursor-plugin/plugin.json", "pyproject.toml"], "archived": false}
+{"repo": "dmmulroy/anti-slop", "commit": "63dbb09f73438e550a6991dc6d778f979ffbf183", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "Fokkyp/SoftwareCopyright-Skill", "commit": "ae8575086fc5bc3370328d93452c20903a2cce5a", "files": ["README.md", ".claude-plugin/plugin.json", "LICENSE"], "archived": false}
+{"repo": "nexu-io/opengame", "commit": "020b931b7f74a6dec20cd546a1f70a322748a5ca", "files": ["README.md", "package.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "conorbronsdon/avoid-ai-writing", "commit": "91e3d58c00f2703cd53103421909658ad5e0c1b7", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE", "SKILL.md", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "joeseesun/qiaomu-anything-to-notebooklm", "commit": "cea6ceee8cdcd01a573af5ae75c2d3cffc20650b", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "zLanqing/codex-claude-academic-skills", "commit": "7ed6377f0efb6a38951b48ef03b19d996e454b1f", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "melonjs/melonJS", "commit": "623ffd95a600c0cc30d30fabaa664482eb6cd1da", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json"], "archived": false}
+{"repo": "dotnet/skills", "commit": "11b7f5ffa8d773555ec100c3a615a33aed62af3c", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "sergebulaev/linkedin-skills", "commit": "5fee38cb1736ff6e28d6cb2360fd04239622517f", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", "SKILL.md", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "browser-act/skills", "commit": "593316aa0f8ccd88bdf745c92b24a50641701973", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "jihe520/MathModelAgent", "commit": "03f4eb388b3862b7bde55b508dceaf3d6b39d5ac", "files": ["README.md"], "archived": false}
+{"repo": "vinvcn/mattpocock-skills-zh-CN", "commit": "d57f982c9f80517d55c8c7fcf6856d74e073d197", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "Jakeschincariol/founder-skill", "commit": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "wuyoscar/GPT-Image2-Skill", "commit": "8a1e114104a5c0eb4cdccaad21d90ba7819379a5", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json", "pyproject.toml"], "archived": false}
+{"repo": "shinyobjectz/raea", "commit": "e520e1cf33cb74cc8a491cc90dedefd29e987dfd", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "nateherkai/scroll-craft", "commit": "75d81f74e83692add18cd7a8a8e078b8a887a579", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "PenglongHuang/chinese-novelist-skill", "commit": "15b6100ceb38b0cda3c0b8fc8934fa68da520cc7", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "OpenSenseNova/SenseNova-Skills", "commit": "1c63018ada0ed60f1f7f4b3dda1589d29f8a115e", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "antfu/skills", "commit": "4d26183aa3b91563455ad335ddaecd110711b59c", "files": ["README.md", "package.json"], "archived": false}
+{"repo": "DeadInternetStudios/100x-engineer-skill", "commit": "c29637eadd1d714f210b51a2e0442667e8e8bc9c", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".codex-plugin/plugin.json", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "humanlayer/skills", "commit": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "Appllama/appllama-skills", "commit": "7682d2c38224e35366029dfac57e22d64d17f9f8", "files": ["README.md", ".claude-plugin/plugin.json", "LICENSE", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "zarazhangrui/codebase-to-course", "commit": "ff8837ecf8e9f6ce9874ffa42e42633394a52a00", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "github/gh-aw", "commit": "e87536178e6fb57cdc31a1645e7b5853763a58da", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "Zeejay0/gathered-scenes-zine-skill", "commit": "b9edb836c9dd5c5d80995e89ebcaba34b75fd58f", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "EL4CTEO/blender-skills", "commit": "ab56338e2c785a959d99fbaf31424e3dbae301fd", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "zenstory-ai/drama-skills", "commit": "fae8c424cfce276224f8368ae8c311e2225d3546", "files": ["README.md", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "eugeniughelbur/obsidian-second-brain", "commit": "34277225c014762985d25187213ac45e2749d273", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", "SKILL.md", "pyproject.toml"], "archived": false}
+{"repo": "brycewang-stanford/Auto-Empirical-Research-Skills", "commit": "200169d79a852493f206ffe9b4c005b251bbafb1", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE", "SKILL.md", "pyproject.toml"], "archived": false}
+{"repo": "mcncarl/yichen-skills", "commit": "796106dcf22e60b2e5a7cc3547228f1c2ba070e3", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "michael-denyer/pstack-claude", "commit": "3b19b39cf08c4767da2dc4e67a83db5becea3ccc", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "metalbear-co/mirrord", "commit": "5c9ec222cc397a8ee9d3bfa38e91c65f16f58ab3", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "Arekejoker/qwen21-nsfw-pose-skill", "commit": "c01e92c24d4a555cc6a4999baad2dcbbcf02f54f", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "coleam00/excalidraw-diagram-skill", "commit": "8646fcc9f74f38539c6cdb4c969723336a96ddcd", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "google-gemini/gemini-skills", "commit": "a57b3f3be71379f7f64743a8b3a8a2ff69dfa204", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "liustack/modlens", "commit": "1eb7a85cc7c38980a0619301e2519062baa8d4b9", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "feitangyuan/onetake", "commit": "10ca725efa17697e31fd48394df0921b18509d97", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "CloudAI-X/threejs-skills", "commit": "0e181866f095b5f06d005133876e926515390d95", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "elvarofficial/teardown", "commit": "a91262ac1109051e014662d42ecb0b7bc1f113b1", "files": ["README.md", "package.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "scenario-labs/skills", "commit": "a0dcdb3e8fddec61804d28351c930729b98ea398", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "KKKKhazix/human-writing", "commit": "288297b6c2d9b6df23e0ceb64888443f15cfbcc3", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "charlie947/social-media-skills", "commit": "10ca79c0ec0be0f7654d19cd4f0c86b6fa6ed23b", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "AminBlg/SimpleEnglish", "commit": "300432a9e4c473229a7049ab61b8ca2522d9214c", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "mikubaka88/CCFA-Skills", "commit": "1789695887b62e2a04226e26ff5e127ec6212625", "files": ["README.md", ".claude-plugin/plugin.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "BuilderIO/skills", "commit": "82eb22d4ca9b30a6459ffc938d1ef832e52a17b0", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "UditAkhourii/adhd", "commit": "2323530f91cf9e2a490ba6c77bf6c34fbdb402dc", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "dexhunter/seedance2-skill", "commit": "516284d5bab58361bfdfed3cc96cee3e837d4c44", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "benjitaylor/skills", "commit": "299140fafd08df55a9c234e610c3f64af3f45531", "files": ["README.md"], "archived": false}
+{"repo": "aldegad/sprite-gen", "commit": "42a5a497358b1647b2ac6d5b1a80d3dffdcaacf4", "files": ["README.md", "LICENSE", "SKILL.md", "pyproject.toml"], "archived": false}
+{"repo": "t3dotgg/tstack", "commit": "1b7c50ecfdd85154180fa0282a75a7f635ea451e", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "isjiamu/gzh-design-skill", "commit": "750a50dffdc4abb5e853b98136dad13a57e64ce3", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "jakubkrehel/make-interfaces-feel-better", "commit": "10f53d8368fdb7c28c3116ce33dc337d29a3e034", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "oil-oil/oil-ui", "commit": "6abfc516d622e4f81ffb1a894cd004e70fc1f2ec", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "jangviktor-web/nihaixia", "commit": "136ee0a0cb8f936769500cd9488cb0b911f3c1e2", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "nano-muse/nanoMuse", "commit": "85b5b789224bc308ec37446fdecffdcc2afab07e", "files": ["README.md", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "LottieFiles/motion-design-skill", "commit": "d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "plannotator/effective-html", "commit": "5ce160a3e76dc1c0f9301f8a1903704ec607636a", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "davidondrej/skills", "commit": "4328258ed43da6d63597cc5dbb1d8dd97384ed0b", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "jinchenma94/bazi-skill", "commit": "de259a6e715e47899ac6cb9f5867be6ed9e3a5c3", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "nowork-studio/notfair-plugin", "commit": "2fcc6ca638f3f4cd2f6a8a4d88fc81263cddeef7", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "expo/skills", "commit": "6ec5639dbb9c75b2e5ee89ff7f0b2c1c0bae9f1f", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "xikhar/papercraft", "commit": "30e9aaff8aa244e2237f3ea8921952dcd2e8cda8", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "Jakeschincariol/linkedin-agent-skill", "commit": "add2c23882fe79180737d242ff80a5da205eda6a", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "lennney/stop-that-shit", "commit": "a9b7f17e210fc3735b091b141ab47a78d2569084", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "muxuuu/serenity-skill", "commit": "193e409c6ec6acad8e52c29c0570470ed83e3eae", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "rebelytics/one-skill-to-rule-them-all", "commit": "407f62489d7553c67e7579c4f16ecd20f05371c2", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "samber/cc-skills-golang", "commit": "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf", "files": ["README.md", ".claude-plugin/plugin.json", "LICENSE", ".codex-plugin/plugin.json", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "Nanako0129/sepia", "commit": "c2d7c3d47bd5e4ab6bde0bcf78edd8a02526ef37", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "datamodel-code-generator/datamodel-code-generator", "commit": "0ce533a8abc3baca9fb756b0f8228de3a95f4b92", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "Dimillian/Skills", "commit": "05ba982bfeb0d77d3c97d4542b0ee15034d05f84", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "Vincentwei1021/anything2explainer", "commit": "0c118b3ca2e00985d07a78a68cf0d1da9123e357", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "sanyuan0704/sanyuan-skills", "commit": "08b6572ef108f22d4e8a3ecf9182a4bbef097744", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "bergside/awesome-design-skills", "commit": "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "HughYau/qiushi-skill", "commit": "d25b9a46a226bedc659561e72c487ab33d9a074a", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "AvdLee/SwiftUI-Agent-Skill", "commit": "62bd760f005093d1e2e4de5db156e456a5f96400", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".codex-plugin/plugin.json", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "Ar9av/obsidian-wiki", "commit": "80293c650865292ebeb94d782faf6dba95c48c93", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "ericosiu/ai-marketing-skills", "commit": "c83544c73483272ddd9aad60b2c5385ecf14ee66", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "ljagiello/ctf-skills", "commit": "dc851bc2769c118bc3445fc002ea0c7bc002d3e7", "files": ["README.md", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "yanliudesign/mono-color-skill", "commit": "c8ff70597ddedcd65f21a0b528f6a70c35690b0a", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "lixiaoxiao9888-create/manju-laoli-skill", "commit": "daee36fc2c095a78e1ebf12b8a9741fff9740bdd", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "google-deepmind/science-skills", "commit": "370f8f33e5bb27dffe8289ea9bdec436686613ce", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "browserbase/skills", "commit": "bac30e266488dc133cb8fa6d45638a05600acfe4", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json"], "archived": false}
+{"repo": "Norman-bury/research-writing-skill", "commit": "6f7959554b4614d879d79cb4ece9ed04a7c8a88c", "files": ["README.md", ".claude-plugin/plugin.json", "LICENSE", "SKILL.md", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "NiazMorshed2007/reanimate", "commit": "3f7a55a2986a84ca2173e86ee9127eefe31d046d", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "chaseai-yt/claudex-loop", "commit": "53cddc42e39346fb8c6d5d612281a3b1add14e66", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "nanaism/yomiyasu", "commit": "f0b626fd7f7a4d466e0f6c6abb31dcd282c1164b", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "axtonliu/axton-obsidian-visual-skills", "commit": "1265976d9746a84858b4b7b42fb86a215aa93de9", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "bangtutorial/bang-motion", "commit": "c1aa65e921c970d858705fcb4a53a8294d1a4131", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "ningzimu/image-to-editable-ppt-skill", "commit": "456173ebd924d7dc4a4771d4999222bb903f20f6", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "Owl-Listener/designer-skills", "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "himself65/finance-skills", "commit": "a0850786e72aa23b92862f9f1635b0de506fe206", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "white0dew/XiaohongshuSkills", "commit": "b1878cd94b277686ea5fd19279491aff381e4a5a", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "majidmanzarpour/threejs-game-skills", "commit": "def2d5b2525bde4cfc1a4f4be33049f7a09c60c9", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "cloudflare/skills", "commit": "a1a43d22585ad23bc4e51dc45dd70be030315939", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "alchaincyf/huashu-motion", "commit": "eae3d7ff7195b03eba2c386e9c5f163696abc28e", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "notdog1998/yourself-skill", "commit": "9deb1a87b1231fec85cadf2ef690fa49fef519ca", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "Paramchoudhary/ResumeSkills", "commit": "74ae19e7c62b0516d1c298328e5544976c12da5d", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "aiwithremy/claude-skills-llm-council", "commit": "55ee36e89e0f3f780099ac50332fbb3ec8d14738", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "erkamyaman/unslop-anything", "commit": "cda2ad4e1806c1e04c08d12df0aacc94c2534bd8", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "Alisa0808/vox-director", "commit": "6a85a7c341610442a6a5b1885e6e0217ab82a11f", "files": ["README.md", "package.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "nateherkai/herk-edit-kit", "commit": "10511e5af86fc47756ea89803b397422e2d89284", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "larashero3-dotcom/writing-dna-skill", "commit": "1335568bfd1141fc8447caaa812e6119e2d2fbbf", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "ciembor/agent-rules-books", "commit": "893a88a6fce3a80c565bf39ac65021b43a8b2990", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "NarratorAI-Studio/narrator-ai-cli-skill", "commit": "4b17c6f2175bd532c92db778a847f8fb6bdd3177", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "markdown-viewer/skills", "commit": "2672b6920f6c055caf72a916b414ede62ecbfc2e", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "vuejs-ai/skills", "commit": "198f0cd8f7f9c0a3d9b566ccc16de6677519ee78", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "op7418/NanoBanana-PPT-Skills", "commit": "0c18b9abde04ad42f4f62c7e9ead346b7bb39260", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "AlphaGBM/skills", "commit": "0aabeb58c41e6ad6f47186f245796e955dfc2e30", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "Gentleman-Programming/gentle-shell", "commit": "11d3ecaaeabb5bfe34436be2dc5fe5259e693920", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "lackeyjb/playwright-skill", "commit": "dd47a6a023e249eb1b36e9e943eab89d0900865d", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "sybil-solutions/inference-optimisation-skill", "commit": "fda968e7fc1996aa23c67139c755fe541c9d4be0", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "microsoft/skills", "commit": "97ff865966d669c47be27703977f30df64d3533b", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "wondelai/skills", "commit": "436074a61568d7805e94607bdedec4a73784a6da", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "Agentchengfeng/chengfeng-videocut-skills", "commit": "a33b43e08c34fa8beeb5e78498e852f4e80975a5", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "oil-oil/oil-motion", "commit": "e89f2344c6f532d3da2c71e66ddf84c801cc1662", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "plugin87/ux-ui-agent-skills", "commit": "d0ee2fa38edea5eba0b3d3a4a43f6b7e9ab923a6", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "thananon/9arm-skills", "commit": "a1fc303b274ed06c32d405ba5a6db00ded6e5663", "files": ["README.md", ".claude-plugin/plugin.json"], "archived": false}
+{"repo": "signerlabs/ShipSwift", "commit": "d05d75e74ee59a6928d7432f432d7016508010bb", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "UnderleveledBuilder/awesome-short-drama-skills", "commit": "09b76853813988c206bf6316079dc27cb7e76aea", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "xstongxue/best-skills", "commit": "f6d2d5233e1f4fa2d5fbedbcf16360e39fc63dd6", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "pasky/chrome-cdp-skill", "commit": "ffea76a24b0471663ddd9d9f24335bbc442b6266", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "elementalsouls/Claude-OSINT", "commit": "c359ec1b44d01d324ba98698277e96ccbcd3e890", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "aaron-he-zhu/aaron-marketing-skills", "commit": "299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "supabase/agent-skills", "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "maxrave-dev/kotlin-footguns", "commit": "2c391bc9c9f873580aa855d7a7b1c3a2ed9e68ae", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "addyosmani/web-quality-skills", "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "caru-ini/stack-diagram", "commit": "7165b892bfabc6541da626d64e2821d6e007f971", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "wzyn20051216/solidworks-automation-skill", "commit": "7558a5b70dcb7ee05cd67827d7dbd3327df418ce", "files": ["README.md", "package.json", "LICENSE", "SKILL.md", "pyproject.toml"], "archived": false}
+{"repo": "RKiding/Awesome-finance-skills", "commit": "853f09b4d0baae747759ed31e21ed5c5b2316a5f", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "FreedomIntelligence/OpenClaw-Medical-Skills", "commit": "b1f9b6e3306f8d870e23b2023057bf730090036f", "files": ["README.md"], "archived": false}
+{"repo": "Motionsites-AI/claude-skill", "commit": "a57e6d245ec4982fd804db5ac38711569bdfd094", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "AgriciDaniel/claude-blog", "commit": "3bb50bcca2e96dbee5dd8edcb7745df818fe4319", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "songguoxs/seedance-prompt-skill", "commit": "57d1e2f273747c238dd892698a05137ab2f10d4a", "files": ["README.md"], "archived": false}
+{"repo": "DenisSergeevitch/ex-ussr-kinship-research", "commit": "d08e9365bcc47388d15087498ee6356bba608a46", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "MrGeDiao/shuorenhua", "commit": "dede75a3e4fbfa48e541b2e8b0b13e3d3ea30d0a", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "alexgreensh/anidoodle", "commit": "4c782c89199ed27ab6394b9b1a744eb61e9fc159", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "chengyi-ai/native-subtitle-quote-image", "commit": "95e9637001b7f200677e3d9b55c08457fabc89a2", "files": ["README.md", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "hotcoffeeshake/tong-jincheng-skill", "commit": "69e5f0135205c3dd2dee494f9989788aa9e5f198", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "zubair-trabzada/ai-marketing-claude", "commit": "e5aa0ea4c5f30d8bc08771e8ea932463e76d3356", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "Haojae/scipilot-figure-skill", "commit": "43098ddb9e6a6d142218540c114f9ed38922fc42", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "ibelick/skills", "commit": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "digitalsamba/agent-video-toolkit", "commit": "b8490b57410d042b032508fecf35c0a376584ef5", "files": ["README.md", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "google/mantis", "commit": "fcb9c415228b9fe1122e84eb090366e5d7327cfd", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "Tiger3807861189/J-Space-Cognition-Suite", "commit": "b2023124a1fa08278e3ee82aefa8ed9faeade995", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "typesafe-ai/skills", "commit": "302eea662c54bca6730873fe245bec1d69ebc23d", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "dominikmartn/nothing-design-skill", "commit": "6bec3c79022db860c739531e1c3bcecef3922d89", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "iart-ai/motion-skills", "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "Astro-Han/karpathy-llm-wiki", "commit": "eafcc77001e496cc43499e4923b663aec722c813", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "op7418/Claude-to-IM-skill", "commit": "536908f5e9bd65a151ca4cb4b08d3fedc1a43b4d", "files": ["README.md", "package.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "yaklang/hack-skills", "commit": "b10dc8f87bfa323278bceb0260093ffbf819bf3b", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "Mahanaicoach/google-maps-scraper-kit", "commit": "afd698eb24e510a1a07accaf6fd42fb9a9d78b6c", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "threerocks/hand-drawn-styles", "commit": "d46969e8d975f32644010df4917ef0313aac23c8", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "Vincentwei1021/video-talkcraft", "commit": "9ec3cb4386f92bb46865c15c84be945f83afb42c", "files": ["README.md", "package.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "softaworks/agent-toolkit", "commit": "3027f20f3181758385a1bb8c022d4041dfb4de84", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "achimala/dream-loop", "commit": "9bddb901f7d071cfefdd21e264267c757177a9df", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "yaojingang/yao-meta-skill", "commit": "49ce5f23269a1ca14009cc1baac0b3cc6d5787ea", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "amElnagdy/delegate-skills", "commit": "b61f641b8a84a8be7659de9818cabefbb0e2eefb", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "vibe-motion/skills", "commit": "f558ec411484b7b20893dff0a1d4408dd386044c", "files": ["README.md"], "archived": false}
+{"repo": "Weizhena/Deep-Research-skills", "commit": "6ce38f60e3f8b22502c29873f96503a4e0c5addb", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "badlogic/pi-skills", "commit": "90bb51cae36515a648515b633a81c0c6efc8c74d", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "Xiangyu-CAS/xiaohongshu-ops-skill", "commit": "5b0b80b7261396955de0494df18182f2401cabc4", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "romainsimon/paperasse", "commit": "6fd0981cf677ae8304589f09ab4601b6c1c3eddd", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "DrCatHicks/learning-opportunities", "commit": "3862d2eb6e93427f1f163a54360d11ef943b88b7", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "noamseg/interview-coach-skill", "commit": "634a8dd8689e0420c21e5f0c8ae3cfa9e1a7ab7e", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "cbrock84/headcount", "commit": "c2566d47fdf7392ca24cc7fb4aee4a7197a0d0e8", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "sdyckjq-lab/llm-wiki-skill", "commit": "87ef029732a3175e65e9e6d77403e44892f9c045", "files": ["README.md", "package.json", "SKILL.md"], "archived": false}
+{"repo": "gnipbao/story-to-handdrawn-video", "commit": "198aefa9b298af3a20d3bd757c93433623d38ccd", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "voyager-so/vork", "commit": "33c4a814aa160e8373196e2815b7c80f61808b83", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "deusyu/translate-book", "commit": "0625cee5f1ffd6f97915b69ebbb254779ca63e69", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "apify/agent-skills", "commit": "64aa987a6c6d1609a09aa6ed717c5ba8687e1392", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json"], "archived": false}
+{"repo": "antonbabenko/terraform-skill", "commit": "f5a195992d84c8fb075b0176d666967cd07d2081", "files": ["README.md", ".claude-plugin/plugin.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "comeonzhj/Auto-Redbook-Skills", "commit": "da1c73a6624d1df1330e161663c3614753d4220b", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "SKILL.md"], "archived": false}
+{"repo": "EricJujianZou/rederive", "commit": "f8f4629de73a04ba23f40fe4659b629364fa47e9", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "xikhar/pixelcore", "commit": "d6ed15e496217985402e6ef0f6c37bb6d35d7b42", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "Jakeschincariol/trader-skill", "commit": "5189e79b9a480755a3733ac9713f5353981dbe18", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "coldteadotai/pr-lens", "commit": "a4ca37731ed80a3fbb2a57144c6417eef7239e79", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "artemnovitckii/claude-animation-skills", "commit": "53f914f7c694b4d4db707e34ebf9af5b3fc18814", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "DenisSergeevitch/agents-best-practices", "commit": "da245f8cbfc4c358e8c3cde61dbb703bd40292bc", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "WordPress/agent-skills", "commit": "2410a9f553542c213f1605db8e02e70acae8e43a", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "op7418/logo-generator-skill", "commit": "bf4e9ac4d4428bda261afcfe981871ceb92d94e6", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "tourmind-com/Tourmind-Booking-Skills", "commit": "e9a5bbf81b63c8760a2eb013ceb095d18d8d48a9", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "op7418/Youtube-clipper-skill", "commit": "f31f077ee0905c95a510a6f34bbd0c3c85b15129", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "HUANGCHIHHUNGLeo/claude-real-video", "commit": "afb11b71e86f87e1af3bd88933da4128c26ec803", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "alchaincyf/huashu-skills", "commit": "e6bdc63e8efcc5d3ba04c5a758d55a2bb9edab61", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "awesome-skills/code-review-skill", "commit": "4850184dfd7765ea7b3c5c4e9b6cf8e0815ee7cb", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "appeeky/aso-skills", "commit": "ed3ede48e242866a85b9bb88c5bcdb1771cbc655", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "P4nda0s/reverse-skills", "commit": "a2baa31c58a3567977188414da68c8c842057152", "files": ["README.md"], "archived": false}
+{"repo": "Jesseovo/last30days-skill-cn", "commit": "f560345767af3ff89733d2c2b15714eac6a8f436", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "Illyism/seo-skills", "commit": "8611e46c9252823953d743c0ba5dc55e9d8c4649", "files": ["README.md", ".claude-plugin/plugin.json", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "andyhuo520/digital-human-koubo", "commit": "f661a6c047bb74ea306ef58aeb1d461a52c01871", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "Sahir619/fable-method", "commit": "9924067e82bd48cf3b0426378db93238bfb33e9b", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "mgechev/skills-best-practices", "commit": "a0bfa56bbcd676383f6ca57bb7e344d0856bc38e", "files": ["README.md"], "archived": false}
+{"repo": "JuneYaooo/nihaisha-nishi-tcm", "commit": "dc0dc59c8d5d9589b5a3b8410a027862dd8f938e", "files": ["README.md", "SKILL.md", "pyproject.toml"], "archived": false}
+{"repo": "FANzR-arch/Numerologist_skills", "commit": "cf1f2ea122a64aa84978f8b076eb8ee4536a435f", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "jtydhr88/screenwriting-skills", "commit": "81110874ee98d4415f86efb8310e06b0e778e2d9", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "atomicstrata/llm-wiki-compiler", "commit": "b71d95a1d4845b9039731d08132bb122fb0582c3", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "DreambigOu/ELI5", "commit": "a766623b062331fdde53467001379b4ddf3acc2f", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "morganlinton/BeautifulRust", "commit": "355776404b0a115df476401f86e3cbe2bc9cd15d", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "asuojun/claude-vision-skill", "commit": "178038711c87f4b02c313e270210605379cda8cf", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "RobMitt/grill-me-skill", "commit": "31d61d68fc406f8cc2a944b4b10e6f23877720f1", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "rmyndharis/antigravity-skills", "commit": "27a9346ce806aff20f88e620f2a709881c18f90f", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "zhuyansen/new-term-radar", "commit": "0352e33ea97a09d7f985ea7ac3fea3a70a5cd12d", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "LeoYeAI/agent-master-skills", "commit": "b7452b51e69e389545f3731c9b408854c7ee60ae", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "danielwh2/sprite-stacking", "commit": "4293acec55c96c79c74c641f3bde5e8e6d07bf4c", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "daveebbelaar/bama", "commit": "22dc792ea040a35270c219c669f626594267aa1f", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "mrgoonie/claudekit-skills", "commit": "80113d86bc4407f105af40a2c4ea58194f7c370a", "files": ["README.md", ".claude-plugin/marketplace.json"], "archived": false}
+{"repo": "zanwei/design-dna", "commit": "593e39bc9e3652734653bd75544a333d7d43615e", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "higgsfield-ai/skills", "commit": "27000402070db19d958789d05b3b52b6f4718d7c", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "EpicGames/unreal-engine-skills-for-claude-code-plugin", "commit": "0e27bde2b55c5d3f6948532f4296aaa3654d8f4b", "files": ["README.md", ".claude-plugin/plugin.json", "LICENSE"], "archived": false}
+{"repo": "pyang5166/gbro-collage-broll", "commit": "a1a4ee2e2abf7d44e460026b706d0c72c2cf8a91", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "aipoch/medical-research-skills", "commit": "e12621d6a3bdc8ef2def65d467bcf0590cbf761a", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "Leanmcp/gateway-skills", "commit": "7a708ce17d05bd390da88b2350f4b794d9427f18", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "coji/natural-japanese", "commit": "840bd400cbcb64c8b64d492a144da54fc05776c5", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "Tejashmakwana/motionmaxxing", "commit": "8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "SpaceZephyr/creator-buddy", "commit": "edf46c567ff54b72ee2157d06f3a02dbd67aaa9c", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "autoclaw-cc/xiaohongshu-skills", "commit": "b043748282a57e347c52f517dfb59819121134ab", "files": ["README.md", "LICENSE", "SKILL.md", "pyproject.toml"], "archived": false}
+{"repo": "c2g-dev/city2graph", "commit": "7e12a6585c0d6f6131d5042e11fc14eb0293eabd", "files": ["README.md", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "oil-oil/beautify-github-readme", "commit": "ef7d9daf876d7abe70857e5ca26ca8b111550845", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "Trystan-SA/product-engineer-skills", "commit": "5e0534c97f29b82a5e2077000eb1cb8732f03296", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "liangdabiao/ecom-details-image", "commit": "fb502cca8d7bf06b8dd110be505986a24d4ebf0d", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "xu-xiang/everything-claude-code-zh", "commit": "dfbf9467b90dfd29bffa842c4e0a6977112900e2", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "XiaoMaColtAI/math-modeling-skill", "commit": "9208af37848f581b912c0caa8de1fcdb5c583a39", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "XiaoyeCodes/code-animation-prompts", "commit": "2e6396abb45c2d183e91bc5a6583597411860217", "files": ["README.md"], "archived": false}
+{"repo": "VaneAi888/vane-gpt-image-skills", "commit": "82cce89548afd91367e8a5286a2e37495ee27824", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "huang-sir1/radiology-skills", "commit": "aaa0fe621c404d3146333e0e1a2a22ed51f415fe", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "Besty0728/Unity-Skills", "commit": "88b11a6a2af9ce1892d4385be7325056653e8477", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "aklofas/kicad-happy", "commit": "6b9767e19979cdef91631573753b1547efdbeab9", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "mcollina/skills", "commit": "8d7987af40889c796541ac44b44864cb27de83a8", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "kubai087/kubai-icons", "commit": "82e169f058304174b1299b772288bc07222d616c", "files": ["README.md", "package.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "MaryCache/imozuru", "commit": "21740091581f35d6d6e15dfa4c31b7fa84581c59", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "yetone/native-feel-skill", "commit": "9bd88c6378e1a80a4da165f3ee7bebb761a74945", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "yuezhiai/jonex", "commit": "54b698cb88a1937ca4024e69f846dc9c1b1259bf", "files": ["README.md", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "ReScienceLab/opc-skills", "commit": "965bc633b89f1ef01f6381226873956fca9afd4e", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill", "commit": "6ec1d8181755365d99cb759a4f93d597b9effd8e", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "SKILL.md"], "archived": false}
+{"repo": "boyang-hu/website-rebuild-skill", "commit": "59f42969d57d44979a6a715400cf1df99a17de49", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "HeyChengC/vibe-knowledge-film", "commit": "f3e65d397fb7b2d43af7cf809f9befb1b4148f10", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "juliobsz/skills", "commit": "9532295aa6e02a84225c5f41dcbe81386e8e1ca6", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "zubair-trabzada/ai-legal-claude", "commit": "19ece98df260c4c645bdd750f6e2eb48af2bd6c4", "files": ["README.md"], "archived": false}
+{"repo": "Prat011/awesome-llm-skills", "commit": "35e1ea23b6c5f50c420d5591973aa8ad4f2931ff", "files": ["README.md"], "archived": false}
+{"repo": "cookiy-ai/sell-sessions-skill", "commit": "c107696ec1f005d9b32f5b40de939e9edd76b177", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "ai-evals-course/evals-skills", "commit": "80d5f7b0127c7572ed9e9339937adbfd7240ffeb", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "timescale/pg-aiguide", "commit": "973ba41773a676669857252c3d84e650e66fcf4b", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "NeoLabHQ/context-engineering-kit", "commit": "23e2428e809d77717f8acc9659c374a3a1fcb93e", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "adamlyttleapps/claude-skill-aso-appstore-screenshots", "commit": "87e1c8054eec3a601835770e7d208a79d3ebcb19", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "Gabberflast/academic-pptx-skill", "commit": "9f2b703ffe8d1449851617665ab1ffb3516d54ac", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "alexgaoth/awesome-reverse-engineered", "commit": "691a5d606043a450897a7518a2493224a65cb2e2", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "hanzohanzhe/Grandet", "commit": "dcc1503994f6e0238119452f14fa251ea53ef573", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "tjboudreaux/cc-thinking-skills", "commit": "7b8fece345dfaa11773be7152ccd194589cb5437", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "Pluviobyte/rnskill", "commit": "483eae88bdb2072029c786402bfc729d58fb924d", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "mex-memory/mex", "commit": "774cb9189cd89d7aae841df404597de5268cfd87", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "devcelio/resume-template", "commit": "6aa0ea072fd5099d5756baa197a0de2c2b86fe2f", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json"], "archived": false}
+{"repo": "lyra81604/zhengxi-views", "commit": "67ee9769cac86b0586519e4382ef4c9ca176d618", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "tanweai/wooyun-legacy", "commit": "d6a69e1779ccfe27981a4eb314b1f40f17052068", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "Leonxlnx/cinetic", "commit": "95252313ff821e8c450455e13bdf013acb557369", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "pedrohcgs/claude-code-my-workflow", "commit": "fe7077463c06e6d1572bb6c13d1b00525a4ff28e", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "Barty-Bart/motion-graphics", "commit": "3d83d987d658601d8a1269eb691622bdcd427335", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "Moh4696/cinematic-skill", "commit": "bf435561c6203f90f971300efe952b68b5ec3417", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "haidrrrry/claude-remotion-skill", "commit": "f76b998b8835f4f5a89e2485b531497dffc0c407", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "Agents365-ai/video-podcast-maker", "commit": "148c0c3608f1019039e50c2523989a8bc350e2cb", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "AvdLee/Swift-Concurrency-Agent-Skill", "commit": "3b1580d8398e0b5408b3bf0bada0e941a1cfc642", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".codex-plugin/plugin.json", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "actionbook/rust-skills", "commit": "5c40d3ad785193231b7d0dbfb8e1eb447e5edd94", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json"], "archived": false}
+{"repo": "feichanggege/ecommerce-visual-copywriting-skill", "commit": "7fd4abaa5a280dddf414ccc1372d886bef702cba", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "Jakeschincariol/arena-skill", "commit": "df07b8e518e10cdecd8cd7712d9958b6f396250e", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "callstackincubator/agent-skills", "commit": "59e9d17446a248b21d86f078fcd0bd2d36db1ca4", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "viettranx/3dviz-pro-max", "commit": "d077e0e68915c25be8e71d74684d3144fd1c2aca", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "mrpaidsocial/arcads-claude-code-mrpaidsocial", "commit": "0fed9ada60af11208ea08ca2afdada28bbdb3042", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "bubbuild/bub", "commit": "5d93bcf5c77660c4fc6df8ce8e604a3c454546d5", "files": ["README.md", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "microsoft/azure-skills", "commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "carnot-tech/jinba-consulting-pptx-skill", "commit": "8f58f73a5e9e5e0c1ca5b74665a54ee4dfd1cc2b", "files": ["README.md", "package.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "dacnay816y62-hub/cinema-dna-21x9x3", "commit": "abe01c53c22ad4fbe85458e88ecd476890f90461", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "jsmastery-pro/skills", "commit": "43b69e44c9ca905fe3a3418ccdf4102255e20d40", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "feiskyer/claude-code-settings", "commit": "ca920a07d9f39415894d1744a7be6be9dde314d2", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "caldoai/skills", "commit": "d5b68dace378219890d821adb3685538e2c69b04", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "mikehasa/golive-skill", "commit": "8fd3d8e96844c79c500aabaf215d1267fcde08c5", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "hamelsmu/evals-skills", "commit": "22418da2bfb159f28a1b0dcf64e969e14ae56c99", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": true}
+{"repo": "nexscope-ai/eCommerce-Skills", "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "mohitagw15856/pm-claude-skills", "commit": "e987bc0672583be113493cb28759c2f5426898a4", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "undefined-ui/second-brain-os", "commit": "53aea8231aff3024352e21839dc08668f7ecc0b9", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "hamen/material-3-skill", "commit": "14385f2bf3804d8779f8b4db2604211f1e70b4c1", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "ziguishian/xhs-visual-director-skill", "commit": "5c730c688f2c7e64f798d611608997ffba43813d", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "anthropics/launch-your-agent", "commit": "d5d0ffbca3abe857478165a7c48f4cfc39a50920", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "gulucaptain/Best-Paper-Writing-Skill", "commit": "f10ba78efb1f9b6c79799acd884e73ef4d4e1145", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "zubair-trabzada/ai-sales-team-claude", "commit": "efef8b8a4ce8c93d8d6b4af9d1423db38f0de2ce", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "Aaryan1524/Visualize", "commit": "931e3406504f8e728368ed10675712d8c854f322", "files": ["README.md", "package.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "RefoundAI/lenny-skills", "commit": "13598cc54e09399bc1bc1398b0fca284110efb2f", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "JDhruv14/line-art-animation", "commit": "f9be468823ce9efa763be038dca1a90077d2404e", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", "SKILL.md", ".codex-plugin/plugin.json", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "zsyggg/paper-craft-skills", "commit": "3be47a2a53cc35a411c587bca5231a08de57287a", "files": ["README.md"], "archived": false}
+{"repo": "dmoshehun-prog/learn-from-materials", "commit": "f8849746d85c5ebe8556fdb8f388783ac7483c8b", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "hyhmrright/brooks-lint", "commit": "c343dd37e95edebaf740f4d98ad0ce0e13b616f9", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "imxv/Pretty-mermaid-skills", "commit": "e234ab73c2992f03c36db04fd55ebb90abca9c45", "files": ["README.md", "package.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "Memento-Teams/Memento-Skills", "commit": "ee9b9a45efd093d669c06fe318b4b1dceb246d19", "files": ["README.md", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "GBSOSS/skill-from-masters", "commit": "c4d27d29bfda00f73c23abd4990f700a6d3df480", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "cookiy-ai/user-research-skill", "commit": "c719240fd94cda597d2078b9fdd0bbadc95ddf34", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "huytieu/COG-second-brain", "commit": "01a27f5352ffa9434a6c8b5293e0fa57f783700a", "files": ["README.md", ".claude-plugin/plugin.json", "LICENSE", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "daymade/claude-code-skills", "commit": "c353970623ec085608409ee2d95b76f12fffc819", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "PrathamLearnsToCode/paper2code", "commit": "96ba0796f558627d91471b88ffd9901ba0ef4e83", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "brycewang-stanford/Awesome-Journal-Skills", "commit": "9ee9df24ca6d20e0286018a4f53fc9a2ec06aa5f", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "JuneYaooo/gpt-image2-ppt-skills", "commit": "8d0a89436ba1e6d60c4c1721a239686c156cf04b", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "huangserva/skill-prompt-generator", "commit": "e9512498402f6625300f42b9633d907a28dda126", "files": ["README.md"], "archived": false}
+{"repo": "dzhng/skills", "commit": "c363ed386ec75756d6cbd0a3d0d9e8d4427f3a5a", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "HeyChengC/wallstreet-explainer", "commit": "fa9e31243b6effe0f8c9bf4a784ae9a3661f07f7", "files": ["README.md", "package.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "917Dhj/DeepPaperNote", "commit": "8c20006314d68890e79098394183fc164870c05f", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json", "pyproject.toml"], "archived": false}
+{"repo": "freshtechbro/claudedesignskills", "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "lishix520/academic-paper-skills", "commit": "c325557646e9418939ccc7b99171b149ad6314f1", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "adrianpunk/Punk-Posters", "commit": "3401885c5a2df8506f0e502941025d3f7094a10f", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "echris6/motion-video-kit", "commit": "e4b1c0004080fe6a0deb883631bad5eba1e5f339", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "yetone/kill-ai-slop", "commit": "f6e2ae32b30443ec7bd0da4da971ee18d8f8ffcb", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "zhoushoujianwork/easyeda-agent", "commit": "41d93592d9a1d542ad1d2bc0dddfb71cbaf7bbe9", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "LilMGenius/paperthin", "commit": "ff55fb5162fa11b928487d54fe350df3d183b726", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "skills-directory/skill-codex", "commit": "821a99b8ee166c23d621dd932a0a2a0cfdafd599", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "uphiago/recon-skills", "commit": "fd7e2e8105e8c83c5a3820bfd67082a754a69ac0", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "liangdabiao/amazon-sorftime-research-MCP-skill", "commit": "9c1ab9b6260174e86dbfd608261ba2bac4d68d2c", "files": ["README.md"], "archived": false}
+{"repo": "matlab/simulink-agentic-toolkit", "commit": "1609648559838b997680a278e5a082042cde4d1d", "files": ["README.md", ".claude-plugin/marketplace.json"], "archived": false}
+{"repo": "Auriti-Labs/geo-optimizer-skill", "commit": "24a967b481deb75903bbf690c1b3c837b1ac2ba7", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE", "SKILL.md", "pyproject.toml"], "archived": false}
+{"repo": "GanyuanRan/Aegis", "commit": "9c3b4c643d7ad3ea55de6da74220f909ce289186", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".codex-plugin/plugin.json", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "LunarXuan/image-prompt-reverse", "commit": "1cea7b6ab6845fde744df1a9e1bd7028d5aa12e7", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "nucliweb/webperf-snippets", "commit": "ba4af541822be38b5a230d02cc3e7206356cfb93", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "bevibing/tutor-skills", "commit": "397110c9fefbc6bd5444277686600aec28063c05", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "matlab/matlab-agentic-toolkit", "commit": "e15fdffe34e4c5282dc7aedf1bc907ede4e8df65", "files": ["README.md", ".claude-plugin/marketplace.json"], "archived": false}
+{"repo": "BehiSecc/VibeSec-Skill", "commit": "1d5b2af0cbb52fe6867df3919d0597d90f1fedf6", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "https-deeplearning-ai/sc-agent-skills-files", "commit": "438a5a51a68b86a6262835796ae7a671ece58e4f", "files": ["README.md"], "archived": false}
+{"repo": "abdiraimov-otabek/dashboard-design-skill", "commit": "16253ae8fdb9a04c397baa3f58afc1de90b82d06", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "rjs/shaping-skills", "commit": "23e32c1ee2293595906d0d55f44424427afa7bac", "files": ["README.md"], "archived": true}
+{"repo": "truongduy2611/app-store-preflight-skills", "commit": "cfd9c73577300f9310ca892fefd38fbe1abd73cb", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "konlu/story-studio", "commit": "6a95820d297c2663a9a7f4a197c11b68c34d0457", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "forcedotcom/sf-skills", "commit": "b7627a930f339a4f613449a5239548538b401e6d", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json"], "archived": false}
+{"repo": "sybil-solutions/skill-distill", "commit": "4c3b307096aea36ecd6cffddf52d1b415cf63d68", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "Kappaemme-git/codex-first-customer-finder-skill", "commit": "d3f6964bd989745ac183edbd545c588a68451146", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "adithya-s-k/manim_skill", "commit": "cef045011722d285692e3381d12d4d637da56e18", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "YouMind-OpenLab/ai-image-prompts-skill", "commit": "db76a5f7776893c0d2b094d483ee02ae0ead5cd3", "files": ["README.md", "package.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "microsoft/skills-for-fabric", "commit": "8f482d7765591d86cdcdd295a55a1de1a4c74710", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "CloudAI-X/claude-workflow-v2", "commit": "3b5a89ec1c106dd387e372aec073f9401336382a", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "utkusen/sast-skills", "commit": "3a5bf8f0efe31d1d4731c164ca86abd9a3bbd166", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "huangkiki/dailypaper-skills", "commit": "cf19b4e935947ac83447fa8b4b09264e4bf269f6", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "gooseworks-ai/goose-skills", "commit": "885edb542d6e4e526d4a9ad2844a3771be248810", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "onvoyage-ai/gtm-engineer-skills", "commit": "cfdb9edd84109077153fa7faf776eb35f6c04370", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "pinchbench/skill", "commit": "819384ae830492365b8363fc26bc2602e73f216d", "files": ["README.md", "LICENSE", "SKILL.md", "pyproject.toml"], "archived": false}
+{"repo": "kerpopule/hermes-jev-skills", "commit": "6e606eb66389b6556d694bb1069bc5a9c8288f7b", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "noobnooc/agent", "commit": "1f594b5dd4db0371bba49e8ca131d69b17218137", "files": ["README.md"], "archived": false}
+{"repo": "langchain-ai/langchain-skills", "commit": "f445b94388cb9211aa7269ad6fa6a1ab9b4ece2d", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json", "pyproject.toml"], "archived": false}
+{"repo": "zenstory-ai/novel-to-game", "commit": "89731b2efaa041596df281c37236560a498bb897", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "Unity-Technologies/skills", "commit": "47a7723ca7f8d4e8fccd26eeb9bb98ab29716ae3", "files": ["README.md"], "archived": false}
+{"repo": "alchaincyf/x-mentor-skill", "commit": "853f6745ed726df6c7703d938df591e4acabc954", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "conorluddy/ios-simulator-skill", "commit": "86fb9ba90a438bd2ee7ab640165bd77da396d941", "files": ["README.md", ".claude-plugin/marketplace.json", "pyproject.toml"], "archived": false}
+{"repo": "chen0416ccc-cpu/codex-windows-fast-patch-skill", "commit": "be6e0ab458325dc6aaeca51a90406c818a8af05e", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "ferdinandobons/startup-skill", "commit": "a5f97c317b93caedbb49d28f20e9ec283b2ec087", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "JayPokale/Chisle", "commit": "904811c85e1a34b466af3daf7dc97e536fbb41b1", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "dpearson2699/swift-ios-skills", "commit": "8d90fd121a263355a4fb44fd082af1416a5c1c2a", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "mankidev/antialgorithm", "commit": "573a3f0d07f40d5ed36ca72d6e36a3149e4edd59", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "pashov/skills", "commit": "cb89280cb25ad5c1480f51de843f195b0aba6c23", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "pengjunchi0/codex-visio-paper-figure-skill", "commit": "bd6e7d22c2494b17cd13c8e1b17afb3567e4a7f6", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "everyinfra/seo-skills", "commit": "893414ebedf5f36900320bfa3f9a3654c4537344", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "amElnagdy/guard-skills", "commit": "95a54f2e366aafa0c2fd5fb7ee7e9c18e6779bee", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "cclank/news-aggregator-skill", "commit": "b639b622a79ec242669d6111708efbf863592de4", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "yaojingang/yao-open-skills", "commit": "80589b501f26ac141d19647c3f0415f280c027f1", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "theclaymethod/unslop", "commit": "0f4a07f5ca8bb400b4d4450b00d67c6e4a30b85a", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "voidful/hung-yi-lee-skill", "commit": "df5665d921a94c7937c27cf3c32e582008a95652", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "borghei/Claude-Skills", "commit": "8af464db1719d78007b18bb60079f805ab857739", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "leezythu/maoxuan-skill", "commit": "4376a65020b1fd96af65052ccd30accaddedc3f1", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "AI-Builder-Club/skills", "commit": "917780c3925919fb2a4ba7b1ac2439a3f4ab5d17", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json"], "archived": false}
+{"repo": "libtv-labs/libtv-skills", "commit": "c609246c1eca69f6bc129bcbb5d64c36734e4a4a", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "dgreenheck/webgpu-claude-skill", "commit": "af2319bd01bb7cc881267a9ef42cafdaf5e9029d", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json"], "archived": false}
+{"repo": "alibaba-flyai/flyai-skill", "commit": "ecce9bf71442bf6bf1eaf9c336325f54fca65b33", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "easyeda/easyeda-api-skill", "commit": "ea284cae493470591cff6fa8b4887b3f14cc8d76", "files": ["README.md", "package.json", "SKILL.md"], "archived": false}
+{"repo": "AgriciDaniel/banana-claude", "commit": "08e329b37dae396fc869c10d3494c5950d1d61c2", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "nejib1/Free-LLM", "commit": "25beefaa60621633ac2b7367fb7fe5db1650459a", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "Aaronontheweb/dotnet-skills", "commit": "a84071d34632f713ee74f9826c0312475fe83e07", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "CharlesWiltgen/Axiom", "commit": "aff7b2fd2682ccae1b2a464350c9969d886e7c6b", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "raroque/vibe-security-skill", "commit": "850938f20f6915e7c3688d85c0a838f7909c87bb", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "AvdLee/Xcode-Build-Optimization-Agent-Skill", "commit": "6bd7b596cd688b1127ded00e812b1b6937ec35d6", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "eternityspring/reelbench-skills", "commit": "8d8444894524c9beedbf8815dab517afb3ce3cbe", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "kurbaitaev/ghost-editor", "commit": "68584c7f4eb73690bb9f5b63c4039149222f16fc", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "yjz211/vivid-illustration-skill", "commit": "b9d5c1e4f798cbacf77d62b1f48d9e50c8512ab8", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "modu-ai/moai-adk", "commit": "0096c948bef32148ed051f51e420572468e4ea4c", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "ZeroPointRepo/youtube-skills", "commit": "4f7994b94e7d5e250c3b51102d609992e04d5d0d", "files": ["README.md", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "Raymondhou0917/speak-human-tw", "commit": "218e766e5aafb823fedaa4dc9526be6b55ae2a1d", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "NyxTides/ppt-image-first", "commit": "87a300a559a2a55097fab337241218c6557bfa23", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "feimacode/open-design-agent-kit", "commit": "3fa5290ba34baef2f137657ddc37fa4a045c7de7", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "BagelHole/DevOps-Security-Agent-Skills", "commit": "0365f57a079b1332f95cf26e31dd2d5332a8399f", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "adamlyttleapps/claude-skill-app-onboarding-questionnaire", "commit": "5bc4786d80f2c23de60b3ba02773e919ed8fd091", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "rohunvora/x-research-skill", "commit": "623cca7f41f2fb859bdd01dd7328b7b15da110ed", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "Spark-To-Paper-Skills/paperjury", "commit": "53c75e86285dc5b38e8d60c6eb0b0adaf4838250", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "GPTomics/bioSkills", "commit": "d91ed3d563019e649dc854c56ccd62551359488a", "files": ["README.md", "LICENSE"], "archived": true}
+{"repo": "udaysharmadev/Gravitas", "commit": "9f084471701feee22a07348df2655af5cc4276ec", "files": ["README.md", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "getsentry/skills", "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "BBuf/AI-Infra-Auto-Driven-SKILLS", "commit": "a27c911b3cc855a900bd293f81b3cc86bd66eea8", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json"], "archived": false}
+{"repo": "binance/binance-skills-hub", "commit": "3e13cce63e11233006ebc6f2bbaa3a24fb5a62e3", "files": ["README.md"], "archived": false}
+{"repo": "199-biotechnologies/claude-deep-research-skill", "commit": "f2f2c0fa4e7617ca84c86b63f4bb40f77a746933", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "seo-skills/seo-audit-skill", "commit": "e313e4296b1487a0ea93c8cfa8f2ee06f8c65476", "files": ["README.md", "package.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "Light0305/Light-Science", "commit": "03f3339763254e747fed29aa88f1141cddab48a1", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "fcakyon/claude-codex-settings", "commit": "d142093cae6f7f3490671a6ef6ceafb585214943", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "scrolltide/ai-studio-skill", "commit": "c8f31ea93ee21ffc1531f7acdcc9a76d9775f062", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "labarba/sciwrite", "commit": "5b2ef3bb4477d69c61e0480359894ac04136bb32", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "Spark-To-Paper-Skills/spark-to-paper-skills", "commit": "c17149def034bc777462de612926c8e3b6d01b8c", "files": ["README.md", ".claude-plugin/plugin.json", "LICENSE"], "archived": false}
+{"repo": "dabingfy-dot/solo-to-team-skills", "commit": "fedfd4e299f0f0ad9ecd0d3106668f1c4d060576", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "JourniOne-ai/JourniOne-Planning-Skills", "commit": "a39ba380090aba47c6b58e15b792ae3208b2efcd", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "paul-nameless/tg", "commit": "a6b5e7a61c2cbfe121a26c03b23a8a8ffb4bfe9a", "files": ["pyproject.toml"], "archived": false}
+{"repo": "WangJunqing-coder/huasheng13-skill", "commit": "6a43d776741f69a231eb2d75f9d5d59efe870659", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "SpaceZephyr/pm-skills", "commit": "4c486c7a532de8890e88036533e0a48d578087ed", "files": ["README.md"], "archived": false}
+{"repo": "rorkai/app-store-connect-cli-skills", "commit": "c4dde4ddd467f5d7361c7d712089905f4b27fac8", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "heliocosta-dev/revenue-centric-design", "commit": "1942760c2242f609bf63ce2c97204f5a1791bd68", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "rampstackco/claude-skills", "commit": "9d281db6e7a5c4a0084ba89c91633a07f5f7e42b", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "Aryanutkarsh/SeeCode", "commit": "99252b42731e049fc1bbe093c4e508450750b0c7", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "Kotlin/kotlin-agent-skills", "commit": "698af2dc51df8052a29284f14e6494805c23989d", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "felipebasurto/unslop-ui", "commit": "78cf65d311da128c7f0a9ea25f62731056834251", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "Pika-Labs/Pika-Skills", "commit": "affe0a99aea6a5e02df039e336665ccba11718c6", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "N-tongxue/norman-skill", "commit": "274c7bc2d5523a7ad584ba1d826e9e94fe4534cf", "files": ["README.md"], "archived": false}
+{"repo": "Leonxlnx/cook", "commit": "b23cac6fd9439dfddcab61b14808e7bf72549b46", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "Jane-xiaoer/claude-skill-web-clone", "commit": "0269e0e08a3783184ec641d341e7d57065d4a5f8", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "Tomsawyerhu/Chinese-WebNovel-Skill", "commit": "96709f477f4b59be856ebb10bec052dd0452b846", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "mohi-devhub/antivibe", "commit": "9991d12ec52bc0b90eeab893fef27398be1ef616", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "orange2ai/renwei-writing", "commit": "c6566884997f3688478f43ecdac29423757548a0", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "Bhanunamikaze/Agentic-SEO-Skill", "commit": "445c46c268d947fac25c4b57d38aaf723129fe62", "files": ["README.md", "LICENSE", "SKILL.md", "pyproject.toml"], "archived": false}
+{"repo": "superdesigndev/superdesign-skill", "commit": "f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".codex-plugin/plugin.json", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "hujjun/mcd-saver-strategist", "commit": "6e2c462c1fd19ff446676034d5f290486942f8ec", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "Achuan-2/pandoc_docx_template", "commit": "8f94b9938b24bf7aa79e2a8190ef73fa97533f37", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "tenfoldmarc/llm-council-skill", "commit": "0dc03275b0ddf542545da3a9684510fff31df353", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "brianlee0113/hire-your-mck", "commit": "2b393bc611f60e5f052c3ccb0157936045c11f8b", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "feicaiclub/video-spec-builder", "commit": "9e73275b35e827b8f7af4bca900790909d86e63e", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "shang-zhu/violin", "commit": "7a86852ced84624b1849abee6d7444c0904a73ea", "files": ["README.md", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "liustack/modsearch", "commit": "4adb573bfb3332dc05da89debb26ba52fd86d060", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "YangYuHou/github-skill-forge", "commit": "a4d9926c230c13a77fc4582e89bf18f1090cdca6", "files": ["README.md"], "archived": false}
+{"repo": "LifelongLazyLearner/qu-ai-wei", "commit": "4ed6953883aa928997d1772dbf05a7ef5f6ecec4", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "RuoJi6/audit-skills", "commit": "8a66d3c876a00317e3d69174a5f309ed9600a0e3", "files": ["README.md"], "archived": false}
+{"repo": "homeassistant-ai/skills", "commit": "44adb82118b6d802cbc7e64aae15338821654276", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "rossark0/rossark-motion-skill", "commit": "9b20964e32f07f8ac7e2948cd175746fa4a7712f", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "0xpili/simplified-technical-english", "commit": "1e148d670cba46685ad2b4c3f2354a637a7fdbbe", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "ganzhi-black/humanities-thesis-skill", "commit": "9f9c97162e250df8d6c214b828bb973828a2a780", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "limingrui679-design/high-stakes-analytics-decision-lab", "commit": "dae5da5457b9f5e2db87e66e7462da86b6dd7b7f", "files": ["README.md", "pyproject.toml"], "archived": false}
+{"repo": "op7418/guizang-product-video-skill", "commit": "18842e0f49a9eb2b8c00cc065ec37b314e235aaa", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "alchaincyf/steve-jobs-skill", "commit": "903e5d961df639a8deeab45a0a565ee80dedefdd", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "Kappaemme-git/codex-startup-pressure-test-skill", "commit": "247b06546a4beaf5775180e587d8b3e772ea8574", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "komal-SkyNET/claude-skill-homeassistant", "commit": "21126796f5da91d6d18757f0059762a5ab16ccd4", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "olelehmann1337/autoresearch-skill", "commit": "5860fa717f44c85c80647d673f6f3c335facfcf2", "files": ["SKILL.md"], "archived": false}
+{"repo": "Moh4696/inkworks-skill", "commit": "8769b7d4191088a94448294d7bd28ae84d34906c", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "AgriciDaniel/claude-youtube", "commit": "84c3fa6805200632fadb4fe2795ef265511271c7", "files": ["README.md", ".claude-plugin/plugin.json", "LICENSE"], "archived": false}
+{"repo": "dominikmartn/hue", "commit": "6bdb9379166177db818a78f1e7a9688751600ecc", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "LB623/no-negative-echo", "commit": "eba9f1d2b4c19e699786a49427189988ad6d8d65", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "LearnPrompt/luban-skill", "commit": "cea2da3310273d77f92ca884d82beda554f9a6cb", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "alchaincyf/huashu-md-html", "commit": "feeb53ee256672be1b445c8d29dafd64b3aa41ba", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "howseen-ai/claude-motion-design", "commit": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "komako-workshop/digital-oracle", "commit": "8179524b0dda6020b1c3e2e9c925163de15e2e9e", "files": ["README.md", "LICENSE", "SKILL.md", "pyproject.toml"], "archived": false}
+{"repo": "daixudk96-max/agent-skill-gate", "commit": "4f8a45e964b4b1c2908d0957eebaae244a9b26eb", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "agiwhitelist/auteur", "commit": "9bca227df9877e60dc45d49783c8cbd885eccd9b", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "nashsu/autocli-skill", "commit": "d6ca200b5ba65b60cf68153e88b2e9efb7f0f441", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "sunbigfly/ppt-agent-skills", "commit": "13e353776d0ba774eff7c423cc3e529cfe0adbeb", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "dualface/ste-zh", "commit": "14cde9fb0fee053eaf2c6b4e1742a332b0ceff12", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "varunr89/resume-tailoring-skill", "commit": "9a4a0f20f5983d1b533627b8c5191acd1ca0cd89", "files": ["README.md", ".claude-plugin/plugin.json", "LICENSE"], "archived": false}
+{"repo": "coleam00/second-brain-starter", "commit": "74f7544ff064310994f3aa91f75664ce9b970d4e", "files": ["README.md"], "archived": false}
+{"repo": "Kulaxyz/self-learning-skills", "commit": "1304fce375b5d4c4508cab9eea05bbb8b95c38f6", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "agi-now/buffett-skills", "commit": "aeeae92c22c4770cd1277a35d37294c9c2435475", "files": ["README.md"], "archived": false}
+{"repo": "joeseesun/qiaomu-goal-meta-skill", "commit": "f29e0189f2ea03392c50b4f1c7230886bd838a13", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "SynaLinks/synalinks-skills", "commit": "1753284178bf5ca43b86dc89d90f43c9d9109305", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "danilo-znamerovszkij/draw-your-font", "commit": "ef367bb2193b523a03e313b9219e31055558ae70", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "feitangyuan/motion-web", "commit": "536ef6551530ff0c6b091e2b7786d3ecc21f26fa", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "franzenzenhofer/big-arrow-on-the-screen", "commit": "c716faad9e59a89a64d94a7e733c722156a9ff89", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "karanb192/itr-wala", "commit": "7e37e4ee0d6d2804088449c523b443dedccb6fc0", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "GenielabsOpenSource/spine-animation-ai", "commit": "702b71689cac826efee942ee4564fef9560d6ef8", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "komako-workshop/stringers", "commit": "c43a644a4865fd52ee4da3d54de94d18b4e6ad80", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "ythx-101/live-panel-skill", "commit": "d5aa86d8a5729cea2c78f083df672977f168a147", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "mizzlelover/gongwen-gbt9704-skill", "commit": "6a5e47a9077d30aa62d6a1cd511bcac6887a7b75", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "wshuyi/x-article-publisher-skill", "commit": "eb3197d1d8579556aea5018d5c0b141d55fc2df6", "files": ["README.md", ".claude-plugin/plugin.json", "LICENSE"], "archived": false}
+{"repo": "ndpvt-web/latex-document-skill", "commit": "a10a340a87e3df04f749acd9cf55c4d10a1abd2c", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "justinwetch/HIGAgentSkills", "commit": "2206ff935b4affa9ad249a5399a3e8e29f5f6edd", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "nashsu/Viral_Writer_Skill", "commit": "1c76f891fb928ceb22fd101044d100d759f8cee5", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "sarsonj/rodokmen-skill", "commit": "9d3ef0d6a568fab4171c5b8745b481d1f02db58e", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "MapleShaw/seedance2.0-prompt-skill", "commit": "a2ab7fd9b73e1d531fabd7f59f390e8d39dc57a5", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "filtalgo/Filtmall-Shopping-Skill", "commit": "f0e4794729d82525a684504f638ff80a0c46600f", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "forguse/ref-to-pptx-skill", "commit": "e184bf9957871fb722bf7bef210d92142077a99e", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "lhlGitHub/threejs-architecture-effects", "commit": "693ca2ec1193e7355054f14d7deb1427439a24d0", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "AirsupHQ/machine-skill", "commit": "e0bd066ac5beaf48512935de2fc0f0e55636853a", "files": ["README.md", "package.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "kociden/sakurai-skill", "commit": "913dc46b9dedc5e0b12e3834d25d684cf8213f87", "files": ["README.md"], "archived": false}
+{"repo": "xiaofenggan01/aigc-reduce", "commit": "40e0d2d080dd0e7998bbb7275c370e27a37f598e", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "petergyang/video-explainer", "commit": "be2f729161585be2482f6a5699e8cfb47da3daeb", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "TheGreenCedar/codex-autoresearch", "commit": "7f467653f9064948b716e6a6efab26c11a87631a", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "xiaopu-ai/web-design", "commit": "22a4f482cc4caa2394391c0c31ff0aefd1908774", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "WJZ-P/gemini-skill", "commit": "31ea00dd10ca624014cc910b2b19d3468222fdc7", "files": ["README.md", "package.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "ItsssssJack/power-design", "commit": "f0c4143a38787aa33975b0e1811ccdf27d3014a1", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "wangrongding/tv-fresh", "commit": "1263afa7f1e25874f40da440b3748f16c81a6f3a", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "blader/napkin", "commit": "27fa60a895de4383b26a539136bc983155cb979c", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "leonardomso/rust-skills", "commit": "0e94a9e517cb2539bfd30694f5d785f610c27374", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "yuwen-cool/yuwen-publish-precheck", "commit": "b9efdc6bc1938b40ad1c556fba65c562fc182be0", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "zarazhangrui/beautiful-feishu-whiteboard", "commit": "6989843b355ac92ebbd4f66166189a001e61e9b5", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "sloemo01/diorama", "commit": "a4cb0784a13ee51d00df04f3bc6d4fe461ac6b07", "files": ["README.md", "package.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "nuyoah-ai-works/nuyoah-xiezhen-prompt", "commit": "7482a14074bcffb9fed8eb8fe2ddcdc4ac2e980b", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "songsummer920-dazzle/three-scope-map-skill", "commit": "f8c93697c010801e203c9b9f49f6ef2e889ee6fb", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "SamuelZ12/research-sources", "commit": "d0b03f77c9c8cf14326523411c938f0d426c144e", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "AgriciDaniel/claude-shorts", "commit": "a369fad9d84287edbb8fa3ab515f268e770f683b", "files": ["README.md", ".claude-plugin/plugin.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "agentenatalie/get-job.skill", "commit": "c4a1572bf26c2863956528624ceff7568b2fe83e", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "gokayfem/shader-skills", "commit": "b57fd269565ac76c9a53acea7cf9fced1c74ba43", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "flowful-ai/cad-skill", "commit": "ebc80490a67b566b30c4a22407acd9f569650958", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "erkamyaman/rea-games", "commit": "e4ae2ef5576996ab5a6ab00a619cc8ceddcae34e", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "JamesDimachkie/make-the-film", "commit": "04f6df4952349a4f6a3abfb4e542f7e1d3817f78", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "WantongC/journal-adapt-writing-skill", "commit": "cc79265b0acc21bc488c4c3004d89113cf19335a", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "hanlulong/econ-writing-skill", "commit": "f2bf7a22c5e3b37921a5e6c73bd1fb380a5e00e8", "files": ["README.md", ".claude-plugin/plugin.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "runningZ1/union-search-skill", "commit": "62360af36fbf7874fc4a7e9f756eb16b73a4696c", "files": ["README.md", "package.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "maobao-ai/banana3-25d-parallax", "commit": "2a1ba90399a819f10e8036a2469c1ebd991717e9", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "docwriter-org/plain-writing-skill", "commit": "7bd9f882262a242433fd8fb8a32bc9189fe1dc0a", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "masonmosen/muse-video-prompt-skill", "commit": "e184502501b0c2599117d5b6d1540797922c9792", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "MobiusQuant/OpenMobius-skill", "commit": "6b060a5658c024e5b79d529c1d05bc9bf97f072e", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "leenbj/novel-creator-skill", "commit": "a327428ea26962163f823ad74001243f91bc7738", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "GiMi-Xiaomi/gimi-illustration-skill", "commit": "0f602eaf5c50c8b0c7a4619ce53095cfc9e30622", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "TingxiYu/academic-figure-skill", "commit": "1df9940dd01ac939f072b12fe28d6353b79b90f9", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "88lin/computer-repair-skill", "commit": "a163120503ec7b192daf82c64ce434f0c5b060f2", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "HRuiCcc/RuiC-card-skill", "commit": "8f31e323ccab637671ee5553772873d448868dd4", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "assafkip/claudemy", "commit": "f3f508d415e987f38a515e2326580c927a538a9c", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "daha1216/dsh-adult-tension", "commit": "bb627fa41143661d8010609f3f03be47228151b3", "files": ["README.md"], "archived": false}
+{"repo": "dmmulroy/cloudflare-skill", "commit": "97a85fdde7fe9695fbcba0c6bfde18dcdb5993d7", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "louisedesadeleer/clipify", "commit": "4cf39e798693c1e4c810f942ad7d2d6d019c4bd7", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "s0xDk/refactoring-ui-skill", "commit": "48872143abb0a8feb6d9bf58e222afbd800210b0", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "FengZhenfei/carrel", "commit": "eb2a12cdf656a4e5dec9fed4c735036f2755ea14", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "levineam/qmd-skill", "commit": "a2daa499d21d672465af5852caebe68e94d917bc", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "joeseesun/qiaomu-design", "commit": "ccd9cecb5b1f1e994eebf7bd814f2f0c35fe3bea", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "Cindyzhan1/domain-aware-product-research-skill", "commit": "0e40fdb48086ddaf3a9ac365c133102cbcfdc563", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "bybit-exchange/svg-diagram", "commit": "c30c9e3bc9a70f2b77b60c7ea27157de3a88d81a", "files": ["README.md", "package.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "Wechat-ggGitHub/wechat-claude-code", "commit": "50143077c012352115398d446c12a0e3a9af6d12", "files": ["README.md", "package.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "meodai/skill.color-expert", "commit": "5bf7c7704d56bccc6aeea38c36bcf449abe56a6c", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "ceorkm/mobile-app-ui-design", "commit": "0ad61f025fc647417d4b8fb0ca786cb493c5156a", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "samyost1/3dicon", "commit": "2517b79807859b0e9034d4d384b008008addbce4", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "Doryoku1223/lunwen-skill", "commit": "b8dd1089f45b092fd08dce61dffc1c56e8ec80b1", "files": ["README.md", "package.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "Ming-H/yinyuan-skills", "commit": "b091c8861a148b8260dedfbd06fc10daf7f886fc", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "ryanfrigo/kalshi-ai-trading-bot", "commit": "df29b33d895ce1887403ebd4d1406b7f77b8343b", "files": ["README.md", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "YangYuHou/StudyAnalysis-Skills", "commit": "f8f8ce80c79054d5a62f2d1f15319d1ebe44cb2f", "files": ["README.md"], "archived": false}
+{"repo": "JinGuYuan/jinguyuan-dumpling-skill", "commit": "eb52c0a05b777960c545773e30d95a913795ffd6", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "aibox22/readmeX", "commit": "1a4f1201edd9b6b8a5395fb083c08784c4ef2109", "files": ["README.md"], "archived": false}
+{"repo": "lewislulu/llm-wiki-skill", "commit": "d7751c0a2bb4c58d0808ccd6ddae2fdcc0de4824", "files": ["README.md"], "archived": false}
+{"repo": "Clipcat-ai/clipcat-skill", "commit": "7f850cae569dfe52c3d80be1fa454727b3228e7a", "files": ["README.md"], "archived": false}
+{"repo": "ramziddin/solid-skills", "commit": "94978c9cb06da1cb643ee4fe8a83bc8bac97c0a8", "files": ["README.md"], "archived": false}
+{"repo": "Sunghwan0112/spritecast", "commit": "7f40a7e6bcf4b68ee58791a9bd5e30ba1115bdd3", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "jalaalrd/anti-ai-slop-writing", "commit": "63255f9bbb75a265dc5786a04535cd033f487756", "files": ["README.md"], "archived": false}
+{"repo": "ksimback/tech-debt-skill", "commit": "5a15c1ca4a929b2759461c218478de391a8bda0f", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "zhuyansen/wx-favorites-report", "commit": "639dfde6fa985343588700ca4a65026f16d40e73", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "nick-vels/skills", "commit": "5ed4b7989bd9c4ba803b0f3e6d69064ffc0826bb", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "Unclecheng-li/AI-Animation-Skill", "commit": "4b107ddc68deacb7201cf1975d7e9b487cb2bf75", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "coldteadotai/abide", "commit": "f68770de8af8bb885f94d513c8989e5bb67e6b7f", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "WoJiSama/skill-based-architecture", "commit": "17612cb251be9be1ece04a63ca1fe8f1602eab85", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "Nyxera0x/cutaway", "commit": "5d8f1c6efe0ed65a8fc7647a7a2a3ee9fbb4d20a", "files": ["README.md", "package.json", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "AbdelStark/awesome-typesafe-jev", "commit": "da04984b7e8a1a05197df1d8432aac7b8650f4a0", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "edisonmbli/refactoring-ui-skill", "commit": "6a699669ce391c7901ca74a9935bc3641eceb496", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "umutxyp/Seo-Promt-Master", "commit": "056c9ec043a488051879d788d19ffc586cc3a5ec", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "aldefy/compose-skill", "commit": "6e838c050468b8e4c1988f121033775326d38f20", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "sleekdotdesign/agent-skills", "commit": "fd46bd2eaf28707c339eda1f6b832a12b2b63e5a", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "win4r/video-director", "commit": "4ea7a14f5ef164587c39447387d270cd56a5c88b", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "brockmartin/roblox-game-skill", "commit": "3f38c3f6cce34d325b7e504bb7f39f41051d4c47", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "zarazhangrui/youtube-to-ebook", "commit": "7f67fd6b55a272012df3767cf6d8c54bd2d7a9f3", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "sv-number/skills", "commit": "6b70fe2e1c233d26025b40815d679482e3981a42", "files": ["README.md", ".claude-plugin/plugin.json", "LICENSE"], "archived": false}
+{"repo": "zairuilab/consulting-deck", "commit": "d25dd54913bc631b650f813b2f174d7eb111ceec", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
+{"repo": "openai/plugins", "commit": "31d70cc1dabdeb08f4e12e9b2209de4d262e7f96", "files": ["README.md"], "archived": false}
+{"repo": "thedotmack/claude-mem", "commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "nyldn/claude-octopus", "commit": "cb4d7c1f901f6d639c6568bc312f5f073c5151d2", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".codex-plugin/plugin.json", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "revfactory/harness", "commit": "92d9f1b29e7af81acebf51a9fcd1832e739a1414", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "kenryu42/cc-safety-net", "commit": "06a6639e3162486c4abd05656498d100262c3897", "files": ["README.md", ".claude-plugin/plugin.json", "package.json", "LICENSE", ".codex-plugin/plugin.json", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "zilliztech/memsearch", "commit": "e40301d10f668249a1a3c8b350d94c46a10348bd", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "gmickel/flow-next", "commit": "e47f2b04bfa296d5743bd925b0700dc8185450f5", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "novotnyllc/dotnet-artisan", "commit": "0baeac5b11f3c6960a968cd2286a2b0b4d5280a5", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "AgentDeskAI/browser-tools-mcp", "commit": "2b30d11677e73e09bfab72c479be83f2836da425", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "Alishahryar1/free-claude-code", "commit": "5ef29f542c94bf5950ef5e5b10a781abed0309e5", "files": ["README.md", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "Eigenwise/atomic-agents", "commit": "03824346a82d3155df4779ee416f5c32b0b20914", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "BrowserMCP/mcp", "commit": "a51ddc4ee2210b102468a52b114e6f00e5bd206e", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "ChrisWiles/claude-code-showcase", "commit": "a95518f0cb67e86230119da40429169bc4c35a6f", "files": ["README.md"], "archived": false}
+{"repo": "ChromeDevTools/chrome-devtools-mcp", "commit": "09ccf1c00bcbe3fa8d4d89fd1313c6cca69bc0e9", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".codex-plugin/plugin.json", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "OrchestratorInc/agent-orchestrator", "commit": "b2515dcfbb98d6cf8093b7db820efd2f7defd1de", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "composio-community/awesome-claude-plugins", "commit": "c511c77b6e4860bc076e5c5b3ac55c51030d602d", "files": ["README.md", ".claude-plugin/marketplace.json"], "archived": false}
+{"repo": "DeusData/codebase-memory-mcp", "commit": "e34b1d78bac04bed4097e35c64dcdaa3b40d1874", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "EveryInc/compound-engineering-plugin", "commit": "e0f0e825bed60dbbee0f3d3a2463e2c6975aea39", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".codex-plugin/plugin.json", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "IvanMurzak/Unity-MCP", "commit": "e54d1b1f10ff5eb0401ea6ccb24bda91e6f7a965", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "Manavarya09/design-extract", "commit": "a6e441460743aa0db478f01363b2c6876bbd761e", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "NousResearch/hermes-agent", "commit": "07ff4c21706bff404d6de7fc4d7b8bdd932e4e21", "files": ["README.md", "package.json", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "Panniantong/Agent-Reach", "commit": "3bf3f00078d32d023b3ee150906e7cd006312e8a", "files": ["README.md", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "PatrickJS/awesome-cursorrules", "commit": "b044f956f021b6e8877f16781bcfc466a6a120e9", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "VoltAgent/awesome-agent-skills", "commit": "ed7e4fc0abbfe943a98e814c1de56661e4389260", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "VoltAgent/awesome-claude-code-subagents", "commit": "ed74d115b7fb7026a22a4f816a8e3250f425e3b4", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "WenyuChiou/awesome-agentic-ai-zh", "commit": "ece39c99bf151f92b915380532dda0c758b46155", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "YishenTu/claudian", "commit": "84284dbc1a09bbd875c50487019136f51bad9517", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "aaron-he-zhu/seo-geo-claude-skills", "commit": "3a1578a63cdde8037ee16d32a3ea9f808eae6bd0", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "affaan-m/ECC", "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".codex-plugin/plugin.json", "pyproject.toml"], "archived": false}
+{"repo": "agenticnotetaking/arscontexta", "commit": "2acfd5cc4473c4d06c46be63df748e77e00e2746", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "anthropics/claude-plugins-official", "commit": "c976f697a0dd0ea98e9836908c6954f490674239", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "anthropics/financial-services", "commit": "18162e3e891fc005e5e44523e392e73a1a202da8", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "anthropics/knowledge-work-plugins", "commit": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "antvis/mcp-server-chart", "commit": "e2a8fb7c185e17c75c067817ff1a2acfddf49aa1", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "atilaahmettaner/tradingmcp", "commit": "898ccd33fcefedd9df80b4bc111e35a81adc8938", "files": ["README.md", "LICENSE", ".codex-plugin/plugin.json", "pyproject.toml"], "archived": false}
+{"repo": "automazeio/ccpm", "commit": "0bcfabb516913b6d484f20a8c9e449fae8e0c0ee", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "awslabs/mcp", "commit": "a786d21c065894be87041ee9570e35a90a083704", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "bethington/ghidra-mcp", "commit": "1a93e25c74bd6a0258c6a12104971c4f21ec3824", "files": ["README.md", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "blazickjp/arxiv-mcp-server", "commit": "1ee85601ebd3f3889254cc82489e0ea1a74bf30a", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json", "pyproject.toml"], "archived": false}
+{"repo": "brightdata/brightdata-mcp", "commit": "613bb8da7bf85b1872818a3417972d72707869fa", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "caliber-ai-org/ai-setup", "commit": "f5dbc002022a8a10acad25c1cce23ddefdc19d0d", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "catlog22/Claude-Code-Workflow", "commit": "07491b04ac30c9a2d887f443661288b1b7520832", "files": ["README.md", "package.json", "LICENSE"], "archived": true}
+{"repo": "chongdashu/unreal-mcp", "commit": "4e5f00da50733190481311e254d16d137a84ef33", "files": ["README.md"], "archived": false}
+{"repo": "chrisryugj/korean-law-mcp", "commit": "b0dc34a411bd8053b427ad8e391cf3cfdb6e2e44", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "cjo4m06/mcp-shrimp-task-manager", "commit": "8a3be6bced310c7b660e5cfc3f42e4e5e45f2f61", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "code-yeongyu/oh-my-openagent", "commit": "1b2d2da687bca6e46c0769e19f65e331be7f1612", "files": ["README.md", "package.json"], "archived": false}
+{"repo": "czlonkowski/n8n-mcp", "commit": "e3e70ba11af4621674179a659451806da9801739", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "davepoon/buildwithclaude", "commit": "b99a9f79ff3ca4d9cc8e42ca35b51730c69c34d8", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "diet103/claude-code-infrastructure-showcase", "commit": "07f75ce3c301259e857343596e7883b8ce5a9f50", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "doobidoo/mcp-memory-service", "commit": "4e48c94ac2beebfb21c1bd2c6d97000676f7e846", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "evalstate/fast-agent", "commit": "601b284744f77bc73fd5b5df9f3da4d0e64a2a56", "files": ["README.md", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "exa-labs/exa-mcp-server", "commit": "54b04a646d08d8b4d9ec7a480ff5333621ff9958", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "f/mcptools", "commit": "e7bd7246118384095ba22fd219ff38a1bf1cb792", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "firecrawl/firecrawl-mcp-server", "commit": "8e9582e9775c57836c38f0d30b7cc1782385b84a", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "firerpa/lamda", "commit": "179949837e89331fe42e0798aa40ec3c811b874e", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "flyeric0212/cursor-rules", "commit": "f7a354d1185e065715168b08f6439845d5fb391c", "files": ["README.md"], "archived": false}
+{"repo": "geekjourneyx/md2wechat-skill", "commit": "f5d29d5b2cd664ab2e08b4b1d7d85ed225215ddf", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "getsentry/MobileBuildMCP", "commit": "2998ac77ebbca59544e88a27f34bfb830db9d924", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "github/github-mcp-server", "commit": "4a307cb0dcac677c66d1df04b346a3745bcceefb", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "glitternetwork/pinme", "commit": "7822b0501607786958ecb458f3bd02a061933efa", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "haris-musa/excel-mcp-server", "commit": "43d580883e9cf8417952b1806b876300edde0d0f", "files": ["README.md", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "hesreallyhim/awesome-claude-code", "commit": "85a5ff9905f087bd0484e7b49ef59d7dc82596c7", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "itsmostafa/aws-agent-skills", "commit": "3ee171adbe5ce02086fec9fde0b437a30958f34f", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "jarrodwatts/claude-hud", "commit": "4669accbf2e8530a2dd80bd992787146cc43c987", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "jeremylongshore/tons-of-skills-marketplace", "commit": "4e54a9b330178492d5712b9869f1e013fbfa728a", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "jnMetaCode/agency-agents-zh", "commit": "2994192a4a95bfafcd3239c72b8d170bf1ceb762", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "kodu-ai/claude-coder", "commit": "60c1a717992c1a597850d1e3671dc0491eab02ed", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "korotovsky/slack-mcp-server", "commit": "b88c0de3f706f4f07337c9eda7133c736d1c9524", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "kyegomez/swarms", "commit": "c2379302f7067d54320f8d42c3cb71c8fa4f1223", "files": ["README.md", "LICENSE", "SKILL.md", "pyproject.toml"], "archived": false}
+{"repo": "liaokongVFX/MCP-Chinese-Getting-Started-Guide", "commit": "a911d8ce250fe00b050bda8fdb37aed71dbc0966", "files": ["README.md"], "archived": false}
+{"repo": "lst97/claude-code-sub-agents", "commit": "96f5a506793d1c2e4a66c3ec3ce63c2cd2667728", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "mcp-router/mcp-router", "commit": "7d6cd4e5e7e73ef54b938c29d14e0cab64850fae", "files": ["README.md", "package.json"], "archived": true}
+{"repo": "mcp-use/mcp-use", "commit": "3e92b854a8ddee2b7a0dcaa25345124d0a21a595", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "metatool-ai/metamcp", "commit": "05818ec2767b946f98d280ae9cefa401f0362d62", "files": ["README.md", "package.json", "LICENSE"], "archived": true}
+{"repo": "microsoft/mcp-for-beginners", "commit": "b4051248bfa54b80aa204f525d5460a023653d22", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "minsight-ai-info/AI-Search-Hub", "commit": "afcc7411335c8b194e309f06af7d189448d0b0e2", "files": ["README.md", "SKILL.md"], "archived": false}
+{"repo": "mrexodia/ida-pro-mcp", "commit": "127f4da7aaad8a5eceee98b28a82f7387d22cb4f", "files": ["README.md", ".claude-plugin/plugin.json", "LICENSE", ".codex-plugin/plugin.json", "pyproject.toml"], "archived": false}
+{"repo": "op7418/CodePilot", "commit": "7817ec47e60205620349aa7e2944bb5f3cc1407b", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "open-webui/mcpo", "commit": "8b498e5b756048d9139705cf2c516b4d837badb5", "files": ["README.md", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "openags/paper-search-mcp", "commit": "cab1b5cc276a0cd004a0044003926a6440088049", "files": ["README.md", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "openai/codex-plugin-cc", "commit": "db52e28f4d9ded852ab3942cea316258ae4ef346", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "ravitemer/mcphub.nvim", "commit": "7cd5db330f41b7bae02b2d6202218a061c3ebc1f", "files": ["README.md"], "archived": false}
+{"repo": "rohitg00/agentmemory", "commit": "d23b2d1a771bccb23cd86aca5d182ffdfaf61482", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "rohitg00/awesome-claude-code-toolkit", "commit": "ebdf1d596d2cde5c5cceb32177e8d1cf4829e7d9", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "rohitg00/pro-workflow", "commit": "065f11b3ff39d29bc1a8b8026f8c09316fccc2c8", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "samanhappy/mcphub", "commit": "ea4c6499be33ee07c000f9c890ad9861d71193fc", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "sanjeed5/awesome-cursor-rules-mdc", "commit": "10e950d5be38157309da2a56659c238d7bc5026d", "files": ["README.md", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "sparfenyuk/mcp-proxy", "commit": "b669f07818d45166004a62f4dd0854ca44d945c5", "files": ["README.md", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "stickerdaniel/linkedin-mcp-server", "commit": "7f33cae6b92bc23175817bac4424626b05dcb023", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "tadata-org/fastapi_mcp", "commit": "e5cad13cabfc725bbcb047e526816d887d96da62", "files": ["README.md", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "taylorwilsdon/google_workspace_mcp", "commit": "cfe5b4cc1fe131eda2fb265b86a6c6d6169ca776", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".cursor-plugin/plugin.json", "pyproject.toml"], "archived": false}
+{"repo": "teng-lin/notebooklm-py", "commit": "f72b808af26004b34bf2e350470bdb48450c4535", "files": ["README.md", "LICENSE", "SKILL.md", "pyproject.toml"], "archived": false}
+{"repo": "travisvn/awesome-claude-skills", "commit": "1da55aa810f206d3fe2005e7e3989b15a275d942", "files": ["README.md"], "archived": false}
+{"repo": "vercel-labs/agent-browser", "commit": "8e9f220d597179f9176e1b0c99f569fd2ef40f8e", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "wonderwhy-er/DesktopCommanderMCP", "commit": "7dc1199ca663159fe57770a0b8b3ca78b715c908", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "wshobson/agents", "commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "xpzouying/xiaohongshu-mcp", "commit": "9aa836622fd496c74d2fe04c38c0a8be082e59f5", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "ykdojo/claude-code-tips", "commit": "577ac89252195d61283b334c4b9d292b52c82203", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "yusufkaraaslan/Skill_Seekers", "commit": "7c9da8f5baeb99c1e99f73641eb5ff51ed4b6d23", "files": ["README.md", "LICENSE", ".codex-plugin/plugin.json", "pyproject.toml"], "archived": false}
+{"repo": "yzfly/Awesome-MCP-ZH", "commit": "62cd32c9b0501cf67628036c594bf1333187553a", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "zebbern/claude-code-guide", "commit": "45edcb2ef8f7200c00231cb7804f308d66978b84", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "zhayujie/CowAgent", "commit": "a973992dd454a7c16b3f91d2778fb31c9406b3f0", "files": ["README.md", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "zinja-coder/jadx-ai-mcp", "commit": "e2275bfb47afbc9e6b7022a19e78456b1ff7f078", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "Mcp-Brasil/mcp-brasil", "commit": "2efb258370b125bbf190884283ae10f209b9d335", "files": ["README.md", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "nexu-io/open-design", "commit": "5898d2fe6b4fe3696dac5b813a52a2ddeabbff45", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "SamurAIGPT/Generative-Media-Skills", "commit": "66b55e2a27ee554667ec255782922bae72882cc8", "files": ["README.md", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "FlorianBruniaux/claude-code-ultimate-guide", "commit": "dc3b02ac53651c4aae9e378d03b45a5b27005bfd", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "grab/cursor-talk-to-figma-mcp", "commit": "ddd90f3a6d454ea0b2fc29f1b084f50fd062b880", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "jgravelle/jcodemunch-mcp", "commit": "bf974581560d8a852d53401bc084df0f538fad93", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "zhizhuodemao/js-reverse-mcp", "commit": "bf7dc506e8743ba1ec5bd3325c91818b9192e40e", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "NevaMind-AI/memU", "commit": "a2a264b3291392fc33456b4815a099a97057beef", "files": ["README.md", "SKILL.md", "pyproject.toml"], "archived": false}
+{"repo": "anomalyco/models.dev", "commit": "a5ff9afe3d96cd08628270a40b7833c298c4dd2d", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "evolution-foundation/evolution-api", "commit": "182c255ae351ff31043d7d6b872799b809338c42", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "jdx/mise", "commit": "7ad1c24dad8c925b97be649ffc37d8e59797732a", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "microsoft/aspire", "commit": "74bebabc443bb753a1943f7f816109dfb1702e1b", "files": ["README.md"], "archived": false}
+{"repo": "passportxyz/passport", "commit": "64729991fe3649d15c3337bef7ce17e6ff8e28c9", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "penpot/penpot", "commit": "31c139b49f349699cb838968c8504f0f6813a360", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "userdocs/qbittorrent-nox-static", "commit": "1ee31c79df6e3af8a39ad9b3a6bf48c4109655b7", "files": ["README.md"], "archived": false}
+{"repo": "xbtlin/ai-berkshire", "commit": "7808610e5b752944f4c398fc58cf0eb0c6404900", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "ai-job-search-dev/ai-job-search", "commit": "fbd3cf548eb2348f30af8e50d994a8a339720237", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "MinishLab/semble", "commit": "c1a1b5b447831df3f49ea8a6e8661fb61887f893", "files": ["README.md", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "TencentCloudBase/CloudBase-AI-Toolkit", "commit": "42dfa448be13987ab6e2e4c44f29ce838c67bd12", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "bpg/terraform-provider-proxmox", "commit": "6c271906509a37f5e67095c567d9f2ef1575c7b6", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "ludoguenet/laravel-zap", "commit": "bf070c9c9faf6d2a926677e382b2a7b682817abd", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "omnigent-ai/omnigent", "commit": "2e3a6af4687b9338d319e55431a2875aa2a6ebdf", "files": ["README.md", "package.json", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "wesammustafa/Claude-Code-Quest", "commit": "287b474b2cb34356cf032a43676f859c3144c4c1", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "jordanrendric/claude-video-vision", "commit": "4a4f99016f249a24018cd19b66531ebbcd58024b", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "quemsah/awesome-claude-plugins", "commit": "58d5d3519c42abd0c519afe519bd4486528a995c", "files": ["README.md"], "archived": false}
+{"repo": "volcengine/OpenViking", "commit": "435740bffe4c27b4a76979998ab3002d1047f475", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "apify/apify-mcp-server", "commit": "333b30886a42d7ed574660a9e9851bc8c4a073a1", "files": ["README.md", "package.json"], "archived": false}
+{"repo": "herdrdev/herdr", "commit": "fc0f99a5c54e40e60270c4f91c20ebaef03bb924", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "unpoller/unpoller", "commit": "b1842f6cca79197137f55d6272733c6d57080eed", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "NanmiCoder/cc-haha", "commit": "2c3e692cced572efe7b3e414db03063811f045f3", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "NVIDIA/SkillSpector", "commit": "87229b3e73177bf1970d27915b3716ecb3d78eb9", "files": ["README.md", "package.json", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "JuliusBrussee/cavekit", "commit": "fded8c5ecb3af60e4c818c193f22995503dc540b", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "Leutenegger/book-to-skill", "commit": null, "files": [], "archived": null}
+{"repo": "Devin-AXIS/iPolloWork", "commit": "ced505f6c8c428bd0a6cc772ee6bcc60bcfbd894", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "rohitg00/awesome-claude-design", "commit": "7f60ee56b9340f8c2671a08c2d8aab4037546a64", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "sashiko-dev/sashiko", "commit": "aef5d9cbcad610808b1bdfbc37be888f11719e40", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "CopilotKit/CopilotKit", "commit": "c66217915f5bd556d8a376f85a5c425c00d0abe3", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "HiEventsDev/Hi.Events", "commit": "f2cda39b7ee60de53425206ff9dcd42d6563bcec", "files": ["README.md"], "archived": false}
+{"repo": "MervinPraison/PraisonAI", "commit": "bdcb1dd8aa77d8cd52502237df1eece5794cb411", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "NVIDIA/Megatron-LM", "commit": "f6b3229a0192d540d9006d87603584480102c627", "files": ["README.md", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "Openpanel-dev/openpanel", "commit": "a38958421c33b17e1b992af5ea18156b0152b4ec", "files": ["README.md", "package.json"], "archived": false}
+{"repo": "anomalyco/sst", "commit": "6bb81a17bc1525978f6328a674abb3751836b8df", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "coreui/coreui-free-bootstrap-admin-template", "commit": "d4003cd8efe2a4173cb36c5ed55c4e5faec22e77", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "coreui/coreui-free-react-admin-template", "commit": "2609f5995035973e00c16ec723165a5fff87cceb", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "elizaOS/eliza", "commit": "334fa822c88efa3b31202bbf18d382dac66abe47", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "forem/forem", "commit": "c92dfa9df21d80d574602fde3e33b959112a39c4", "files": ["README.md", "package.json"], "archived": false}
+{"repo": "fossasia/eventyay", "commit": "d378d1c89ad44e2169eefe1e064a4d36a58aa951", "files": ["LICENSE"], "archived": false}
+{"repo": "goadesign/goa", "commit": "4e55f2f3c3ab35c8a7bde12a8b1d0b7edaccfe41", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "google/filament", "commit": "e0f90eb519105fa148c750c0f771fce2404043ed", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "happier-dev/happier", "commit": "a0f565305b48b1b09f5b44527c44a423ec7266d1", "files": ["README.md", "package.json"], "archived": false}
+{"repo": "hudy9x/namviek", "commit": "4806639d71fb344d843547e2db06cbd04922aa08", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "hydralauncher/hydra", "commit": "deb8057f9e988438f71918b47236794f2cea7d17", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "laradock/laradock", "commit": "0fd82a558b314346be12bd9ad9325abae218478c", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "lukevella/rallly", "commit": "8100da1d11e996db3a7c20e976a70b2ea680ba78", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "medusajs/medusa", "commit": "8324aabec6ed9befe10203d327111e259c263533", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "michaelshimeles/ralphy", "commit": "506eea0e7d72c8eeb96dd2f697363bef396add34", "files": ["README.md"], "archived": false}
+{"repo": "morphik-org/morphik-core", "commit": "9f9ddccd4c853917fe3a429bcce996a2fc35af45", "files": ["README.md", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "rocketride-org/rocketride-server", "commit": "8f3377c2e6b05658f9dfd3fed79e7cb891e046a0", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "sceneview/sceneview", "commit": "c566782b3c642fc9c2c618c9b80263ca94b54410", "files": ["README.md", ".claude-plugin/plugin.json", "LICENSE", ".codex-plugin/plugin.json", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "supabase/supabase-js", "commit": "55f0ccbcc6053ef2f53b129ff11d5a50e810ea26", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "trycompai/comp", "commit": "7603fd4508c80f8a843fd4a8fae4df00d699b8eb", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "unipds-engenharia-de-ia-aplicada/engenharia-de-software-com-ia-aplicada", "commit": "ff965a616288f8f720f6991f0d34610e68e61856", "files": ["README.md"], "archived": false}
+{"repo": "zitadel/zitadel", "commit": "161b478bceb60aa9d91fba3a1d58347fb0227f71", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "Gaurav-Gosain/tuios", "commit": "e743500894400d36564ca0be3aed5d9a89b38e73", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "liyupi/ai-guide", "commit": "d0b1caf7165d5fd1117117c8b46319909bc5f1af", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "marcus/sidecar", "commit": "8d4a46453ee7643a6a598aab3e256b4157983a40", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "Kuddev/pebrel", "commit": "81a9745a1806b9ee2a1b4fb0da0198f743a30d91", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "hashgraph-online/awesome-codex-plugins", "commit": "d1ad68dc0fc9d24048d6e76166771dee89e4e09c", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "jezweb/claude-skills", "commit": "1260fa7439b36b18dbf16648ccc7fb44783f6c23", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "tradecatlabs/vibe-coding-cn", "commit": null, "files": [], "archived": null}
+{"repo": "TabularisDB/tabularis", "commit": "e29ae63c734646e3e63b883016e384e9e96b07ad", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "hoangsonww/Claude-Code-Agent-Monitor", "commit": "d0af34a68472921bd7e1689a67d2e2a1702800aa", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "samuelgursky/davinci-resolve-mcp", "commit": "0528504f5485e58dfa662418e13b2099172cf086", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "oss-invisible/playwright_mcp", "commit": "e8dfee4080e055be220ef5fa2ab9c2578a77d38b", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json", "pyproject.toml"], "archived": false}
+{"repo": "irinabuht12-oss/google-ads-meta-ads-mcp", "commit": "a4911a848c5c698484f6d02b84e1585010895a44", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "kharmanskyi/open-steps", "commit": "4add66dcf38f5d6cfc52b4afd5b8051579e5b1eb", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "54yyyu/zotero-mcp", "commit": "9c67ea98631ccecb9090d048a8f91cbb1d6382b6", "files": ["README.md", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "FastLED/FastLED", "commit": "aa58b0e62b7b8a6ae484c2b72ac3c8f4c3b1eb33", "files": ["README.md", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "agent-of-empires/agent-of-empires", "commit": "2ac5dd141735eb73b1deadc47a198f8474de4fc8", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "microsoft/power-platform-skills", "commit": "69722848c54087a342bf298fde15da53944a7828", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "Claude-Guardian/Claude-Guardian", "commit": "636ab9fac5dffcb63c9962cd16fb22ed3b5a0c88", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "kajisho5/ffmpeg-skill", "commit": "041d3f3a8ef97c76a248ea68db72eff2271f3cf9", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", "SKILL.md", ".codex-plugin/plugin.json", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "mobile-next/mobile-mcp", "commit": "4a4dce42f77c20800fc0e2429e59d71c6696c2fe", "files": ["README.md", ".claude-plugin/marketplace.json", "package.json", "LICENSE"], "archived": false}
+{"repo": "zhuyansen/awesome-claude-video-skills", "commit": "74d782d9c0b4e5b1f8fab7ec5840d2efe0a37189", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "ChatCut-Inc/agent-plugin", "commit": "e75ca299953b83600264275bd2ac8e405de11f96", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "OpenOSINT/OpenOSINT", "commit": "63a07d582b8be42971d067684e548bd663c21486", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "davila7/claude-code-templates", "commit": "f9ad69008a2f5f81654d40968d884788fdef4608", "files": ["README.md", "package.json", "LICENSE"], "archived": false}
+{"repo": "mksglu/context-mode", "commit": "235fd2fdeeacfcda6bedb32814508758d5b0e1d4", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "package.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "ccplugins/awesome-claude-code-plugins", "commit": "5bd4f168edf7c18a8303cbfde20708ff62aabc4d", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "onehumanbeing/esp32-iphone-agent", "commit": "2c085935a90fe2bcbcabe1a73fb2e7b8268b815b", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".cursor-plugin/plugin.json"], "archived": false}
+{"repo": "osaurus-ai/osaurus", "commit": "d94272ef28ae41131057d1a3927dd7b143f94fa7", "files": ["README.md", "LICENSE"], "archived": false}
+{"repo": "alexeyw/lot-map", "commit": "55768fe68a5fcb04785f99094bbfbfed1ccf04ac", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}
+{"repo": "nykooi1/vibe-wise", "commit": "eefb53df406ab89e31444684ff32c1df205221f8", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
+{"repo": "ahujasid/mcp-for-blender", "commit": "7bb410676253997ff174edc08a460f7e49baeeea", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE", "pyproject.toml"], "archived": false}
+{"repo": "erkamyaman/safe-anything", "commit": "95404f544d3c271c153d6ef7c925984a8b2db8a5", "files": ["README.md", ".claude-plugin/marketplace.json", "LICENSE"], "archived": false}

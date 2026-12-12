@@ -1,0 +1,341 @@
+{"rank": 1, "id": "mattpocock-skills", "repo": "mattpocock/skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 2, "id": "superpowers", "repo": "obra/superpowers", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 3, "id": "ecc", "repo": "affaan-m/ECC", "assistants": ["claude-code", "codex", "cursor"], "status": "ok"}
+{"rank": 4, "id": "hermes-agent", "repo": "NousResearch/hermes-agent", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 5, "id": "andrej-karpathy-skills", "repo": "multica-ai/andrej-karpathy-skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 6, "id": "anthropics-skills", "repo": "anthropics/skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 7, "id": "ui-ux-pro-max-skill", "repo": "nextlevelbuilder/ui-ux-pro-max-skill", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 8, "id": "graphify", "repo": "Graphify-Labs/graphify", "assistants": ["claude-code", "codex", "cursor"], "status": "ok"}
+{"rank": 9, "id": "taste-skill", "repo": "Leonxlnx/taste-skill", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 10, "id": "caveman", "repo": "JuliusBrussee/caveman", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 11, "id": "agent-skills", "repo": "addyosmani/agent-skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 12, "id": "claude-mem", "repo": "thedotmack/claude-mem", "assistants": ["claude-code", "codex", "copilot"], "status": "ok"}
+{"rank": 13, "id": "agent-reach", "repo": "Panniantong/Agent-Reach", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 14, "id": "open-design", "repo": "nexu-io/open-design", "assistants": ["claude-code", "codex", "copilot", "cursor"], "status": "ok"}
+{"rank": 15, "id": "archify", "repo": "tt-a1i/archify", "assistants": ["claude-code", "codex"], "status": "ok"}
+{"rank": 16, "id": "career-ops", "repo": "career-ops-hq/career-ops", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 17, "id": "last30days-skill", "repo": "mvanhorn/last30days-skill", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 18, "id": "awesome-claude-skills", "repo": "ComposioHQ/awesome-claude-skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 19, "id": "humanizer", "repo": "blader/humanizer", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 20, "id": "free-claude-code", "repo": "Alishahryar1/free-claude-code", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 21, "id": "ai-job-search", "repo": "ai-job-search-dev/ai-job-search", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 22, "id": "oh-my-openagent", "repo": "code-yeongyu/oh-my-openagent", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 23, "id": "hallmark", "repo": "Nutlope/hallmark", "assistants": ["claude-code", "codex", "cursor"], "status": "ok"}
+{"rank": 24, "id": "i-have-adhd", "repo": "ayghri/i-have-adhd", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 25, "id": "marketingskills", "repo": "coreyhaines31/marketingskills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 26, "id": "emilkowalski-skills", "repo": "emilkowalski/skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 27, "id": "penpot", "repo": "penpot/penpot", "assistants": ["codex"], "status": "ok"}
+{"rank": 28, "id": "chrome-devtools-mcp", "repo": "ChromeDevTools/chrome-devtools-mcp", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 29, "id": "academic-research-skills", "repo": "Imbad0202/academic-research-skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 30, "id": "scientific-agent-skills", "repo": "K-Dense-AI/scientific-agent-skills", "assistants": ["claude-code", "codex", "cursor"], "status": "ok"}
+{"rank": 31, "id": "awesome-claude-code", "repo": "hesreallyhim/awesome-claude-code", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 32, "id": "obsidian-skills", "repo": "obsidianmd/obsidian-skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 33, "id": "nature-skills", "repo": "Yuan1z0825/nature-skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 34, "id": "agent-browser", "repo": "vercel-labs/agent-browser", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 35, "id": "herdr", "repo": "herdrdev/herdr", "assistants": ["claude-code", "codex"], "status": "ok"}
+{"rank": 36, "id": "antigravity-awesome-skills", "repo": "sickn33/agentic-awesome-skills", "assistants": ["claude-code", "codex", "cursor"], "status": "ok"}
+{"rank": 37, "id": "codebase-memory-mcp", "repo": "DeusData/codebase-memory-mcp", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 38, "id": "claude-plugins-official", "repo": "anthropics/claude-plugins-official", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 39, "id": "cowagent", "repo": "zhayujie/CowAgent", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 40, "id": "openviking", "repo": "volcengine/OpenViking", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 41, "id": "agents", "repo": "wshobson/agents", "assistants": ["claude-code", "codex", "cursor"], "status": "ok"}
+{"rank": 42, "id": "claude-code-game-studios", "repo": "Donchitos/Claude-Code-Game-Studios", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 43, "id": "awesome-copilot", "repo": "github/awesome-copilot", "assistants": ["copilot"], "status": "ok"}
+{"rank": 44, "id": "financial-services-plugins", "repo": "anthropics/financial-services", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 45, "id": "awesome-cursorrules", "repo": "PatrickJS/awesome-cursorrules", "assistants": ["cursor"], "status": "ok"}
+{"rank": 46, "id": "nuwa-skill", "repo": "alchaincyf/nuwa-skill", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 47, "id": "copilotkit", "repo": "CopilotKit/CopilotKit", "assistants": ["claude-code", "cursor"], "status": "ok"}
+{"rank": 48, "id": "mcp-for-blender", "repo": "ahujasid/mcp-for-blender", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 49, "id": "awesome-agent-skills", "repo": "VoltAgent/awesome-agent-skills", "assistants": ["claude-code", "codex", "cursor"], "status": "ok"}
+{"rank": 50, "id": "knowledge-work-plugins", "repo": "anthropics/knowledge-work-plugins", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 51, "id": "medusa", "repo": "medusajs/medusa", "assistants": ["cursor"], "status": "ok"}
+{"rank": 52, "id": "claude-bughunter", "repo": "elementalsouls/Claude-BugHunter", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 53, "id": "anthropic-cybersecurity-skills", "repo": "mukul975/Anthropic-Cybersecurity-Skills", "assistants": ["claude-code", "codex", "copilot", "cursor"], "status": "ok"}
+{"rank": 54, "id": "mise", "repo": "jdx/mise", "assistants": ["codex"], "status": "ok"}
+{"rank": 55, "id": "context-mode", "repo": "mksglu/context-mode", "assistants": ["claude-code", "codex", "copilot"], "status": "ok"}
+{"rank": 56, "id": "codex-plugin-cc", "repo": "openai/codex-plugin-cc", "assistants": ["claude-code", "codex"], "status": "ok"}
+{"rank": 57, "id": "claude-seo", "repo": "AgriciDaniel/claude-seo", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 58, "id": "github-mcp-server", "repo": "github/github-mcp-server", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 59, "id": "claude-code-templates", "repo": "davila7/claude-code-templates", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 60, "id": "huashu-design", "repo": "alchaincyf/huashu-design", "assistants": ["claude-code", "codex", "cursor"], "status": "ok"}
+{"rank": 61, "id": "guizang-ppt-skill", "repo": "op7418/guizang-ppt-skill", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 62, "id": "alirezarezvani-claude-skills", "repo": "alirezarezvani/claude-skills", "assistants": ["claude-code", "codex", "cursor"], "status": "ok"}
+{"rank": 63, "id": "agentmemory", "repo": "rohitg00/agentmemory", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 64, "id": "skillspector", "repo": "NVIDIA/SkillSpector", "assistants": ["claude-code", "codex"], "status": "ok"}
+{"rank": 65, "id": "claude-hud", "repo": "jarrodwatts/claude-hud", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 66, "id": "pm-skills", "repo": "phuryn/pm-skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 67, "id": "text-to-cad", "repo": "earthtojake/text-to-cad", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 68, "id": "planning-with-files", "repo": "OthmanAdi/planning-with-files", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 69, "id": "lemo-opuscar", "repo": "lemomo-ai/lemo-opuscar", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 70, "id": "baoyu-skills", "repo": "JimLiu/baoyu-skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 71, "id": "awesome-claude-code-subagents", "repo": "VoltAgent/awesome-claude-code-subagents", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 72, "id": "colleague-skill", "repo": "titanwings/distilly", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 73, "id": "video-shotcraft", "repo": "Vincentwei1021/video-shotcraft", "assistants": ["claude-code", "codex"], "status": "ok"}
+{"rank": 74, "id": "sst", "repo": "anomalyco/sst", "assistants": ["cursor"], "status": "ok"}
+{"rank": 75, "id": "compound-engineering-plugin", "repo": "EveryInc/compound-engineering-plugin", "assistants": ["claude-code", "codex", "cursor"], "status": "ok"}
+{"rank": 76, "id": "google-skills", "repo": "google/skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 77, "id": "khazix-skills", "repo": "KKKKhazix/khazix-skills", "assistants": ["claude-code", "codex"], "status": "ok"}
+{"rank": 78, "id": "n8n-mcp", "repo": "czlonkowski/n8n-mcp", "assistants": ["claude-code", "cursor"], "status": "ok"}
+{"rank": 79, "id": "forem", "repo": "forem/forem", "assistants": ["cursor"], "status": "ok"}
+{"rank": 80, "id": "ai-guide", "repo": "liyupi/ai-guide", "assistants": ["claude-code", "codex", "copilot", "cursor"], "status": "ok"}
+{"rank": 81, "id": "agency-agents-zh", "repo": "jnMetaCode/agency-agents-zh", "assistants": ["claude-code", "copilot", "cursor"], "status": "ok"}
+{"rank": 82, "id": "filament", "repo": "google/filament", "assistants": ["cursor"], "status": "ok"}
+{"rank": 83, "id": "auto-claude-code-research-in-sleep", "repo": "wanshuiyin/Auto-claude-code-research-in-sleep", "assistants": ["claude-code", "codex"], "status": "ok"}
+{"rank": 84, "id": "notebooklm-py", "repo": "teng-lin/notebooklm-py", "assistants": ["claude-code", "codex"], "status": "ok"}
+{"rank": 85, "id": "apify-mcp-server", "repo": "apify/apify-mcp-server", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 86, "id": "eliza", "repo": "elizaOS/eliza", "assistants": ["cursor"], "status": "ok"}
+{"rank": 87, "id": "rocketride-server", "repo": "rocketride-org/rocketride-server", "assistants": ["cursor"], "status": "ok"}
+{"rank": 88, "id": "gsap-skills", "repo": "greensock/gsap-skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 89, "id": "html-anything", "repo": "nexu-io/openmotion", "assistants": ["claude-code", "codex", "copilot", "cursor"], "status": "ok"}
+{"rank": 90, "id": "megatron-lm", "repo": "NVIDIA/Megatron-LM", "assistants": ["cursor"], "status": "ok"}
+{"rank": 91, "id": "agent-skills-for-context-engineering", "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 92, "id": "hydra", "repo": "hydralauncher/hydra", "assistants": ["cursor"], "status": "ok"}
+{"rank": 93, "id": "mcp-for-beginners", "repo": "microsoft/mcp-for-beginners", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 94, "id": "xiaohongshu-mcp", "repo": "xpzouying/xiaohongshu-mcp", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 95, "id": "ai-berkshire", "repo": "xbtlin/ai-berkshire", "assistants": ["claude-code", "codex"], "status": "ok"}
+{"rank": 96, "id": "prompt-master", "repo": "nidhinjs/prompt-master", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 97, "id": "garden-skills", "repo": "ConardLi/garden-skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 98, "id": "claudian", "repo": "YishenTu/claudian", "assistants": ["claude-code", "codex"], "status": "ok"}
+{"rank": 99, "id": "travisvn-awesome-claude-skills", "repo": "travisvn/awesome-claude-skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 100, "id": "ffmpeg-skill", "repo": "kajisho5/ffmpeg-skill", "assistants": ["claude-code", "codex", "cursor"], "status": "ok"}
+{"rank": 101, "id": "cc-haha", "repo": "NanmiCoder/cc-haha", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 102, "id": "zitadel", "repo": "zitadel/zitadel", "assistants": ["cursor"], "status": "ok"}
+{"rank": 103, "id": "agent-orchestrator", "repo": "OrchestratorInc/agent-orchestrator", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 104, "id": "skill-seekers", "repo": "yusufkaraaslan/Skill_Seekers", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 105, "id": "ai-research-skills", "repo": "Orchestra-Research/AI-Research-SKILLs", "assistants": ["claude-code", "codex"], "status": "ok"}
+{"rank": 106, "id": "memu", "repo": "NevaMind-AI/memU", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 107, "id": "skills", "repo": "MiniMax-AI/skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 108, "id": "ida-pro-mcp", "repo": "mrexodia/ida-pro-mcp", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 109, "id": "laradock", "repo": "laradock/laradock", "assistants": ["cursor"], "status": "ok"}
+{"rank": 110, "id": "claude-skills", "repo": "Jeffallan/claude-skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 111, "id": "pixelfx", "repo": "patch-gg/pixelfx", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 112, "id": "coreui-free-bootstrap-admin-template", "repo": "coreui/coreui-free-bootstrap-admin-template", "assistants": ["cursor"], "status": "ok"}
+{"rank": 113, "id": "claude-red", "repo": "SnailSploit/Claude-Red", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 114, "id": "fastapi-mcp", "repo": "tadata-org/fastapi_mcp", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 115, "id": "replica-skill", "repo": "Jakeschincariol/replica-skill", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 116, "id": "day-trader-skill", "repo": "Jakeschincariol/day-trader-skill", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 117, "id": "open-seo-mcp-skills", "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 118, "id": "omnigent", "repo": "omnigent-ai/omnigent", "assistants": ["claude-code", "codex", "cursor"], "status": "ok"}
+{"rank": 119, "id": "claude-ads", "repo": "AgriciDaniel/claude-ads", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 120, "id": "visual-explainer", "repo": "nicobailon/visual-explainer", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 121, "id": "huggingface-skills", "repo": "huggingface/skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 122, "id": "slavingia-skills", "repo": "slavingia/skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 123, "id": "mobile-mcp", "repo": "mobile-next/mobile-mcp", "assistants": ["claude-code", "codex", "cursor"], "status": "ok"}
+{"rank": 124, "id": "stickman-video-director", "repo": "kaomei/stickman-video-director", "assistants": ["claude-code", "codex"], "status": "ok"}
+{"rank": 125, "id": "drawio-skill", "repo": "Agents365-ai/drawio-skill", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 126, "id": "mcp-use", "repo": "mcp-use/mcp-use", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 127, "id": "zhangxuefeng-skill", "repo": "alchaincyf/zhangxuefeng-skill", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 128, "id": "desktopcommandermcp", "repo": "wonderwhy-er/DesktopCommanderMCP", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 129, "id": "autoharness", "repo": "tigerless-labs/autoharness", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 130, "id": "claude-code-tips", "repo": "ykdojo/claude-code-tips", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 131, "id": "skill", "repo": "anbeime/skill", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 132, "id": "evolution-api", "repo": "evolution-foundation/evolution-api", "assistants": ["cursor"], "status": "ok"}
+{"rank": 133, "id": "universal-modder", "repo": "rehan-remade/universal-modder", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 134, "id": "claude-code-infrastructure-showcase", "repo": "diet103/claude-code-infrastructure-showcase", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 135, "id": "awslabs-mcp", "repo": "awslabs/mcp", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 136, "id": "praisonai", "repo": "MervinPraison/PraisonAI", "assistants": ["cursor"], "status": "ok"}
+{"rank": 137, "id": "web-access", "repo": "eze-is/web-access", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 138, "id": "harness", "repo": "revfactory/harness", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 139, "id": "oh-story-claudecode", "repo": "zenstory-ai/oh-story-claudecode", "assistants": ["claude-code", "codex"], "status": "ok"}
+{"rank": 140, "id": "social-media-research-skills", "repo": "ScrapeCreators/social-media-research-skills", "assistants": ["claude-code", "codex", "cursor"], "status": "ok"}
+{"rank": 141, "id": "marketing-skills", "repo": "Ryze-AI-Adgent/marketing-engineering-skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 142, "id": "awesome-agentic-ai-zh", "repo": "WenyuChiou/awesome-agentic-ai-zh", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 143, "id": "logo-design-skill", "repo": "kaankiziltug/logo-design-skill", "assistants": ["claude-code", "codex"], "status": "ok"}
+{"rank": 144, "id": "google-ads-meta-ads-mcp", "repo": "irinabuht12-oss/google-ads-meta-ads-mcp", "assistants": ["claude-code", "cursor"], "status": "ok"}
+{"rank": 145, "id": "android-reverse-engineering-skill", "repo": "SimoneAvogadro/android-reverse-engineering-skill", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 146, "id": "lamda", "repo": "firerpa/lamda", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 147, "id": "openai-plugins", "repo": "openai/plugins", "assistants": ["codex"], "status": "ok"}
+{"rank": 148, "id": "ccpm", "repo": "automazeio/ccpm", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 149, "id": "product-manager-skills", "repo": "deanpeters/Product-Manager-Skills", "assistants": ["claude-code", "codex"], "status": "ok"}
+{"rank": 150, "id": "osaurus", "repo": "osaurus-ai/osaurus", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 151, "id": "firecrawl-mcp-server", "repo": "firecrawl/firecrawl-mcp-server", "assistants": ["cursor"], "status": "ok"}
+{"rank": 152, "id": "awesome-mcp-zh", "repo": "yzfly/Awesome-MCP-ZH", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 153, "id": "models-dev", "repo": "anomalyco/models.dev", "assistants": ["codex"], "status": "ok"}
+{"rank": 154, "id": "waza", "repo": "tw93/Waza", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 155, "id": "claude-code-ultimate-guide", "repo": "FlorianBruniaux/claude-code-ultimate-guide", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 156, "id": "ipollowork", "repo": "Devin-AXIS/iPolloWork", "assistants": ["codex"], "status": "ok"}
+{"rank": 157, "id": "fastled", "repo": "FastLED/FastLED", "assistants": ["cursor"], "status": "ok"}
+{"rank": 158, "id": "mcp", "repo": "BrowserMCP/mcp", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 159, "id": "swarms", "repo": "kyegomez/swarms", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 160, "id": "everything-claude-code", "repo": "WorldFlowAI/everything-claude-code", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 161, "id": "openpanel", "repo": "Openpanel-dev/openpanel", "assistants": ["cursor"], "status": "ok"}
+{"rank": 162, "id": "browser-tools-mcp", "repo": "AgentDeskAI/browser-tools-mcp", "assistants": ["claude-code", "cursor"], "status": "ok"}
+{"rank": 163, "id": "darwin-skill", "repo": "alchaincyf/darwin-skill", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 164, "id": "cursor-talk-to-figma-mcp", "repo": "grab/cursor-talk-to-figma-mcp", "assistants": ["claude-code", "codex", "cursor"], "status": "ok"}
+{"rank": 165, "id": "tuios", "repo": "Gaurav-Gosain/tuios", "assistants": ["codex"], "status": "ok"}
+{"rank": 166, "id": "answer-me-with-html", "repo": "QingYunA/answer-me-with-html", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 167, "id": "pstack", "repo": "backnotprop/pstack", "assistants": ["claude-code", "codex"], "status": "ok"}
+{"rank": 168, "id": "blender-skills", "repo": "arjun988/blender-skills", "assistants": ["claude-code", "codex", "cursor"], "status": "ok"}
+{"rank": 169, "id": "dev-browser", "repo": "SawyerHood/dev-browser", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 170, "id": "codex-claude-academic-skills", "repo": "zLanqing/codex-claude-academic-skills", "assistants": ["claude-code", "codex"], "status": "ok"}
+{"rank": 171, "id": "xcodebuildmcp", "repo": "getsentry/MobileBuildMCP", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 172, "id": "semble", "repo": "MinishLab/semble", "assistants": ["claude-code", "codex"], "status": "ok"}
+{"rank": 173, "id": "codepilot", "repo": "op7418/CodePilot", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 174, "id": "linkedin-skills", "repo": "sergebulaev/linkedin-skills", "assistants": ["claude-code", "codex"], "status": "ok"}
+{"rank": 175, "id": "browser-act-skills", "repo": "browser-act/skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 176, "id": "aspire", "repo": "microsoft/aspire", "assistants": ["copilot"], "status": "ok"}
+{"rank": 177, "id": "ghidra-mcp", "repo": "bethington/ghidra-mcp", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 178, "id": "founder-skill", "repo": "Jakeschincariol/founder-skill", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 179, "id": "zotero-mcp", "repo": "54yyyu/zotero-mcp", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 180, "id": "atomic-agents", "repo": "Eigenwise/atomic-agents", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 181, "id": "scroll-craft", "repo": "nateherkai/scroll-craft", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 182, "id": "goa", "repo": "goadesign/goa", "assistants": ["cursor"], "status": "ok"}
+{"rank": 183, "id": "esp32-iphone-agent", "repo": "onehumanbeing/esp32-iphone-agent", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 184, "id": "claude-code-showcase", "repo": "ChrisWiles/claude-code-showcase", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 185, "id": "appllama-skills", "repo": "Appllama/appllama-skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 186, "id": "el4cteo-blender-skills", "repo": "EL4CTEO/blender-skills", "assistants": ["claude-code", "codex", "copilot", "cursor"], "status": "ok"}
+{"rank": 187, "id": "drama-skills", "repo": "zenstory-ai/drama-skills", "assistants": ["claude-code", "codex"], "status": "ok"}
+{"rank": 188, "id": "tabularis", "repo": "TabularisDB/tabularis", "assistants": ["claude-code", "cursor"], "status": "ok"}
+{"rank": 189, "id": "agent-of-empires", "repo": "agent-of-empires/agent-of-empires", "assistants": ["claude-code", "codex", "copilot"], "status": "ok"}
+{"rank": 190, "id": "rallly", "repo": "lukevella/rallly", "assistants": ["cursor"], "status": "ok"}
+{"rank": 191, "id": "tradingview-mcp", "repo": "atilaahmettaner/tradingmcp", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 192, "id": "exa-mcp-server", "repo": "exa-labs/exa-mcp-server", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 193, "id": "design-extract", "repo": "Manavarya09/design-extract", "assistants": ["claude-code", "cursor"], "status": "ok"}
+{"rank": 194, "id": "claude-coder", "repo": "kodu-ai/claude-coder", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 195, "id": "scenario-labs-skills", "repo": "scenario-labs/skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 196, "id": "coreui-free-react-admin-template", "repo": "coreui/coreui-free-react-admin-template", "assistants": ["cursor"], "status": "ok"}
+{"rank": 197, "id": "unity-mcp", "repo": "IvanMurzak/Unity-MCP", "assistants": ["claude-code", "copilot", "cursor"], "status": "ok"}
+{"rank": 198, "id": "zebbern-claude-code-guide", "repo": "zebbern/claude-code-guide", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 199, "id": "davinci-resolve-mcp", "repo": "samuelgursky/davinci-resolve-mcp", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 200, "id": "supabase-js", "repo": "supabase/supabase-js", "assistants": ["cursor"], "status": "ok"}
+{"rank": 201, "id": "claude-octopus", "repo": "nyldn/claude-octopus", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 202, "id": "oil-ui", "repo": "oil-oil/oil-ui", "assistants": ["claude-code", "codex"], "status": "ok"}
+{"rank": 203, "id": "vibe-wise", "repo": "nykooi1/vibe-wise", "assistants": ["claude-code", "codex"], "status": "ok"}
+{"rank": 204, "id": "linkedin-mcp-server", "repo": "stickerdaniel/linkedin-mcp-server", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 205, "id": "mcpo", "repo": "open-webui/mcpo", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 206, "id": "mcp-server-chart", "repo": "antvis/mcp-server-chart", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 207, "id": "excel-mcp-server", "repo": "haris-musa/excel-mcp-server", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 208, "id": "notfair", "repo": "nowork-studio/notfair-plugin", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 209, "id": "linkedin-agent-skill", "repo": "Jakeschincariol/linkedin-agent-skill", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 210, "id": "stop-that-shit", "repo": "lennney/stop-that-shit", "assistants": ["codex"], "status": "ok"}
+{"rank": 211, "id": "hi-events", "repo": "HiEventsDev/Hi.Events", "assistants": ["cursor"], "status": "ok"}
+{"rank": 212, "id": "one-skill-to-rule-them-all", "repo": "rebelytics/one-skill-to-rule-them-all", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 213, "id": "pebrel", "repo": "Kuddev/pebrel", "assistants": ["codex"], "status": "ok"}
+{"rank": 214, "id": "fast-agent", "repo": "evalstate/fast-agent", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 215, "id": "obsidian-wiki", "repo": "Ar9av/obsidian-wiki", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 216, "id": "buildwithclaude", "repo": "davepoon/buildwithclaude", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 217, "id": "md2wechat-skill", "repo": "geekjourneyx/md2wechat-skill", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 218, "id": "claude-code-everything-you-need-to-know", "repo": "wesammustafa/Claude-Code-Quest", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 219, "id": "pinme", "repo": "glitternetwork/pinme", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 220, "id": "reanimate", "repo": "NiazMorshed2007/reanimate", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 221, "id": "awesome-claude-video-skills", "repo": "zhuyansen/awesome-claude-video-skills", "assistants": ["claude-code", "codex"], "status": "ok"}
+{"rank": 222, "id": "morphik-core", "repo": "morphik-org/morphik-core", "assistants": ["cursor"], "status": "ok"}
+{"rank": 223, "id": "google-workspace-mcp", "repo": "taylorwilsdon/google_workspace_mcp", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 224, "id": "mcp-chinese-getting-started-guide", "repo": "liaokongVFX/MCP-Chinese-Getting-Started-Guide", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 225, "id": "awesome-cursor-rules-mdc", "repo": "sanjeed5/awesome-cursor-rules-mdc", "assistants": ["cursor"], "status": "ok"}
+{"rank": 226, "id": "unslop-anything", "repo": "erkamyaman/unslop-anything", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 227, "id": "arscontexta", "repo": "agenticnotetaking/arscontexta", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 228, "id": "agent-rules-books", "repo": "ciembor/agent-rules-books", "assistants": ["claude-code", "codex", "cursor"], "status": "ok"}
+{"rank": 229, "id": "playwright-skill", "repo": "lackeyjb/playwright-skill", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 230, "id": "wondelai-skills", "repo": "wondelai/skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 231, "id": "arxiv-mcp-server", "repo": "blazickjp/arxiv-mcp-server", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 232, "id": "oil-motion", "repo": "oil-oil/oil-motion", "assistants": ["claude-code", "codex"], "status": "ok"}
+{"rank": 233, "id": "awesome-short-drama-skills", "repo": "UnderleveledBuilder/awesome-short-drama-skills", "assistants": ["claude-code", "codex"], "status": "ok"}
+{"rank": 234, "id": "ux-ui-agent-skills", "repo": "plugin87/ux-ui-agent-skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 235, "id": "paper-search-mcp", "repo": "openags/paper-search-mcp", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 236, "id": "aaron-marketing-skills", "repo": "aaron-he-zhu/aaron-marketing-skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 237, "id": "web-quality-skills", "repo": "addyosmani/web-quality-skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 238, "id": "stack-diagram", "repo": "caru-ini/stack-diagram", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 239, "id": "js-reverse-mcp", "repo": "zhizhuodemao/js-reverse-mcp", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 240, "id": "jadx-ai-mcp", "repo": "zinja-coder/jadx-ai-mcp", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 241, "id": "memsearch", "repo": "zilliztech/memsearch", "assistants": ["claude-code", "codex"], "status": "ok"}
+{"rank": 242, "id": "korean-law-mcp", "repo": "chrisryugj/korean-law-mcp", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 243, "id": "claude-code-plugins-plus-skills", "repo": "jeremylongshore/tons-of-skills-marketplace", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 244, "id": "ralphy", "repo": "michaelshimeles/ralphy", "assistants": ["claude-code", "codex", "cursor"], "status": "ok"}
+{"rank": 245, "id": "pro-workflow", "repo": "rohitg00/pro-workflow", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 246, "id": "motion-skills", "repo": "iart-ai/motion-skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 247, "id": "awesome-claude-code-toolkit", "repo": "rohitg00/awesome-claude-code-toolkit", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 248, "id": "jcodemunch-mcp", "repo": "jgravelle/jcodemunch-mcp", "assistants": ["claude-code", "cursor"], "status": "ok"}
+{"rank": 249, "id": "mcphub", "repo": "samanhappy/mcphub", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 250, "id": "mcp-proxy", "repo": "sparfenyuk/mcp-proxy", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 251, "id": "brightdata-mcp", "repo": "brightdata/brightdata-mcp", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 252, "id": "google-maps-scraper-kit", "repo": "Mahanaicoach/google-maps-scraper-kit", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 253, "id": "unpoller", "repo": "unpoller/unpoller", "assistants": ["cursor"], "status": "ok"}
+{"rank": 254, "id": "happier", "repo": "happier-dev/happier", "assistants": ["claude-code", "codex", "cursor"], "status": "ok"}
+{"rank": 255, "id": "paperasse", "repo": "romainsimon/paperasse", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 256, "id": "headcount", "repo": "cbrock84/headcount", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 257, "id": "namviek", "repo": "hudy9x/namviek", "assistants": ["cursor"], "status": "ok"}
+{"rank": 258, "id": "terraform-skill", "repo": "antonbabenko/terraform-skill", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 259, "id": "claude-guardian", "repo": "Claude-Guardian/Claude-Guardian", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 260, "id": "rederive", "repo": "EricJujianZou/rederive", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 261, "id": "trader-skill", "repo": "Jakeschincariol/trader-skill", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 262, "id": "claude-animation-skills", "repo": "artemnovitckii/claude-animation-skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 263, "id": "huashu-skills", "repo": "alchaincyf/huashu-skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 264, "id": "seo-skills", "repo": "Illyism/seo-skills", "assistants": ["claude-code", "codex", "cursor"], "status": "ok"}
+{"rank": 265, "id": "terraform-provider-proxmox", "repo": "bpg/terraform-provider-proxmox", "assistants": ["cursor"], "status": "ok"}
+{"rank": 266, "id": "beautifulrust", "repo": "morganlinton/BeautifulRust", "assistants": ["claude-code", "codex", "copilot", "cursor"], "status": "ok"}
+{"rank": 267, "id": "bama", "repo": "daveebbelaar/bama", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 268, "id": "claude-code-safety-net", "repo": "kenryu42/cc-safety-net", "assistants": ["claude-code", "codex", "copilot"], "status": "ok"}
+{"rank": 269, "id": "comp", "repo": "trycompai/comp", "assistants": ["cursor"], "status": "ok"}
+{"rank": 270, "id": "mcp-memory-service", "repo": "doobidoo/mcp-memory-service", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 271, "id": "higgsfield-skills", "repo": "higgsfield-ai/skills", "assistants": ["codex"], "status": "ok"}
+{"rank": 272, "id": "mcp-shrimp-task-manager", "repo": "cjo4m06/mcp-shrimp-task-manager", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 273, "id": "unreal-mcp", "repo": "chongdashu/unreal-mcp", "assistants": ["cursor"], "status": "ok"}
+{"rank": 274, "id": "openosint", "repo": "OpenOSINT/OpenOSINT", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 275, "id": "beautify-github-readme", "repo": "oil-oil/beautify-github-readme", "assistants": ["claude-code", "codex"], "status": "ok"}
+{"rank": 276, "id": "everything-claude-code-zh", "repo": "xu-xiang/everything-claude-code-zh", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 277, "id": "math-modeling-skill", "repo": "XiaoMaColtAI/math-modeling-skill", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 278, "id": "awesome-claude-plugins", "repo": "composio-community/awesome-claude-plugins", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 279, "id": "slack-mcp-server", "repo": "korotovsky/slack-mcp-server", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 280, "id": "awesome-llm-skills", "repo": "Prat011/awesome-llm-skills", "assistants": ["claude-code", "codex"], "status": "ok"}
+{"rank": 281, "id": "mcp-brasil", "repo": "Mcp-Brasil/mcp-brasil", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 282, "id": "pg-aiguide", "repo": "timescale/pg-aiguide", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 283, "id": "cursor-rules", "repo": "flyeric0212/cursor-rules", "assistants": ["cursor"], "status": "ok"}
+{"rank": 284, "id": "academic-pptx-skill", "repo": "Gabberflast/academic-pptx-skill", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 285, "id": "resume-template", "repo": "devcelio/resume-template", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 286, "id": "mcphub-nvim", "repo": "ravitemer/mcphub.nvim", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 287, "id": "quemsah-awesome-claude-plugins", "repo": "quemsah/awesome-claude-plugins", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 288, "id": "eventyay", "repo": "fossasia/eventyay", "assistants": ["cursor"], "status": "ok"}
+{"rank": 289, "id": "arcads-claude-code", "repo": "mrpaidsocial/arcads-claude-code-mrpaidsocial", "assistants": ["claude-code", "cursor"], "status": "ok"}
+{"rank": 290, "id": "claude-code-sub-agents", "repo": "lst97/claude-code-sub-agents", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 291, "id": "qbittorrent-nox-static", "repo": "userdocs/qbittorrent-nox-static", "assistants": ["cursor"], "status": "ok"}
+{"rank": 292, "id": "claude-code-settings", "repo": "feiskyer/claude-code-settings", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 293, "id": "ecommerce-skills", "repo": "nexscope-ai/eCommerce-Skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 294, "id": "pm-claude-skills", "repo": "mohitagw15856/pm-claude-skills", "assistants": ["claude-code", "codex", "cursor"], "status": "ok"}
+{"rank": 295, "id": "awesome-codex-plugins", "repo": "hashgraph-online/awesome-codex-plugins", "assistants": ["codex"], "status": "ok"}
+{"rank": 296, "id": "second-brain-os", "repo": "undefined-ui/second-brain-os", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 297, "id": "mcptools", "repo": "f/mcptools", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 298, "id": "brooks-lint", "repo": "hyhmrright/brooks-lint", "assistants": ["claude-code", "codex", "copilot", "cursor"], "status": "ok"}
+{"rank": 299, "id": "sashiko", "repo": "sashiko-dev/sashiko", "assistants": ["codex"], "status": "ok"}
+{"rank": 300, "id": "claude-video-vision", "repo": "jordanrendric/claude-video-vision", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 301, "id": "cog-second-brain", "repo": "huytieu/COG-second-brain", "assistants": ["claude-code", "codex", "cursor"], "status": "ok"}
+{"rank": 302, "id": "claude-code-skills", "repo": "daymade/claude-code-skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 303, "id": "simulink-agentic-toolkit", "repo": "matlab/simulink-agentic-toolkit", "assistants": ["codex"], "status": "ok"}
+{"rank": 304, "id": "laravel-zap", "repo": "ludoguenet/laravel-zap", "assistants": ["cursor"], "status": "ok"}
+{"rank": 305, "id": "tutor-skills", "repo": "bevibing/tutor-skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 306, "id": "matlab-agentic-toolkit", "repo": "matlab/matlab-agentic-toolkit", "assistants": ["codex"], "status": "ok"}
+{"rank": 307, "id": "engenharia-de-software-com-ia-aplicada", "repo": "unipds-engenharia-de-ia-aplicada/engenharia-de-software-com-ia-aplicada", "assistants": ["cursor"], "status": "ok"}
+{"rank": 308, "id": "sceneview", "repo": "sceneview/sceneview", "assistants": ["copilot", "cursor"], "status": "ok"}
+{"rank": 309, "id": "goose-skills", "repo": "gooseworks-ai/goose-skills", "assistants": ["claude-code", "codex", "cursor"], "status": "ok"}
+{"rank": 310, "id": "ios-simulator-skill", "repo": "conorluddy/ios-simulator-skill", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 311, "id": "startup-skill", "repo": "ferdinandobons/startup-skill", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 312, "id": "antialgorithm", "repo": "mankidev/antialgorithm", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 313, "id": "ai-search-hub", "repo": "minsight-ai-info/AI-Search-Hub", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 314, "id": "ai-setup", "repo": "caliber-ai-org/ai-setup", "assistants": ["claude-code", "codex", "cursor"], "status": "ok"}
+{"rank": 315, "id": "lot-map", "repo": "alexeyw/lot-map", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 316, "id": "reelbench-skills", "repo": "eternityspring/reelbench-skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 317, "id": "awesome-claude-design", "repo": "rohitg00/awesome-claude-design", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 318, "id": "claude-code-agent-monitor", "repo": "hoangsonww/Claude-Code-Agent-Monitor", "assistants": ["claude-code", "codex"], "status": "ok"}
+{"rank": 319, "id": "claude-codex-settings", "repo": "fcakyon/claude-codex-settings", "assistants": ["claude-code", "codex", "cursor"], "status": "ok"}
+{"rank": 320, "id": "power-platform-skills", "repo": "microsoft/power-platform-skills", "assistants": ["claude-code", "copilot"], "status": "ok"}
+{"rank": 321, "id": "cloudbase-mcp", "repo": "TencentCloudBase/CloudBase-AI-Toolkit", "assistants": ["codex"], "status": "ok"}
+{"rank": 322, "id": "aws-agent-skills", "repo": "itsmostafa/aws-agent-skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 323, "id": "blueprint", "repo": "JuliusBrussee/cavekit", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 324, "id": "agent-plugin", "repo": "ChatCut-Inc/agent-plugin", "assistants": ["claude-code", "codex", "cursor"], "status": "ok"}
+{"rank": 325, "id": "jezweb-claude-skills", "repo": "jezweb/claude-skills", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 326, "id": "safe-anything", "repo": "erkamyaman/safe-anything", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 327, "id": "sidecar", "repo": "marcus/sidecar", "assistants": ["codex"], "status": "ok"}
+{"rank": 328, "id": "awesome-claude-code-plugins", "repo": "ccplugins/awesome-claude-code-plugins", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 329, "id": "filtmall-shopping-skill", "repo": "filtalgo/Filtmall-Shopping-Skill", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 330, "id": "open-steps", "repo": "kharmanskyi/open-steps", "assistants": ["claude-code", "codex", "cursor"], "status": "ok"}
+{"rank": 331, "id": "flow-next", "repo": "gmickel/flow-next", "assistants": ["claude-code", "codex"], "status": "ok"}
+{"rank": 332, "id": "invisible-playwright-mcp", "repo": "oss-invisible/playwright_mcp", "assistants": ["claude-code"], "status": "ok"}
+{"rank": 333, "id": "seo-geo-claude-skills", "repo": "aaron-he-zhu/seo-geo-claude-skills", "assistants": ["claude-code", "codex", "cursor"], "status": "ok"}
+{"rank": 334, "id": "dotnet-artisan", "repo": "novotnyllc/dotnet-artisan", "assistants": ["codex"], "status": "ok"}
+{"rank": 335, "id": "generative-media-skills", "repo": "SamurAIGPT/Generative-Media-Skills", "assistants": ["claude-code", "cursor"], "status": "ok"}
+{"rank": 336, "id": "passport", "repo": "passportxyz/passport", "assistants": ["cursor"], "status": "ok"}
+{"rank": 337, "id": "book-to-skill", "repo": "Leutenegger/book-to-skill", "assistants": ["claude-code"], "status": "missing"}
+{"rank": 338, "id": "vibe-coding-cn", "repo": "tradecatlabs/vibe-coding-cn", "assistants": ["claude-code", "codex"], "status": "missing"}
+{"rank": 339, "id": "metamcp", "repo": "metatool-ai/metamcp", "assistants": ["claude-code"], "status": "archived"}
+{"rank": 340, "id": "mcp-router", "repo": "mcp-router/mcp-router", "assistants": ["claude-code"], "status": "archived"}
+{"rank": 341, "id": "claude-code-workflow", "repo": "catlog22/Claude-Code-Workflow", "assistants": ["codex"], "status": "archived"}

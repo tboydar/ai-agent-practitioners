@@ -1,0 +1,11 @@
+{
+  "accessed": "2026-12-13",
+  "skill_date": "2026-12-11",
+  "skill_api": "https://www.skillleaderboard.com/api/v1/repositories",
+  "file_api": "https://www.skillleaderboard.com/api/v1/skills",
+  "skills": 700,
+  "files": 44655,
+  "plugin_date": "2026-12-11T18:56:50Z",
+  "plugin_source": "https://github.com/thejesh23/ai-plugin-rankings/tree/c7fd149be7edf178b92bc41765178905cb91a77d",
+  "plugins": 341
+}
