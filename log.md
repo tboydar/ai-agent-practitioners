@@ -10,3 +10,8 @@
   建立人物與代理索引。未確認個人署名時依技能、外掛名稱分列。收錄 24 則作者自述和 63 則實作練習。
 - Compared three ways to handle an export request and three ways to retain context in [workflows](wiki/topics/workflows.md). Documented [attribution decisions](wiki/topics/attribution.md).<br>
   比較匯出需求的三個工作步驟與三種保留前後文的方式，記錄署名判斷原則。
+
+## 2026-12-13 · Skill Creator case study / 署名與評估練習
+
+- Added a [source comparison](wiki/topics/skill-creator.md) and a receipt exercise. Kept the existing project credits and ranking snapshots unchanged.<br>
+  比對文章署名、市集負責人與技能定義，加入虛構收據的對照練習。沿用原有專案署名和榜單快照。
