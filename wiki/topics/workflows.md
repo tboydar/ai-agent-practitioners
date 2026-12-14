@@ -28,14 +28,14 @@ flowchart LR
     A --> A1["Matt Pocock<br/>grill-me · to-spec"]
     A1 --> B["Write one failing test<br/>先寫一個會失敗的測試"]
     B --> B1["Jesse Vincent<br/>Superpowers"]
-    B1 --> C["Check in a browser<br/>在瀏覽器實際操作"]
+    B1 --> B2["Smallest change that passes<br/>讓測試通過的最小修改"]
+    B2 --> C["Check in a browser<br/>在瀏覽器實際操作"]
     C --> C1["Garry Tan<br/>gstack"]
     C1 --> E["Downloaded file: header order and record count<br/>下載檔：欄序與筆數"]
-    E --> F["Support still reports a problem<br/>客服仍收到回報"]
-    F --> G["Open the file with the user's locale<br/>用使用者的地區設定開檔"]
+    E -.-> F["Only if support still reports a problem: open the file with the user's locale<br/>只有客服仍收到回報時：用使用者的地區設定開檔"]
 ```
 
-**Figure · 圖**　Each step leaves evidence for the next. Skip the first step only when the expected file is already settled. 每一步都留下下一步需要的證據。只有在預期檔案已經確定時，才跳過第一步直接寫測試。
+**Figure · 圖**　Each step leaves evidence for the next. Skip the first step only when the expected file is already settled. The dotted arrow is the locale check, which runs only if support still reports a problem. 每一步都留下下一步需要的證據。只有在預期檔案已經確定時，才跳過第一步直接寫測試。虛線是地區設定檢查，只有客服仍收到回報時才需要做。
 
 ## 2 · Prepare a product briefing / 準備產品簡報
 

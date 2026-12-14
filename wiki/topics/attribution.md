@@ -23,7 +23,10 @@ Prefer a creator statement, explicit byline or manifest author. For weaker signa
 flowchart TD
     S["Ranked project or collection<br/>榜上的專案或技能集"] --> D{"Which evidence exists<br/>手上有哪種證據"}
     D --> Y["Creator statement, byline or manifest author<br/>作者自述、明確署名或資訊檔作者欄"]
-    Y --> P["Person page<br/>列入人物頁"]
+    Y --> YP["Names a person or public alias<br/>指名個人或公開筆名"]
+    YP --> P["Person page<br/>列入人物頁"]
+    Y --> YO["Names an organization, or the scope is unclear<br/>署名為組織或範圍不明"]
+    YO --> N
     D --> W["Personal copyright notice only<br/>只有個人版權聲明"]
     W --> C["Check early commits<br/>查閱早期提交紀錄"]
     C --> C1["Corroborated<br/>找到佐證"]
@@ -36,7 +39,7 @@ flowchart TD
     L --> P
 ```
 
-**Figure · 圖**　Each arrow follows the rules above. A name index is a holding place, not a verdict. 圖中每條路徑都對應上方的判讀規則。依名稱收錄只是暫存位置，不代表已判定沒有作者。
+**Figure · 圖**　Each arrow follows the rules above. A byline that names an organization keeps the project under its name. A name index is a holding place, not a verdict. 圖中每條路徑都對應上方的判讀規則。署名是組織時，專案依名稱收錄。依名稱收錄只是暫存位置，不代表已判定沒有作者。
 
 ### Different questions · 不同問題
 

@@ -5,6 +5,7 @@ import json
 import os
 import re
 import subprocess
+import sys
 import unicodedata
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -485,12 +486,18 @@ def catalog(stories):
 def markdown_files():
     """Markdown that Git tracks or would track. Ignored local notes stay out of the check."""
     try:
-        listed = subprocess.run(["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard", "--", "*.md"],
-                                capture_output=True, check=True).stdout.decode("utf-8").split("\0")
-    except (OSError, subprocess.CalledProcessError):
-        listed = [p.as_posix() for p in Path(".").rglob("*.md") if ".git" not in p.parts]
-    return {unicodedata.normalize("NFC", p) for p in listed
-            if p and Path(p).is_file() and not Path(p).name.startswith("._")}
+        output = subprocess.run(["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard"],
+                                capture_output=True, check=True).stdout
+        listed = [os.fsdecode(p) for p in output.split(b"\0") if p]
+    except (OSError, subprocess.CalledProcessError) as error:
+        print(f"git ls-files failed ({error}); scanning the folder instead", file=sys.stderr)
+        # Mirrors the todo_*.md rule in .gitignore.
+        listed = [p.as_posix() for p in Path(".").rglob("*.md")
+                  if ".git" not in p.parts and not p.name.startswith("todo_")]
+    markdown = {unicodedata.normalize("NFC", p) for p in listed
+                if p.lower().endswith(".md") and Path(p).is_file() and not Path(p).name.startswith("._")}
+    require("README.md" in markdown, "README.md is missing from the Markdown list")
+    return markdown
 
 
 def check_files():
@@ -505,7 +512,8 @@ def check_files():
             if url.startswith(("https://", "#")):
                 continue
             dest = os.path.normpath(os.path.join(path.parent, url.split("#")[0]))
-            require(not dest.startswith(("/", "..")) and (dest in markdown or Path(dest).is_file()), f"Broken: {filename} → {url}")
+            found = dest in markdown if dest.lower().endswith(".md") else Path(dest).is_file()
+            require(not dest.startswith(("/", "..")) and found, f"Broken: {filename} → {url}")
             graph[filename].add(dest)
     visited = set()
     stack = ["README.md"]
