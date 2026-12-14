@@ -19,6 +19,25 @@ Prefer a creator statement, explicit byline or manifest author. For weaker signa
 
 優先閱讀作者自述、明確署名或外掛資訊檔中的作者欄。若只有個人版權聲明，可向前查閱提交紀錄交叉比對。單憑專案持有人、市集管理者、首次提交者或靈感來源，都不足以判定創作歸屬。找到更完整的資料後，可以把按名稱收錄的專案移到人物頁。
 
+```mermaid
+flowchart TD
+    S["Ranked project or collection<br/>榜上的專案或技能集"] --> D{"Which evidence exists<br/>手上有哪種證據"}
+    D --> Y["Creator statement, byline or manifest author<br/>作者自述、明確署名或資訊檔作者欄"]
+    Y --> P["Person page<br/>列入人物頁"]
+    D --> W["Personal copyright notice only<br/>只有個人版權聲明"]
+    W --> C["Check early commits<br/>查閱早期提交紀錄"]
+    C --> C1["Corroborated<br/>找到佐證"]
+    C1 --> P
+    C --> C2["Not corroborated<br/>沒有佐證"]
+    C2 --> N["Skill or plugin name index<br/>依技能或外掛名稱收錄"]
+    D --> X["Owner, marketplace operator, first committer, inspiration or stars only<br/>只有持有人、市集管理者、首次提交者、靈感來源或星數"]
+    X --> N
+    N --> L["Stronger evidence later<br/>日後找到更完整的資料"]
+    L --> P
+```
+
+**Figure · 圖**　Each arrow follows the rules above. A name index is a holding place, not a verdict. 圖中每條路徑都對應上方的判讀規則。依名稱收錄只是暫存位置，不代表已判定沒有作者。
+
 ### Different questions · 不同問題
 
 - **In their own account · 作者自述** links to a public first-person account. 連到作者公開談及自己實際做法的資料。

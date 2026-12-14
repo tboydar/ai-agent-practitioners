@@ -1,6 +1,6 @@
 # AI Agent Practitioners
 
-**[繁體中文（台灣）](README.zh-TW.md)** · [Wiki](wiki/index.md) · [People](wiki/people/README.md) · [Agents](wiki/agents/README.md) · [Practice](wiki/examples.md)
+**[繁體中文（台灣）](README.zh-TW.md)** · [Wiki](wiki/index.md) · [People](wiki/people/README.md) · [Agents](wiki/agents/README.md) · [Practice](wiki/examples.md) · [Skills 101](wiki/topics/skills-101.md)
 
 Who built the skill? What did they use it for? Follow a creator across tools, look up a plugin by name, or try a worked example with your own agent.
 
@@ -48,7 +48,7 @@ A person can be credited for a collection that includes contributions by others.
 
 Copy a [maintenance prompt](prompts/maintain.md) to refresh both rankings, audit sources, update one creator or submit a pull request. [繁體中文提示詞](prompts/maintain.zh-TW.md)
 
-This repository follows [Andrej Karpathy’s LLM Wiki pattern](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f). It keeps [source records](raw/README.md), edited summaries, linked pages and a [change log](log.md) in Git. Open [AGENTS.md](AGENTS.md) for the schema or [CONTRIBUTING.md](CONTRIBUTING.md) to correct a credit.
+This repository follows [Andrej Karpathy’s LLM Wiki pattern](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f). It keeps [source records](raw/README.md), edited summaries, linked pages and a [change log](log.md) in Git. [How this wiki works](wiki/topics/how-this-wiki-works.md) maps the pattern to the files here. Open [AGENTS.md](AGENTS.md) for the schema or [CONTRIBUTING.md](CONTRIBUTING.md) to correct a credit.
 
 ```sh
 python3 scripts/wiki.py --check

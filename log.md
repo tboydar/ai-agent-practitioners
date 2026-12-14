@@ -27,3 +27,12 @@
 
 - Added [copyable prompts](prompts/maintain.md) for refreshing both rankings, auditing sources, editing a single profile and submitting changes for review.<br>
   新增[可直接複製的提示詞](prompts/maintain.zh-TW.md)，支援雙榜更新、唯讀查核、單一人物更新與開 PR 送審。
+
+## 2026-12-14 · Learning pages and diagrams / 入門頁與圖解
+
+- Added [Skills and plugins 101](wiki/topics/skills-101.md). It covers the Agent Skills specification at a pinned revision, progressive loading, products whose own documentation adopts the format, and how Claude Code plugins and marketplaces package skills. Added [How this wiki works](wiki/topics/how-this-wiki-works.md), which maps Karpathy’s LLM Wiki layers and operations to this repository and explains how both source rankings are ordered.<br>
+  新增[技能與外掛入門](wiki/topics/skills-101.md)，依固定版本說明 Agent Skills 規格、分層載入、在自家文件採用此格式的產品，以及 Claude Code 外掛和市集如何打包技能。新增[本站如何運作](wiki/topics/how-this-wiki-works.md)，把 Karpathy LLM Wiki 的層次與操作對應到本專案，並說明兩個來源榜單的排序方式。
+- Added Mermaid diagrams with bilingual captions to [attribution](wiki/topics/attribution.md), [workflows](wiki/topics/workflows.md) and [skill-creator](wiki/topics/skill-creator.md).<br>
+  為[署名原則](wiki/topics/attribution.md)、[工作流程](wiki/topics/workflows.md)和 [skill-creator 案例](wiki/topics/skill-creator.md)加上 Mermaid 圖解與雙語圖說。
+- `--check` now reads the Markdown list from Git, so ignored local notes such as `todo_*.md` no longer fail the reachability check.<br>
+  `--check` 改從 Git 取得 Markdown 清單，`todo_*.md` 這類被忽略的本機筆記不再造成可達性檢查失敗。

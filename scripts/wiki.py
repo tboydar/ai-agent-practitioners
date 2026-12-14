@@ -4,6 +4,7 @@ import argparse
 import json
 import os
 import re
+import subprocess
 import unicodedata
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -481,9 +482,19 @@ def catalog(stories):
         table(["Project · 專案", "Credit or name · 署名或名稱", "Tools · 工具", "Task · 任務"], cases))
 
 
+def markdown_files():
+    """Markdown that Git tracks or would track. Ignored local notes stay out of the check."""
+    try:
+        listed = subprocess.run(["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard", "--", "*.md"],
+                                capture_output=True, check=True).stdout.decode("utf-8").split("\0")
+    except (OSError, subprocess.CalledProcessError):
+        listed = [p.as_posix() for p in Path(".").rglob("*.md") if ".git" not in p.parts]
+    return {unicodedata.normalize("NFC", p) for p in listed
+            if p and Path(p).is_file() and not Path(p).name.startswith("._")}
+
+
 def check_files():
-    markdown = {unicodedata.normalize("NFC", p.as_posix()) for p in Path(".").rglob("*.md")
-                if ".git" not in p.parts and not p.name.startswith("._")}
+    markdown = markdown_files()
     graph = defaultdict(set)
     for filename in markdown:
         path = Path(filename)
