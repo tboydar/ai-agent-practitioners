@@ -32,3 +32,12 @@
 
 - Answered [reader feedback #1](https://github.com/tboydar/ai-agent-practitioners/issues/1) with a [topic page](wiki/topics/acceptance-first.md). It compares Matt Pocock’s `grill-me`, `to-spec` and `tdd` with the Superpowers planning and verification skills at pinned revisions. It adds two Mermaid diagrams and an exercise that runs the same request with and without written criteria. Linked it from both READMEs and the wiki index.<br>
   回應[讀者回饋 #1](https://github.com/tboydar/ai-agent-practitioners/issues/1)，新增[主題頁](wiki/topics/acceptance-first.md)，依固定版本比對 Matt Pocock 的 `grill-me`、`to-spec`、`tdd` 與 Superpowers 的規劃及驗收技能。附兩張 Mermaid 圖和對照練習，比較同一需求在有無書面驗收標準時的結果，並從兩份 README 和 Wiki 索引連入。
+
+## 2026-12-14 · Learning pages and diagrams / 入門頁與圖解
+
+- Added [Skills and plugins 101](wiki/topics/skills-101.md). It covers the Agent Skills specification at a pinned revision, progressive loading, products whose own documentation adopts the format, and how Claude Code plugins and marketplaces package skills. Added [How this wiki works](wiki/topics/how-this-wiki-works.md), which maps Karpathy’s LLM Wiki layers and operations to this repository and explains how both source rankings are ordered.<br>
+  新增[技能與外掛入門](wiki/topics/skills-101.md)，依固定版本說明 Agent Skills 規格、分層載入、在自家文件採用此格式的產品，以及 Claude Code 外掛和市集如何打包技能。新增[本站如何運作](wiki/topics/how-this-wiki-works.md)，把 Karpathy LLM Wiki 的層次與操作對應到本專案，並說明兩個來源榜單的排序方式。
+- Added Mermaid diagrams with bilingual captions to [attribution](wiki/topics/attribution.md), [workflows](wiki/topics/workflows.md) and [skill-creator](wiki/topics/skill-creator.md).<br>
+  為[署名原則](wiki/topics/attribution.md)、[工作流程](wiki/topics/workflows.md)和 [skill-creator 案例](wiki/topics/skill-creator.md)加上 Mermaid 圖解與雙語圖說。
+- `--check` now reads the Markdown list from Git, so ignored local notes such as `todo_*.md` no longer fail the reachability check. Links to Markdown must point to a checked page.<br>
+  `--check` 改從 Git 取得 Markdown 清單，`todo_*.md` 這類被忽略的本機筆記不再造成可達性檢查失敗；連到 Markdown 的連結必須指向受檢查的頁面。

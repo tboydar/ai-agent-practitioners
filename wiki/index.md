@@ -4,6 +4,7 @@
 
 | Question · 想查什麼 | Start here · 入口 |
 | --- | --- |
+| New to skills and plugins? 第一次接觸技能與外掛？ | [Skills and plugins 101 · 技能與外掛入門](topics/skills-101.md) |
 | Who built it? 誰創作的？ | [People · 人物](people/README.md) · [First-person accounts · 作者自述](field-notes.md) |
 | Which approach fits my task? 哪種做法適合我的任務？ | [Creator articles and Mermaid diagrams · 創作者介紹與比較圖解](topics/creators.md) |
 | What could I try? 可以怎麼用？ | [Exercises · 練習](examples.md) · [Workflow comparison · 工作流程比較](topics/workflows.md) · [Acceptance criteria first · 驗收標準先行](topics/acceptance-first.md) |
@@ -13,6 +14,7 @@
 | No individual credit? 找不到個人署名？ | [Skills · 技能](skills/by-name/README.md) · [Collections · 技能集](skills/README.md) · [Plugins · 外掛](plugins/README.md) |
 | Who wrote the article and who made the skill? 撰文者就是技能作者嗎？ | [Skill Creator case study · 署名與評估練習](topics/skill-creator.md) |
 | Where is the evidence? 如何查證？ | [Attribution · 署名原則](topics/attribution.md) · [Sources · 來源](../raw/README.md) · [Log · 日誌](../log.md) |
+| How is this wiki built? 本站如何建置？ | [How this wiki works · 本站如何運作](topics/how-this-wiki-works.md) |
 | How do I update the wiki? 如何更新？ | [Maintenance prompts](../prompts/maintain.md) · [維護提示詞](../prompts/maintain.zh-TW.md) |
 
 ### Ask an agent · 交給代理查詢

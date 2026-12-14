@@ -1,6 +1,6 @@
 # AI 代理實戰人物誌
 
-**[English](README.md)** · [Wiki 索引](wiki/index.md) · [人物](wiki/people/README.md) · [AI 代理](wiki/agents/README.md) · [實作練習](wiki/examples.md)
+**[English](README.md)** · [Wiki 索引](wiki/index.md) · [人物](wiki/people/README.md) · [AI 代理](wiki/agents/README.md) · [實作練習](wiki/examples.md) · [技能與外掛入門](wiki/topics/skills-101.md)
 
 想知道一個技能是誰做的、作者如何使用、自己能拿來解決什麼問題？從人名、技能或外掛開始找，也可以直接挑一個任務試做。
 
@@ -50,7 +50,7 @@
 
 從[維護提示詞](prompts/maintain.zh-TW.md)複製一段給 AI 代理，即可更新雙榜、查核來源、整理單一創作者或開 PR 送審。另有[英文版](prompts/maintain.md)。
 
-本專案採用 [Andrej Karpathy 的 LLM Wiki 架構](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)，在 Git 中保存[來源紀錄](raw/README.md)、編輯摘要、互相連結的知識頁和[更新日誌](log.md)。[AGENTS.md](AGENTS.md) 說明維護流程，[投稿指南](CONTRIBUTING.md) 說明如何更正署名。
+本專案採用 [Andrej Karpathy 的 LLM Wiki 架構](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)，在 Git 中保存[來源紀錄](raw/README.md)、編輯摘要、互相連結的知識頁和[更新日誌](log.md)。[本站如何運作](wiki/topics/how-this-wiki-works.md)說明這套架構如何對應到本專案的檔案。[AGENTS.md](AGENTS.md) 說明維護流程，[投稿指南](CONTRIBUTING.md) 說明如何更正署名。
 
 ```sh
 python3 scripts/wiki.py --check
