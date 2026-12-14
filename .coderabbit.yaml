@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+# Keep the organization's CodeRabbit settings and change only which files are reviewed.
+inheritance: true
+reviews:
+  # Include patterns turn this list into an allowlist: CodeRabbit reviews only the files they match.
+  path_filters:
+    - "*.md"
+    - "**/*.md"
+    - "scripts/**"
