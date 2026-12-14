@@ -6,7 +6,7 @@
 | --- | --- |
 | Who built it? 誰創作的？ | [People · 人物](people/README.md) · [First-person accounts · 作者自述](field-notes.md) |
 | Which approach fits my task? 哪種做法適合我的任務？ | [Creator articles and Mermaid diagrams · 創作者介紹與比較圖解](topics/creators.md) |
-| What could I try? 可以怎麼用？ | [Exercises · 練習](examples.md) · [Workflow comparison · 工作流程比較](topics/workflows.md) |
+| What could I try? 可以怎麼用？ | [Exercises · 練習](examples.md) · [Workflow comparison · 工作流程比較](topics/workflows.md) · [Acceptance criteria first · 驗收標準先行](topics/acceptance-first.md) |
 | Which agent? 使用哪個代理？ | [Agent directory · 代理目錄](agents/README.md) |
 | Which skill? 技能叫什麼？ | [Skill names · 技能名稱](names/README.md) · [Ranked collections · 專案排名](rankings/skills.md) |
 | Which plugin? 外掛叫什麼？ | [Plugin IDs · 外掛排名](rankings/plugins.md) |

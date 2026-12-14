@@ -18,9 +18,11 @@
 
 ## 從任務開始
 
+代理跑偏時，先檢查開工前有沒有寫下驗收標準。[對照有無驗收標準的結果](wiki/topics/acceptance-first.md)。
+
 | 想做的事 | 先讀誰 | 值得看的做法 |
 | --- | --- | --- |
-| 把模糊需求寫成可驗收的測試 | [Matt Pocock](wiki/people/matt-pocock/README.md) | 用 `grill-me` 追問，再用 `to-spec` 寫規格、`tdd` 驗證 |
+| 把模糊需求寫成可驗收的測試 | [Matt Pocock](wiki/people/matt-pocock/README.md) | 用 `grill-me` 追問，再用 `to-spec` 寫規格、`tdd` 驗證 · [驗收標準先行](wiki/topics/acceptance-first.md) |
 | 動手前先確認設計 | [Jesse Vincent](wiki/people/jesse-vincent/README.md) | 看 Superpowers 如何從討論走到書面計畫 |
 | 確認改動在實際畫面上的效果 | [Garry Tan](wiki/people/garry-tan/README.md) | 比較 gstack 的程式碼審查與功能驗收 |
 | 從一大串工具輸出找出關鍵資訊 | [Mert Köseoğlu](wiki/people/mert-koseoglu/README.md) | 透過 context-mode 和 SQLite 全文檢索找線索 |
