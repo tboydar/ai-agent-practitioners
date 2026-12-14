@@ -27,3 +27,8 @@
 
 - Added [copyable prompts](prompts/maintain.md) for refreshing both rankings, auditing sources, editing a single profile and submitting changes for review.<br>
   新增[可直接複製的提示詞](prompts/maintain.zh-TW.md)，支援雙榜更新、唯讀查核、單一人物更新與開 PR 送審。
+
+## 2026-12-14 · Acceptance criteria first / 驗收標準先行
+
+- Answered [reader feedback #1](https://github.com/tboydar/ai-agent-practitioners/issues/1) with a [topic page](wiki/topics/acceptance-first.md). It compares Matt Pocock’s `grill-me`, `to-spec` and `tdd` with the Superpowers planning and verification skills at pinned revisions. It adds two Mermaid diagrams and an exercise that runs the same request with and without written criteria. Linked it from both READMEs and the wiki index.<br>
+  回應[讀者回饋 #1](https://github.com/tboydar/ai-agent-practitioners/issues/1)，新增[主題頁](wiki/topics/acceptance-first.md)，依固定版本比對 Matt Pocock 的 `grill-me`、`to-spec`、`tdd` 與 Superpowers 的規劃及驗收技能。附兩張 Mermaid 圖和對照練習，比較同一需求在有無書面驗收標準時的結果，並從兩份 README 和 Wiki 索引連入。

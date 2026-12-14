@@ -18,9 +18,11 @@ Browse [all 483 creator articles](wiki/topics/creators.md). Each introduces a cr
 
 ## Start with a task
 
+When an agent drifts, check first whether anyone wrote down the acceptance criteria before it started. [Compare a run with and without them](wiki/topics/acceptance-first.md).
+
 | What you want to do | Start here | Look for |
 | --- | --- | --- |
-| Turn a fuzzy feature request into a test | [Matt Pocock](wiki/people/matt-pocock/README.md) | `grill-me` → `to-spec` → `tdd` |
+| Turn a fuzzy feature request into a test | [Matt Pocock](wiki/people/matt-pocock/README.md) | `grill-me` → `to-spec` → `tdd` · [Acceptance criteria first](wiki/topics/acceptance-first.md) |
 | Agree on a design before editing | [Jesse Vincent](wiki/people/jesse-vincent/README.md) | Superpowers, from brainstorming to a written plan |
 | Inspect a change in a running app | [Garry Tan](wiki/people/garry-tan/README.md) | gstack’s review and QA roles |
 | Investigate a long tool response | [Mert Köseoğlu](wiki/people/mert-koseoglu/README.md) | context-mode and SQLite full-text search |
