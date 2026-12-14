@@ -10,7 +10,7 @@ A reader wrote that when an agent drifts, the acceptance criteria usually were n
 
 | Stage · 階段 | [Matt Pocock](../people/matt-pocock/README.md) · mattpocock/skills | [Jesse Vincent](../people/jesse-vincent/README.md) · obra/superpowers |
 | --- | --- | --- |
-| Agree on what “done” means · 先講好什麼叫完成 | [`grill-me`](https://github.com/mattpocock/skills/blob/8497ce434abe59d36dc159ef47d46b4f84912c4f/skills/productivity/grill-me/SKILL.md?plain=1#L1-L7) calls [`grilling`](https://github.com/mattpocock/skills/blob/8497ce434abe59d36dc159ef47d46b4f84912c4f/skills/productivity/grilling/SKILL.md?plain=1#L6-L30). Each round asks every question that can be answered now, with a recommended answer. It ends when every branch is visited, every fact is looked up and nothing is silently assumed, then waits for the user to confirm. 每一輪把目前能問的問題一次問完，每題附上建議答案。所有分支都問過、該查的事實都查完、沒有默默假設時才結束，並等使用者確認雙方理解一致。 | [`brainstorming`](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/brainstorming/SKILL.md?plain=1#L28-L46) handles work that is not yet clear by laying out approaches, writing a design doc and getting approval before `writing-plans`. A change small enough to show whole in one message skips the doc and the plan. 需求還不清楚時，先列出做法、寫設計文件，取得同意後才進入 `writing-plans`。改動小到能在一則訊息裡完整展示時，就不另寫設計文件和計畫。 |
+| Agree on what “done” means · 先講好什麼叫完成 | [`grill-me`](https://github.com/mattpocock/skills/blob/8497ce434abe59d36dc159ef47d46b4f84912c4f/skills/productivity/grill-me/SKILL.md?plain=1#L1-L7) calls [`grilling`](https://github.com/mattpocock/skills/blob/8497ce434abe59d36dc159ef47d46b4f84912c4f/skills/productivity/grilling/SKILL.md?plain=1#L6-L30). Each round asks every question that can be answered now, with a recommended answer. It ends when every branch is visited, every fact is looked up and nothing is silently assumed, then waits for the user to confirm. 每一輪把目前能問的問題一次問完，每題附上建議答案。所有分支都問過、該查的事實都查完、沒有默默假設時才結束，並等使用者確認雙方理解一致。 | [`brainstorming`](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/brainstorming/SKILL.md?plain=1#L28-L46) handles work that is not yet clear by laying out approaches, writing a design doc and getting approval before `writing-plans`. A change small enough to show whole in one message is shown with its reason and made once the user approves, with no design doc or plan. 需求還不清楚時，先列出做法、寫設計文件，取得同意後才進入 `writing-plans`。改動小到能在一則訊息裡完整展示時，就直接展示改動並說明理由，使用者同意後再動手，不另寫設計文件和計畫。 |
 | Write it down · 寫成文件 | [`to-spec`](https://github.com/mattpocock/skills/blob/8497ce434abe59d36dc159ef47d46b4f84912c4f/skills/engineering/to-spec/SKILL.md?plain=1#L15-L19) proposes where to test the feature and checks those seams with the user. The spec template has a [testing decisions](https://github.com/mattpocock/skills/blob/8497ce434abe59d36dc159ef47d46b4f84912c4f/skills/engineering/to-spec/SKILL.md?plain=1#L59-L65) section. 提出要在哪些接縫測試，並請使用者確認。規格範本另有測試決策一節。 | [`writing-plans`](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-plans/SKILL.md?plain=1#L43-L50) makes each step one action with a checkable result, including running the new test to see it fail. 每一步只做一件事，結果都能檢查，包括先跑新測試確認它會失敗。 |
 | Prove it · 證明做到了 | [`tdd`](https://github.com/mattpocock/skills/blob/8497ce434abe59d36dc159ef47d46b4f84912c4f/skills/engineering/tdd/SKILL.md?plain=1#L35-L38) writes a failing test first and then only enough code to pass it, one slice at a time, only at [agreed seams](https://github.com/mattpocock/skills/blob/8497ce434abe59d36dc159ef47d46b4f84912c4f/skills/engineering/tdd/SKILL.md?plain=1#L22). 只在事先約定的接縫寫測試，一次一小段：先寫會失敗的測試，再寫剛好讓它通過的程式。 | [`verification-before-completion`](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion/SKILL.md?plain=1#L40-L48) requires a line-by-line checklist before anyone claims the requirements are met. Passing tests alone are not enough for that claim. 要宣稱符合需求，必須逐條核對清單，光是測試通過不足以支撐這個說法。 |
 
@@ -30,10 +30,11 @@ flowchart TD
     AC --> T["Red, then green<br/>先失敗再通過<br/>tdd"]
     AC --> P["Steps with checkable results<br/>每步可檢查的計畫<br/>writing-plans"]
     T --> V["Check every criterion with evidence<br/>逐條附證據驗收<br/>verification-before-completion"]
-    P --> V
+    P --> IM["Implement the approved plan<br/>依核准的計畫實作"]
+    IM --> V
 ```
 
-**Figure · 圖**　The trunk uses Pocock’s `grill-me` and `to-spec` to produce written criteria. Pocock’s `tdd` and Superpowers’ `writing-plans` then both end in Superpowers’ `verification-before-completion`. `brainstorming` appears only in the table above. 主幹用 Pocock 的 `grill-me` 和 `to-spec` 產出書面驗收標準，之後分成 Pocock 的 `tdd` 與 Superpowers 的 `writing-plans`，最後都進入 Superpowers 的 `verification-before-completion`。`brainstorming` 只列在上方表格，沒有畫進圖中。
+**Figure · 圖**　The trunk uses Pocock’s `grill-me` and `to-spec` to produce written criteria. Pocock’s `tdd` and Superpowers’ `writing-plans` with its implementation step then both end in Superpowers’ `verification-before-completion`. `brainstorming` appears only in the table above. 主幹用 Pocock 的 `grill-me` 和 `to-spec` 產出書面驗收標準，之後分成 Pocock 的 `tdd`，以及 Superpowers 的 `writing-plans` 加上實作步驟，最後都進入 Superpowers 的 `verification-before-completion`。`brainstorming` 只列在上方表格，沒有畫進圖中。
 
 ## Try it: with and without criteria · 對照練習：有無驗收標準
 
@@ -60,14 +61,14 @@ The [CSV workflow](workflows.md) leaves the empty month open. This exercise sett
 
 **Action · 動作**
 
-1. Commit the scratch project so both runs start from the same state. Use the same agent, model version and settings.<br>
-   先提交練習專案，讓兩組從相同狀態開始，並使用同一個代理、模型版本和設定。
-2. Run A · Open a new session and give the request only. Save the transcript, the diff, and the output and exit code for `2026-11` and `2026-10`.<br>
-   A 組：開新對話，只給需求。保存對話紀錄、差異，以及 `2026-11`、`2026-10` 的輸出與結束代碼。
-3. Run B · Reset to the same commit and open a new session. Give the request and the five criteria, nothing else. Save the same files.<br>
-   B 組：回到同一個提交，開新對話，只給需求和五條標準，其他都不加。保存同樣的資料。
-4. Optional Run C · Repeat Run B and also ask for a failing test for each testable criterion before any implementation. Compare it with Run B to see what test-first adds.<br>
-   選做 C 組：同 B 組，另外要求每條可測試的標準先寫出會失敗的測試，再開始實作。和 B 組比較，看先寫測試多了什麼。
+1. Commit the scratch project. Give each run its own clean copy from that commit, such as a fresh clone or a new `git worktree`, so one run’s files are not in another run’s working copy. Keep transcripts and outputs outside those copies. Use the same agent, model version and settings.<br>
+   先提交練習專案，每一組都從這個提交另開一份乾淨的工作目錄，例如重新複製或新增 `git worktree`，讓各組的檔案不會出現在彼此的工作目錄裡。對話紀錄和輸出存在工作目錄之外，並使用同一個代理、模型版本和設定。
+2. Run A · Open a new session and give the request only. Save the transcript, the full change since the starting commit, including new files and any commits the agent made (`git add -A`, then `git diff --cached <start-commit>`), and the output and exit code for `2026-11` and `2026-10`.<br>
+   A 組：開新對話，只給需求。保存對話紀錄、從起始提交算起的完整變更，包括新檔案和代理自行做的提交（先 `git add -A`，再 `git diff --cached <起始提交>`），以及 `2026-11`、`2026-10` 的輸出與結束代碼。
+3. Run B · In a fresh copy and a new session, give the request and the five criteria, nothing else. Save the same files.<br>
+   B 組：在另一份乾淨的工作目錄開新對話，只給需求和五條標準，其他都不加。保存同樣的資料。
+4. Optional Run C · Like Run B, but ask the agent to take one testable criterion at a time: write one test, see it fail, write the smallest change that passes, then move on. `tdd` calls writing all tests first an [anti-pattern](https://github.com/mattpocock/skills/blob/8497ce434abe59d36dc159ef47d46b4f84912c4f/skills/engineering/tdd/SKILL.md?plain=1#L33). Compare it with Run B to see what test-first adds.<br>
+   選做 C 組：同 B 組，但要求代理一次處理一條可測試的標準：寫一個測試、確認失敗、做最小修改讓它通過，再進行下一條。`tdd` 把一次寫完所有測試列為[反模式](https://github.com/mattpocock/skills/blob/8497ce434abe59d36dc159ef47d46b4f84912c4f/skills/engineering/tdd/SKILL.md?plain=1#L33)。和 B 組比較，看先寫測試多了什麼。
 5. Optional · Run `grill-me` before Run B and compare its questions with the five criteria.<br>
    選做：B 組開始前先跑 `grill-me`，比較它提出的問題和這五條標準有哪些重疊。
 
@@ -81,26 +82,26 @@ The [CSV workflow](workflows.md) leaves the empty month open. This exercise sett
 | 4 Empty month · 空月份 | | |
 | 5 Files changed · 修改範圍 | | |
 
-For Run C, also note whether each failing test ran before the implementation. That is an extra observation, not one of the five criteria.
+For Run C, also note whether each test was seen failing before its implementation. That is an extra observation, not one of the five criteria.
 
-C 組另外記錄每個失敗的測試是否在實作前就跑過。這一項是額外觀察，不算在五條標準內。
+C 組另外記錄每個測試是否在對應的實作之前就先看到失敗。這一項是額外觀察，不算在五條標準內。
 
-Any criterion Run A misses marks a decision the agent had to guess. Repeat both runs and record passes and trials per row, as in the [skill-creator comparison](skill-creator.md).
+A criterion Run A misses may be a decision the request left open, or a correct reading that was implemented wrongly. Read the transcript to tell which. One pair of runs proves little, so repeat them and record passes and trials per row, as in the [skill-creator comparison](skill-creator.md).
 
-A 組沒做到的每一條，都是代理只能自己猜的決定。重複幾次，逐列記錄通過次數和總次數，做法可參考 [skill-creator 對照練習](skill-creator.md)。
+A 組沒做到的項目，可能是需求沒講清楚、代理只好自己決定，也可能是理解正確但寫錯了，要看對話紀錄才分得出來。只跑一次說明不了什麼，請重複幾次，逐列記錄通過次數和總次數，做法可參考 [skill-creator 對照練習](skill-creator.md)。
 
 ```mermaid
 flowchart TD
-    I["Same commit, agent and model<br/>相同提交、代理與模型"] --> A["Run A: request only<br/>A 組：只給需求"]
+    I["Same commit, agent and model, one clean copy per run<br/>相同提交、代理與模型，每組一份乾淨的工作目錄"] --> A["Run A: request only<br/>A 組：只給需求"]
     I --> B["Run B: request and five criteria<br/>B 組：需求加五條標準"]
     A --> SC["Score both runs on the five criteria<br/>兩組都用五條標準評分"]
     B --> SC
-    B -.-> C["Optional Run C: failing tests first<br/>選做 C 組：先寫失敗的測試"]
+    B -.-> C["Optional Run C: one test at a time, red then green<br/>選做 C 組：一次一個測試，先失敗再通過"]
     C -.-> SC
-    SC --> G["Misses in Run A show what the agent guessed<br/>A 組漏掉的項目就是代理自行猜測的決定"]
+    SC --> G["Read the transcripts for each miss<br/>對照紀錄判斷每個漏掉的原因"]
 ```
 
-**Figure · 圖**　Runs A and B differ only in the five criteria, so the score reflects them. The dotted path adds test-first on top of Run B. A、B 兩組只差在五條標準，分數才能反映標準的作用。虛線是選做的 C 組，在 B 組之上再加先寫測試。
+**Figure · 圖**　Runs A and B differ only in the five criteria, so the score reflects them. The dotted path adds test-first, one test at a time, on top of Run B. A、B 兩組只差在五條標準，分數才能反映標準的作用。虛線是選做的 C 組，在 B 組之上再加一次一個測試的先寫測試做法。
 
 ## Sources · 來源
 
