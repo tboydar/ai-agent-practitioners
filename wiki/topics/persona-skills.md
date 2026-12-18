@@ -90,19 +90,19 @@ Other projects in the catalog also turn a person or a source into reusable knowl
 
 ## Try it · 動手做
 
-**Input · 輸入**　One person skill from the table, for example [`munger-perspective`](https://github.com/alchaincyf/munger-skill/tree/c2b7b9c590498aa7e22aba10a137319ed1e319db) or its example in the main repository. Do not install or run it during the static steps. 從上表選一個人物技能，例如 `munger-perspective` 或主專案的同名範例。靜態步驟期間不要安裝或執行它。
+**Input · 輸入**　The [`munger-perspective`](https://github.com/alchaincyf/munger-skill/tree/c2b7b9c590498aa7e22aba10a137319ed1e319db) skill (or its example in the main repository) as the worked example; the saved validation answers in step 4 belong to it. Do not install or run it during the static steps. 以 `munger-perspective` 技能（或主專案的同名範例）作為範例；第 4 步讀取的保存驗證答卷屬於它。靜態步驟期間不要安裝或執行它。
 
 **Action · 動作**
 
 1. **Pin the revision · 固定版本**　Record the repository, path, full commit and license. If you use a standalone repository, note whether it includes `FIDELITY.md`. 記錄專案、路徑、完整提交與授權。若使用獨立專案，記下是否附有 `FIDELITY.md`。
 2. **Static review · 靜態審查**　Read `SKILL.md` and list what it asks the agent to read, fetch or run. Use the checklist in [Audit and evaluate a skill](skill-review.md). 讀 `SKILL.md`，列出它要求代理讀取、下載或執行的東西，並使用[審查並評估技能](skill-review.md)的檢查表。
 3. **Trigger-test design · 觸發測試設計**　From the `description`, write two should-trigger and two should-not-trigger queries, including one near-miss, and state your expected result for each. This designs the test; running it needs a separate reviewed copy. 依 `description` 寫兩個應觸發、兩個不應觸發的請求，其中一個是近似案例，並為每個請求寫下預期結果。這一步只設計測試；要實際執行需另備審查過的副本。
-4. **Saved comparison · 讀取已保存的對照**　Read the validation answers bundled with the Munger example at the pinned revision in `examples/munger-perspective/references/research/validation-20261109/` — `questions.txt`, `raw-new.md`, `raw-bare.md` and `grade-task.md`. Check one claim in the with-skill answer against a primary source the skill cites, and note whether the record separates quotations from inference. 讀主專案芒格範例在固定版本附的驗證答卷（`examples/munger-perspective/references/research/validation-20261109/`）：`questions.txt`、`raw-new.md`、`raw-bare.md` 與 `grade-task.md`。挑出帶技能答案中的一項說法，對回技能引用的原始來源，並記下紀錄是否區分原話與推論。
+4. **Saved comparison · 讀取已保存的對照**　Read `examples/munger-perspective/FIDELITY.md` and the validation answers it points to in `examples/munger-perspective/references/research/validation-20261109/` — `questions.txt`, `raw-new.md`, `raw-bare.md` and `grade-task.md`. The record says the skill changed after testing and was not retested, so the saved answers show the tested version, not necessarily the pinned one. Check one claim in the with-skill answer against a primary source the Munger skill cites, and note whether the record separates quotations from inference. 讀 `examples/munger-perspective/FIDELITY.md` 與它指向的驗證答卷（`examples/munger-perspective/references/research/validation-20261109/`）：`questions.txt`、`raw-new.md`、`raw-bare.md` 與 `grade-task.md`。紀錄說明測試後有修改技能且未重測，所以答卷代表的是受測版本，不一定是固定版本。挑出帶技能答案中的一項說法，對回芒格技能引用的原始來源，並記下紀錄是否區分原話與推論。
 5. **Optional live run · 選做實跑**　Only after the static gates pass, use a separate clean copy with reviewed inputs. Give the skill and the baseline the same prompt, then record passes and trials. 只有通過靜態關卡後，才在獨立的乾淨副本使用審查過的輸入。給技能與基準相同的提示，並記錄通過次數與總次數。
 
-**Observable outcome · 可觀察的結果**　A short record with the pinned revision, the list of external references, four trigger predictions, and one comparison drawn from the saved validation record (or from an allowed live run), noting whether each cited source exists and whether quotation and inference stay apart. No scores are claimed. If a script or external instruction is unexplained, stop at the review gate instead of running it.
+**Observable outcome · 可觀察的結果**　A short record with the pinned revision, the list of external references, four trigger predictions, and one comparison drawn from the saved validation record (or from an allowed live run), noting that the recorded answers predate the untested edits, whether each cited source exists, and whether quotation and inference stay apart. No scores are claimed. If a script or external instruction is unexplained, stop at the review gate instead of running it.
 
-留下一份短紀錄，包含固定版本、外部引用清單、四個觸發預測，以及取自保存驗證紀錄（或允許的實跑）的一項對照，並記下每個引用的來源是否存在、原話與推論是否分開。本練習不宣稱任何分數；若腳本或外部指示無法解釋，請停在審查關卡，不要執行。
+留下一份短紀錄，包含固定版本、外部引用清單、四個觸發預測，以及取自保存驗證紀錄（或允許的實跑）的一項對照，並記下答卷產於未重測的修改之前、每個引用的來源是否存在、原話與推論是否分開。本練習不宣稱任何分數；若腳本或外部指示無法解釋，請停在審查關卡，不要執行。
 
 ## Sources · 來源
 
