@@ -5,6 +5,7 @@
 | Question · 想查什麼 | Start here · 入口 |
 | --- | --- |
 | New to skills and plugins? 第一次接觸技能與外掛？ | [Skills and plugins 101 · 技能與外掛入門](topics/skills-101.md) |
+| Is a skill safe and useful? 技能安全又好用嗎？ | [Audit and evaluate a skill · 審查並評估技能](topics/skill-review.md) |
 | Who built it? 誰創作的？ | [People · 人物](people/README.md) · [First-person accounts · 作者自述](field-notes.md) |
 | Which approach fits my task? 哪種做法適合我的任務？ | [Creator articles and Mermaid diagrams · 創作者介紹與比較圖解](topics/creators.md) |
 | What could I try? 可以怎麼用？ | [Exercises · 練習](examples.md) · [Workflow comparison · 工作流程比較](topics/workflows.md) · [Acceptance criteria first · 驗收標準先行](topics/acceptance-first.md) |

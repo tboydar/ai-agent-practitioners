@@ -41,3 +41,10 @@
   為[署名原則](wiki/topics/attribution.md)、[工作流程](wiki/topics/workflows.md)和 [skill-creator 案例](wiki/topics/skill-creator.md)加上 Mermaid 圖解與雙語圖說。
 - `--check` now reads the Markdown list from Git, so ignored local notes such as `todo_*.md` no longer fail the reachability check. Links to Markdown must point to a checked page.<br>
   `--check` 改從 Git 取得 Markdown 清單，`todo_*.md` 這類被忽略的本機筆記不再造成可達性檢查失敗；連到 Markdown 的連結必須指向受檢查的頁面。
+
+## 2026-12-15 · Skill review and evaluation / 技能審查與評估
+
+- Added [Audit and evaluate a skill](wiki/topics/skill-review.md), linking it from the wiki index. The page separates content review, least privilege, two-sided trigger tests and matched task benchmarks. It includes a Mermaid flow, a static review of a fictional package with a live external instruction, and a blank scorecard that must be filled from real runs.<br>
+  新增[審查並評估技能](wiki/topics/skill-review.md)並從 Wiki 索引連入。內容分開處理內容審查、最小權限、正反觸發測試與配對任務基準，附 Mermaid 流程、含即時外部指示的虛構套件靜態審查，以及必須依真實執行填寫的空白評分表。
+- Consulted Anthropic’s Agent Skills security documentation and agent evaluation guide, OWASP’s AI Agent Security Cheat Sheet, and `skill-creator` plus its evaluation schemas at the existing pinned revision `c82f95b`. No ranking snapshots or catalog credits changed. The exercises are editorial and record no benchmark results.<br>
+  查閱 Anthropic 的 Agent Skills 安全文件與代理評估指南、OWASP AI Agent Security Cheat Sheet，以及沿用固定版本 `c82f95b` 的 `skill-creator` 和評估資料結構。未更動榜單快照或目錄署名；練習由編輯設計，沒有填入基準測試結果。
