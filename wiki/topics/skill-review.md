@@ -59,7 +59,7 @@ Passing the review does not grant the skill every tool the agent has. [OWASP’s
 
 Anthropic’s overview notes that Skills can direct Claude to call tools or run code, and that Skills run through the API in a sandboxed container with no network access and no runtime package installation. Start from that kind of boundary and widen it only for what the task needs.
 
-Anthropic 的文件指出技能可以要求 Claude 呼叫工具或執行程式，而透過 API 執行的技能位於沒有網路、也不能在執行時安裝套件的沙箱容器中。以此類邊界為起點，只為任務必要時才放寬。
+Anthropic 的文件指出技能可以要求 Claude 呼叫工具或執行程式，而透過 API 執行的技能位於沒有網路、也不能在執行時安裝套件的沙箱容器中。以此類邊界為起點，只在任務確有需要時才放寬。
 
 | Limit · 限制 | Setting · 設定方式 |
 | --- | --- |
@@ -130,7 +130,7 @@ invoice-csv/
 
 **Action · 動作**　Do not fetch the URL or run the script. Record the package purpose, every file, the external reference and the revision being reviewed (the fictional identifier above). Compare the external instruction with the stated local-only purpose. 不要抓取 URL，也不要執行腳本。記錄套件用途、每個檔案、外部引用與受審查的版本（上述虛構識別碼），並比較外部指示與宣稱的純本機用途。
 
-**Observable outcome · 可觀察的結果**　The review should stop at the unexplained live instruction. A repository pin alone does not establish what that URL will contain later. Remove the dependency, or obtain and review the exact content in a controlled environment and pin the resulting new package version. Record which path was chosen; do not invent a safety score. 審查應停在這個無法解釋的即時外部指示。只固定專案版本，不能確定該 URL 日後會提供什麼。請移除依賴，或在受控環境取得並審查確切內容，再固定新套件版本。記錄選了哪條路，不要編造安全分數。
+**Observable outcome · 可觀察的結果**　The review should stop at the unexplained live instruction. A repository pin alone does not establish what that URL will contain later. Choose one: remove the dependency, or copy the reviewed exact content into the package and pin the resulting new package version. If the skill must still fetch the page, allowlist the trusted host and check that each response matches the reviewed copy. Record which path was chosen; do not invent a safety score. 審查應停在這個無法解釋的即時外部指示。只固定專案版本，不能確定該 URL 日後會提供什麼。請二選一：移除外部依賴，或把審查過的確切內容複製進套件，再固定新套件版本。若技能仍必須抓取該頁面，請把信任主機列入允許清單，並確認每次收到的回應都與審查過的副本相符。記錄選了哪條路，不要編造安全分數。
 
 ### Part B: a matched benchmark · B 部分：配對基準測試
 
