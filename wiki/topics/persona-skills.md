@@ -2,9 +2,9 @@
 
 [Wiki](../index.md) / [Skills and plugins 101 · 技能與外掛入門](skills-101.md) · [Attribution · 署名原則](attribution.md) · [Audit and evaluate a skill · 審查並評估技能](skill-review.md)
 
-Some skills aim to capture how a public figure thinks instead of completing a single task. [花叔](../people/花叔/README.md)’s [alchaincyf/nuwa-skill](../people/花叔/README.md) (Skill #34) takes a name, researches the person’s public record and writes a runnable `SKILL.md`. The same README lists 14 people and one topic it has distilled, and 13 of the people have standalone repositories. This page lists them at pinned revisions, summarises the pipeline and its stated limits, and links related projects in the catalog. It is an editorial summary of the sources below, read on 18 December 2026.
+Some skills aim to capture how a public figure thinks instead of completing a single task. [花叔](../people/花叔/README.md)’s [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill/tree/f6bd92f972c79cf40b967551170be16c8b2b0e51) (Skill #34) takes a name, researches the person’s public record and writes a runnable `SKILL.md`. The same README lists 14 people and one topic it has distilled, and 13 of the people have standalone repositories. This page lists them at pinned revisions, summarises the pipeline and its stated limits, and links related projects in the catalog. It is an editorial summary of the sources below, read on 18 December 2026.
 
-有些技能不是要完成單一任務，而是想捕捉一位公開人物怎麼思考。[花叔](../people/花叔/README.md)的 [alchaincyf/nuwa-skill](../people/花叔/README.md)（Skill #34）輸入一個名字，調研此人的公開紀錄，再寫出可執行的 `SKILL.md`。同一份 README 列出它已蒸餾的 14 位人物與 1 個主題，其中 13 位人物有獨立專案。本頁以固定版本列出這些專案，整理流程與自述限制，並連到目錄中相關的專案。本頁是本站依下列來源整理的內容，來源查閱日為 2026 年 12 月 18 日。
+有些技能不是要完成單一任務，而是想捕捉一位公開人物怎麼思考。[花叔](../people/花叔/README.md)的 [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill/tree/f6bd92f972c79cf40b967551170be16c8b2b0e51)（Skill #34）輸入一個名字，調研此人的公開紀錄，再寫出可執行的 `SKILL.md`。同一份 README 列出它已蒸餾的 14 位人物與 1 個主題，其中 13 位人物有獨立專案。本頁以固定版本列出這些專案，整理流程與自述限制，並連到目錄中相關的專案。本頁是本站依下列來源整理的內容，來源查閱日為 2026 年 12 月 18 日。
 
 ## The family at a glance · 一覽
 
@@ -48,16 +48,20 @@ Nuwa’s `SKILL.md` description offers two entry points: a clear name goes strai
 
 ```mermaid
 flowchart TD
-    X["Vague need: diagnose and recommend<br/>模糊需求：先診斷並推薦人選"] --> N["A clear name or topic<br/>明確的人名或主題"]
+    X["Vague need: diagnose and recommend<br/>模糊需求：先診斷並推薦人選"] --> N["A clear person name<br/>明確的人名"]
     N --> P["1 Write a prior snapshot<br/>先寫先驗快照"]
     P --> C["2 Collect and seal sources<br/>採集並封存來源"]
     C --> E["3 Extract models, moves, voice and boundaries<br/>提煉模型、招式、聲音與邊界"]
     E --> F["4 Form SKILL.md, casebook and voice files<br/>成形：SKILL.md、案例庫與原話庫"]
     F --> V["5 Validate with independent agents<br/>獨立代理盲測"]
-    V --> O["Person or topic skill and FIDELITY.md<br/>人物或主題技能與 FIDELITY.md"]
+    V --> O["Person skill and FIDELITY.md<br/>人物技能與 FIDELITY.md"]
 ```
 
-**Figure · 圖**　A vague need is diagnosed into a person or topic first. Each step then feeds the next; the prior snapshot is written first so that research and writing target what the model does not already know. 模糊需求會先診斷出人物或主題。之後每一步接續下一步；先寫下既有認識，讓調研與寫作集中在模型原本不知道的部分。
+**Figure · 圖**　A vague need is diagnosed into a person first. Each step then feeds the next; the prior snapshot is written first so that research and writing target what the model does not already know. 模糊需求會先診斷出人物。之後每一步接續下一步；先寫下既有認識，讓調研與寫作集中在模型原本不知道的部分。
+
+Topic skills take a different path at extraction and output. The pinned [special-cases.md](https://github.com/alchaincyf/nuwa-skill/blob/f6bd92f972c79cf40b967551170be16c8b2b0e51/references/special-cases.md) says a topic skill finds three to five core figures or schools first, extracts their consensus and disagreements, replaces a person’s voice with a neutral domain glossary, drops the first-person “who am I” section, and uses the field’s recognised classic cases for validation.
+
+主題技能在提煉與產出階段走不同的路。固定版本的 [special-cases.md](https://github.com/alchaincyf/nuwa-skill/blob/f6bd92f972c79cf40b967551170be16c8b2b0e51/references/special-cases.md) 說，主題技能先找出主題的 3–5 個核心人物或流派，提煉各流派的共識與分歧；聲音改成中性、專業的領域術語表，不說第一人稱，驗證則用領域裡公認的經典案例。
 
 ## Stated limits and reported scores · 自述限制與作者回報分數
 
@@ -102,8 +106,8 @@ Other projects in the catalog also turn a person or a source into reusable knowl
 
 ## Sources · 來源
 
-- **Nuwa · 女媧** · alchaincyf/nuwa-skill at [`f6bd92f`](https://github.com/alchaincyf/nuwa-skill/tree/f6bd92f972c79cf40b967551170be16c8b2b0e51) · [README.md](https://github.com/alchaincyf/nuwa-skill/blob/f6bd92f972c79cf40b967551170be16c8b2b0e51/README.md) · [SKILL.md](https://github.com/alchaincyf/nuwa-skill/blob/f6bd92f972c79cf40b967551170be16c8b2b0e51/SKILL.md) · [fidelity-scorecard.md](https://github.com/alchaincyf/nuwa-skill/blob/f6bd92f972c79cf40b967551170be16c8b2b0e51/references/fidelity-scorecard.md) · [package.json](https://github.com/alchaincyf/nuwa-skill/blob/f6bd92f972c79cf40b967551170be16c8b2b0e51/package.json) · [LICENSE](https://github.com/alchaincyf/nuwa-skill/blob/f6bd92f972c79cf40b967551170be16c8b2b0e51/LICENSE). The package metadata names 花叔 as author; the license identifies the copyright holder as Huashu (花叔). 套件資訊將花叔列為作者；授權文件標示著作權人為 Huashu（花叔）。
-- **Standalone repositories · 獨立專案** · each repository in the table is linked at the latest commit on its default branch as of 18 December 2026; all report the MIT license. 表中各專案連到 2026 年 12 月 18 日預設分支的最新提交，授權皆為 MIT。
+- **Nuwa · 女媧** · alchaincyf/nuwa-skill at [`f6bd92f`](https://github.com/alchaincyf/nuwa-skill/tree/f6bd92f972c79cf40b967551170be16c8b2b0e51) · [README.md](https://github.com/alchaincyf/nuwa-skill/blob/f6bd92f972c79cf40b967551170be16c8b2b0e51/README.md) · [SKILL.md](https://github.com/alchaincyf/nuwa-skill/blob/f6bd92f972c79cf40b967551170be16c8b2b0e51/SKILL.md) · [fidelity-scorecard.md](https://github.com/alchaincyf/nuwa-skill/blob/f6bd92f972c79cf40b967551170be16c8b2b0e51/references/fidelity-scorecard.md) · [special-cases.md](https://github.com/alchaincyf/nuwa-skill/blob/f6bd92f972c79cf40b967551170be16c8b2b0e51/references/special-cases.md) · [skill-template.md](https://github.com/alchaincyf/nuwa-skill/blob/f6bd92f972c79cf40b967551170be16c8b2b0e51/references/skill-template.md) · [package.json](https://github.com/alchaincyf/nuwa-skill/blob/f6bd92f972c79cf40b967551170be16c8b2b0e51/package.json) · [LICENSE](https://github.com/alchaincyf/nuwa-skill/blob/f6bd92f972c79cf40b967551170be16c8b2b0e51/LICENSE). The package metadata names 花叔 as author; the license identifies the copyright holder as Huashu (花叔). 套件資訊將花叔列為作者；授權文件標示著作權人為 Huashu（花叔）。
+- **Standalone repositories · 獨立專案** · each repository in the table is pinned to the latest commit on its default branch read on 18 December 2026; all report the MIT license. 表中各專案固定到 2026 年 12 月 18 日查閱時預設分支的最新提交，授權皆為 MIT。
 - **Related catalog projects · 目錄中的相關專案** · [titanwings/distilly README](https://github.com/titanwings/distilly/blob/0afc45c29c360ba7bc8260f1bb0bf34e9155f4fa/README.md) · [leezythu/maoxuan-skill README](https://github.com/leezythu/maoxuan-skill/blob/4376a65020b1fd96af65052ccd30accaddedc3f1/README.md) · [hotcoffeeshake/tong-jincheng-skill README](https://github.com/hotcoffeeshake/tong-jincheng-skill/blob/69e5f0135205c3dd2dee494f9989788aa9e5f198/README.md) · [virgiliojr94/book-to-skill README](https://github.com/virgiliojr94/book-to-skill/blob/9b81bceb3ea9637e1aaadc600957753a462c0054/README.md).
 - Related · 延伸閱讀：[Audit and evaluate a skill · 審查並評估技能](skill-review.md) · [Skills and plugins 101 · 技能與外掛入門](skills-101.md) · [Sources · 來源紀錄](../../raw/README.md)
 
