@@ -48,3 +48,8 @@
   新增[審查並評估技能](wiki/topics/skill-review.md)並從 Wiki 索引連入。內容分開處理內容審查、最小權限、正反觸發測試與配對任務基準，附 Mermaid 流程、含即時外部指示的虛構套件靜態審查，以及必須依真實執行填寫的空白評分表。
 - Consulted Anthropic’s Agent Skills security documentation and agent evaluation guide, OWASP’s AI Agent Security Cheat Sheet, and `skill-creator` plus its evaluation schemas at the existing pinned revision `c82f95b`. No ranking snapshots or catalog credits changed. The exercises are editorial and record no benchmark results.<br>
   查閱 Anthropic 的 Agent Skills 安全文件與代理評估指南、OWASP AI Agent Security Cheat Sheet，以及沿用固定版本 `c82f95b` 的 `skill-creator` 和評估資料結構。未更動榜單快照或目錄署名；練習由編輯設計，沒有填入基準測試結果。
+
+## 2026-12-18 · Distilled person skills / 人物蒸餾技能
+
+- Added [Distilled person skills](wiki/topics/persona-skills.md), linking it from the wiki index. It lists Nuwa’s 14 person examples and one topic example with pinned repositories and skill names, describes the five-step pipeline and stated limits, and records the author-reported fidelity scores alongside the two validation records that say no 100-point total was computed. Related catalog projects are linked; no ranking snapshots, catalog entries or credits changed.<br>
+  新增[人物蒸餾技能](wiki/topics/persona-skills.md)並從 Wiki 索引連入。內容以固定版本列出女媧的 14 個人物範例與 1 個主題範例的專案與技能名稱，說明五步流程與自述限制，並記錄作者回報的保真度分數，同時註明其中兩份驗證紀錄表示沒有計算 100 分制總分。頁內連到目錄中相關專案；未更動榜單快照、目錄條目或署名。
