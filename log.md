@@ -53,3 +53,14 @@
 
 - Added [Distilled person skills](wiki/topics/persona-skills.md), linking it from the wiki index. It lists Nuwa’s 14 person examples and one topic example with pinned repositories and skill names, describes the five-step pipeline and stated limits, and records the author-reported fidelity scores alongside the two validation records that say no 100-point total was computed. Related catalog projects are linked; no ranking snapshots, catalog entries or credits changed.<br>
   新增[人物蒸餾技能](wiki/topics/persona-skills.md)並從 Wiki 索引連入。內容以固定版本列出女媧的 14 個人物範例與 1 個主題範例的專案與技能名稱，說明五步流程與自述限制，並記錄作者回報的保真度分數，同時註明其中兩份驗證紀錄表示沒有計算 100 分制總分。頁內連到目錄中相關專案；未更動榜單快照、目錄條目或署名。
+
+## 2026-12-27 · Attribution audit and schema rules / 署名查核與規格
+
+- Corrected attribution evidence. [KAOPU-XiaoPu](wiki/people/kaopu-xiaopu/README.md) lost the broken profile link while keeping the README and LICENSE credit; [Yuxiang Lin](wiki/people/yuxiang-lin/README.md) now cites his pinned profile README and records maintenance under KnowifyLab; [fjm2u](wiki/people/fjm2u/README.md) discloses that MCP Router is archived; and the [source register](raw/README.md) records the missing `readme.md` path for `paul-nameless/tg` at the same pinned revision.<br>
+  更正署名證據。[KAOPU-XiaoPu](wiki/people/kaopu-xiaopu/README.md) 移除失效的個人連結，保留 README 與 LICENSE 的署名；[Yuxiang Lin](wiki/people/yuxiang-lin/README.md) 改引固定版本的個人檔案 README，並記錄專案現由 KnowifyLab 維護；[fjm2u](wiki/people/fjm2u/README.md) 說明 MCP Router 已封存；[來源紀錄](raw/README.md) 補記 `paul-nameless/tg` 漏列的 `readme.md`，版本不變。
+- Published bilingual [naming and byline rules](wiki/topics/attribution.md) covering original spelling, half-width alias parentheses, em dash titles and later short references. Updated `Gimi (米未可)` and the generated titles; audited four similar-name pairs and kept them separate because public evidence did not connect their accounts.<br>
+  新增雙語[姓名與署名規則](wiki/topics/attribution.md)，涵蓋保留原署名、半形別名括號、破折號標題與後文簡稱。更新 `Gimi (米未可)` 及產生頁標題；查核四組名稱相近的人物，因公開證據無法連結帳號而維持分列。
+- Documented four entry fields and added compiler checks: key whitelists for entries and portraits, source-file validation against pinned paths, archived-project disclosure, and Mermaid label escaping that accepts `" # & < >` while still rejecting backticks and backslashes. Normalized link output and line endings for consistent Windows and Linux checks.<br>
+  補齊四個條目欄位的規格並新增編譯器檢查：條目與人物資料的鍵名白名單、`source_file` 必須在固定版本檔案清單、封存代表作必須說明狀態，以及 Mermaid 標籤轉義（接受 `" # & < >`，仍拒絕反引號與反斜線）。同時統一連結與換行輸出，讓 Windows 與 Linux 檢查一致。
+- Added licensing: original wiki prose and editorial content under [CC BY 4.0](LICENSE), maintenance code under the [MIT License](LICENSE-CODE), and third-party material carved out in [NOTICE](NOTICE).<br>
+  新增授權：原創 Wiki 文字與編輯內容採 [CC BY 4.0](LICENSE)，維護程式碼採 [MIT](LICENSE-CODE)，第三方內容的權利範圍另列於 [NOTICE](NOTICE)。

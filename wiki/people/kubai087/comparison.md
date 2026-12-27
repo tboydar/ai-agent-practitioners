@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Kubai087 · Compare animated icon sets · 比對動態圖示組
+# Kubai087 — Compare animated icon sets · 比對動態圖示組
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Kubai087](README.md) · [Sam Yost](../sam-yost/README.md)
 
@@ -15,7 +15,7 @@ Kubai087 combines shared drawing rules and automated checks to keep animated ico
 
 Kubai087 將共用繪圖規則與自動檢查結合，讓動態圖示在不同框架中維持一致的視覺風格。
 
-## Compared with Sam Yost · 與 Sam Yost 的作品比較
+## Compared with Sam Yost — 與 Sam Yost 的作品比較
 
 **samyost1/3dicon**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Kubai087 · Compare animated icon sets · 比對動態圖示組**
+**Kubai087 — Compare animated icon sets · 比對動態圖示組**
 
 Render the same three navigation icons in React and Vue. Compare stroke thickness, alignment and the final frame of each animation.
 
 在 React 和 Vue 中顯示同一組三個導覽圖示，比對線條粗細、對齊位置及動畫最後一個影格。
 
-**Sam Yost · Loop a transparent icon · 循環播放透明圖示**
+**Sam Yost — Loop a transparent icon · 循環播放透明圖示**
 
 Place a spinning compass on light and dark cards. Look for a fringe around its edge and a jump at the loop boundary.
 

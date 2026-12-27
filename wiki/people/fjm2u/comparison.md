@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# fjm2u · Check retired desktop support · 核對桌面版支援期限
+# fjm2u — Check retired desktop support · 核對桌面版支援期限
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [fjm2u](README.md) · [James Zhang](../james-zhang/README.md)
 
@@ -11,11 +11,11 @@
 
 [Plugin #340 · mcp-router](../../rankings/plugins.md) · archived / 已封存
 
-fjm2u is the package credit for MCP Router. Its support notice separates the final desktop release from cloud features that have ceased operating.
+fjm2u is the package credit for MCP Router. The repository is archived; its support notice separates the final desktop release from cloud features that have ceased operating.
 
-MCP Router 的套件署名為 fjm2u。停止支援公告分別說明最後一版桌面軟體與已停止運作的雲端功能。
+MCP Router 的套件署名為 fjm2u。專案已封存；停止支援公告分別說明最後一版桌面軟體與已停止運作的雲端功能。
 
-## Compared with James Zhang · 與 James Zhang 的作品比較
+## Compared with James Zhang — 與 James Zhang 的作品比較
 
 **metatool-ai/metamcp**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**fjm2u · Check retired desktop support · 核對桌面版支援期限**
+**fjm2u — Check retired desktop support · 核對桌面版支援期限**
 
 Audit an old setup guide. Mark every step that assumes a hosted service and cite the dated support notice beside it.
 
 檢查舊版設定指南，標出所有仰賴代管服務的步驟，並附上停止支援公告的日期。
 
-**James Zhang · Map a legacy gateway · 整理舊版閘道架構**
+**James Zhang — Map a legacy gateway · 整理舊版閘道架構**
 
 Draw a dependency map from the archived documentation. Distinguish the original services from the gateway that grouped them.
 

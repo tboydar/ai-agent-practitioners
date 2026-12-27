@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# elvarofficial · Explore a working mechanism · 探索機械運作原理
+# elvarofficial — Explore a working mechanism · 探索機械運作原理
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [elvarofficial](README.md) · [Ryan](../ryan/README.md)
 
@@ -15,7 +15,7 @@ elvarofficial’s teardown presents a working 3D model in a standalone HTML page
 
 elvarofficial 的 teardown 在獨立 HTML 頁面呈現能運作的 3D 模型，搭配即時讀數與展開各零件的控制項。
 
-## Compared with Ryan · 與 Ryan 的作品比較
+## Compared with Ryan — 與 Ryan 的作品比較
 
 **wheresryan22/anatomy**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**elvarofficial · Explore a working mechanism · 探索機械運作原理**
+**elvarofficial — Explore a working mechanism · 探索機械運作原理**
 
 Model a hand-cranked music box. Turn the handle more slowly and check that both the cylinder animation and the speed display respond together.
 
 用手搖音樂盒建立模型，放慢轉動把手的速度，確認滾筒動畫與轉速顯示同步改變。
 
-**Ryan · Explain with moving parts · 用可操作零件解說**
+**Ryan — Explain with moving parts · 用可操作零件解說**
 
 Model a queue with three numbered items. Remove the first item and verify that the other two advance without changing their order.
 

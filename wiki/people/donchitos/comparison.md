@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Donchitos · Prototype a game brief · 將遊戲企劃做成原型
+# Donchitos — Prototype a game brief · 將遊戲企劃做成原型
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Donchitos](README.md) · [Majid Manzarpour](../majid-manzarpour/README.md)
 
@@ -17,7 +17,7 @@ Donchitos 的 Claude Code Game Studios 透過提問把遊戲構想收斂成一�
 
 **Tools & skills · 工具與技能**　Claude Code, /start, /prototype, game-brief.md
 
-## Compared with Majid Manzarpour · 與 Majid Manzarpour 的作品比較
+## Compared with Majid Manzarpour — 與 Majid Manzarpour 的作品比較
 
 **majidmanzarpour/threejs-game-skills**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Donchitos · Prototype a game brief · 將遊戲企劃做成原型**
+**Donchitos — Prototype a game brief · 將遊戲企劃做成原型**
 
 Describe an original puzzle about sorting colored tiles. Play a round and confirm that the win condition and restart behavior match the brief.
 
 描述一款將彩色拼片分類的原創益智遊戲。實際玩一局，確認獲勝條件與重新開始的操作符合企劃。
 
-**Majid Manzarpour · Replay a browser game test · 重現網頁遊戲測試**
+**Majid Manzarpour — Replay a browser game test · 重現網頁遊戲測試**
 
 Run a simple coin collection scene twice with the same seed and inputs. Compare the starting positions and final score.
 

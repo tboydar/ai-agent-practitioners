@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Leon Lin · Direct a photography-led website · 規劃攝影主導的網站
+# Leon Lin — Direct a photography-led website · 規劃攝影主導的網站
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Leon Lin](README.md) · [Damir Sokolovsky](../damir-sokolovsky/README.md)
 
@@ -17,7 +17,7 @@ Leon Lin 的 Taste Skill 整合攝影選材與網站視覺規劃，再請代理�
 
 **Tools & skills · 工具與技能**　design-taste-frontend, CSS
 
-## Compared with Damir Sokolovsky · 與 Damir Sokolovsky 的作品比較
+## Compared with Damir Sokolovsky — 與 Damir Sokolovsky 的作品比較
 
 **heydamir/unslop**
 
@@ -46,13 +46,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Leon Lin · Direct a photography-led website · 規劃攝影主導的網站**
+**Leon Lin — Direct a photography-led website · 規劃攝影主導的網站**
 
 Give it three licensed studio photos for a portfolio. At phone width, confirm the main subject remains visible and the title stays readable.
 
 提供三張已授權的工作室照片製作作品集。縮到手機寬度時，確認主體沒有被裁掉，標題也清楚可讀。
 
-**Damir Sokolovsky · Redesign a generic screen · 改造制式畫面**
+**Damir Sokolovsky — Redesign a generic screen · 改造制式畫面**
 
 Show it a generic ticketing page. Before accepting a redesign, check that the proposal identifies the event’s defining detail and keeps seat selection easy to find.
 

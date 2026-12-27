@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Mahipal Jangra · Compare compliance references · 比對合規文件依據
+# Mahipal Jangra — Compare compliance references · 比對合規文件依據
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Mahipal Jangra](README.md) · [Dan Jones](../dan-jones/README.md)
 
@@ -17,7 +17,7 @@ Mahipal Jangra 的獨立參考資料集將主題對應到多套資安框架，�
 
 **Tools & skills · 工具與技能**　cybersecurity-skills, NIST CSF 2.0
 
-## Compared with Dan Jones · 與 Dan Jones 的作品比較
+## Compared with Dan Jones — 與 Dan Jones 的作品比較
 
 **cloudflare/security-audit-skill**
 
@@ -46,13 +46,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Mahipal Jangra · Compare compliance references · 比對合規文件依據**
+**Mahipal Jangra — Compare compliance references · 比對合規文件依據**
 
 Compare the index headings for two frameworks. Verify that each heading in your notes retains its original framework name and source reference.
 
 比較兩套框架的目錄標題，核對筆記裡每個標題是否保留原框架名稱與資料出處。
 
-**Dan Jones · Document review ownership · 記錄審查資料歸屬**
+**Dan Jones — Document review ownership · 記錄審查資料歸屬**
 
 Prepare a catalog entry from the published documentation. Verify that it names the publisher, identifies the intended readers and links to the license for that revision.
 

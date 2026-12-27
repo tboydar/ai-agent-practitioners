@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Victor Kuznetsov · Record media provenance · 記錄媒體來源
+# Victor Kuznetsov — Record media provenance · 記錄媒體來源
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Victor Kuznetsov](README.md) · [Sachin Sharma](../sachin-sharma/README.md)
 
@@ -15,7 +15,7 @@ Victor Kuznetsov’s project discusses provenance marks on self-generated media 
 
 Victor Kuznetsov 的專案文件討論自行產生的媒體所附帶的來源標記，分別說明圖片、影片與音訊的情境。
 
-## Compared with Sachin Sharma · 與 Sachin Sharma 的作品比較
+## Compared with Sachin Sharma — 與 Sachin Sharma 的作品比較
 
 **elementalsouls/Claude-BugHunter**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Victor Kuznetsov · Record media provenance · 記錄媒體來源**
+**Victor Kuznetsov — Record media provenance · 記錄媒體來源**
 
 Prepare a provenance register for three original assets. Check that each record retains the source tool, rights note and a link to the unchanged original.
 
 替三份原創素材建立來源清冊，確認每筆都保留產生工具、權利說明與未修改原件的連結。
 
-**Sachin Sharma · Check third-party credits · 核對第三方署名**
+**Sachin Sharma — Check third-party credits · 核對第三方署名**
 
 Prepare a source note for a borrowed item. Verify that its original credit remains visible alongside the collection’s own license.
 

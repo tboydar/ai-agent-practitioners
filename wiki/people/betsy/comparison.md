@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Betsy · Repeat Unity scene edits · 批次編輯 Unity 場景
+# Betsy — Repeat Unity scene edits · 批次編輯 Unity 場景
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Betsy](README.md) · [Thomas Mansencal](../thomas-mansencal/README.md)
 
@@ -15,7 +15,7 @@ Betsy’s Unity-Skills exposes editor actions through a REST interface so an age
 
 Betsy 的 Unity-Skills 透過 REST 介面提供編輯器操作，讓代理能對多個場景物件重複套用修改。
 
-## Compared with Thomas Mansencal · 與 Thomas Mansencal 的作品比較
+## Compared with Thomas Mansencal — 與 Thomas Mansencal 的作品比較
 
 **EpicGames/unreal-engine-skills-for-claude-code-plugin**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Betsy · Repeat Unity scene edits · 批次編輯 Unity 場景**
+**Betsy — Repeat Unity scene edits · 批次編輯 Unity 場景**
 
 Arrange five cubes in a sample scene. Save and reopen it to verify the spacing and confirm that the camera has stayed in place.
 
 在範例場景排列五個立方體，儲存後重新開啟，核對間距並確認攝影機維持原位。
 
-**Thomas Mansencal · Edit an Unreal level · 編輯 Unreal 關卡**
+**Thomas Mansencal — Edit an Unreal level · 編輯 Unreal 關卡**
 
 Place three original props in a sample level and change one material. Reopen the level and confirm that only the requested prop changed.
 

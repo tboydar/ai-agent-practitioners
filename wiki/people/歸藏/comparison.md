@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# 歸藏 · Deliver a browser presentation · 用瀏覽器進行簡報
+# 歸藏 — Deliver a browser presentation · 用瀏覽器進行簡報
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [歸藏](README.md) · [lewis](../lewis/README.md)
 
@@ -17,7 +17,7 @@
 
 **Tools & skills · 工具與技能**　guizang-ppt-skill, HTML, Claude Code, Codex
 
-## Compared with lewis · 與 lewis 的作品比較
+## Compared with lewis — 與 lewis 的作品比較
 
 **lewislulu/html-ppt-skill**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**歸藏 · Deliver a browser presentation · 用瀏覽器進行簡報**
+**歸藏 — Deliver a browser presentation · 用瀏覽器進行簡報**
 
 Build a five-slide talk with one private speaking cue. Open the presenter view and verify that the audience sees the slide without the cue.
 
 做一份五頁的演講簡報，加上一則講者提醒。開啟講者模式後，確認觀眾畫面只顯示投影片，沒有露出提醒。
 
-**lewis · Rehearse with presenter notes · 搭配講稿排練簡報**
+**lewis — Rehearse with presenter notes · 搭配講稿排練簡報**
 
 Rehearse a three-minute talk with two animated slides. Check the preview against each transition and confirm the timing display stays visible while advancing.
 

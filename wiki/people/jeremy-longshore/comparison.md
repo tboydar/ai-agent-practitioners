@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Jeremy Longshore · Compare skill formats · 比較技能封裝方式
+# Jeremy Longshore — Compare skill formats · 比較技能封裝方式
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Jeremy Longshore](README.md) · [Yusuf Karaaslan](../yusuf-karaaslan/README.md)
 
@@ -15,7 +15,7 @@ Jeremy Longshore’s marketplace keeps a common representation of skills separat
 
 Jeremy Longshore 的市集把共用技能內容和各代理的封裝方式分開，方便使用不同用戶端的團隊核對版本。
 
-## Compared with Yusuf Karaaslan · 與 Yusuf Karaaslan 的作品比較
+## Compared with Yusuf Karaaslan — 與 Yusuf Karaaslan 的作品比較
 
 **yusufkaraaslan/Skill_Seekers**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Jeremy Longshore · Compare skill formats · 比較技能封裝方式**
+**Jeremy Longshore — Compare skill formats · 比較技能封裝方式**
 
 Pick one skill offered for two clients. Compare the task description and identify which setup directions belong only to one client.
 
 挑選支援兩個用戶端的同一技能，比對任務說明，找出只適用其中一方的設定步驟。
 
-**Yusuf Karaaslan · Convert documentation to skills · 把文件整理成技能**
+**Yusuf Karaaslan — Convert documentation to skills · 把文件整理成技能**
 
 Use a short manual with two versions of one option. Verify that the generated skill associates the option with the intended version.
 

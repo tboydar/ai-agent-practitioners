@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Hugh · Investigate conflicting accounts · 釐清矛盾說法
+# Hugh — Investigate conflicting accounts · 釐清矛盾說法
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Hugh](README.md) · [Sahir](../sahir/README.md)
 
@@ -15,7 +15,7 @@ Hugh draws on dialectical reasoning in Qiushi to separate fact-finding from deci
 
 Hugh 的求是技能運用辯證思考，先調查事實，再判斷哪一項矛盾最值得優先處理。
 
-## Compared with Sahir · 與 Sahir 的作品比較
+## Compared with Sahir — 與 Sahir 的作品比較
 
 **Sahir619/fable-method**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Hugh · Investigate conflicting accounts · 釐清矛盾說法**
+**Hugh — Investigate conflicting accounts · 釐清矛盾說法**
 
 Provide conflicting explanations for late deliveries. Check whether the report names the missing evidence that could settle the disagreement.
 
 提供兩種互相衝突的延遲交貨解釋，檢查報告是否指出還缺哪些證據才能釐清分歧。
 
-**Sahir · Test competing explanations · 驗證不同解釋**
+**Sahir — Test competing explanations · 驗證不同解釋**
 
 Give two explanations for a failing sort test. Ask for an example that distinguishes the two and verify the conclusion against the observed order.
 

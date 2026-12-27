@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Peilin Wu · Apply Apple design guidance · 套用 Apple 設計指南
+# Peilin Wu — Apply Apple design guidance · 套用 Apple 設計指南
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Peilin Wu](README.md) · [Paul Hudson](../paul-hudson/README.md)
 
@@ -15,7 +15,7 @@ Peilin Wu’s Apple Design Skill translates terms from Apple’s interface guide
 
 Peilin Wu 的 Apple Design Skill 把 Apple 介面指南的用語轉成適用於 Flutter、React Native 等框架的審查建議。
 
-## Compared with Paul Hudson · 與 Paul Hudson 的作品比較
+## Compared with Paul Hudson — 與 Paul Hudson 的作品比較
 
 **twostraws/SwiftUI-Agent-Skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Peilin Wu · Apply Apple design guidance · 套用 Apple 設計指南**
+**Peilin Wu — Apply Apple design guidance · 套用 Apple 設計指南**
 
 Review a Flutter navigation screen. Check that each suggested layout change cites the relevant design guidance and identifies the corresponding widget.
 
 審查一個 Flutter 導覽畫面，確認每項版面調整建議都指出相關設計依據與對應的元件。
 
-**Paul Hudson · Verify VoiceOver behavior · 確認旁白朗讀效果**
+**Paul Hudson — Verify VoiceOver behavior · 確認旁白朗讀效果**
 
 Try a settings screen containing two unlabeled switches. After the review, navigate with VoiceOver to confirm each switch announces its purpose and current state.
 

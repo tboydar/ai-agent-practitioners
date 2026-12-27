@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Albert Najjar · Test performance patches · 測試效能修正
+# Albert Najjar — Test performance patches · 測試效能修正
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Albert Najjar](README.md) · [Udit Goenka](../udit-goenka/README.md)
 
@@ -15,7 +15,7 @@ Albert Najjar’s Codex experiments start with an unchanged workload, a correctn
 
 Albert Najjar 的 Codex 實驗先量測原始工作負載，設定正確性檢查和投入上限，也會留下未成功的嘗試紀錄。
 
-## Compared with Udit Goenka · 與 Udit Goenka 的作品比較
+## Compared with Udit Goenka — 與 Udit Goenka 的作品比較
 
 **uditgoenka/autoresearch**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Albert Najjar · Test performance patches · 測試效能修正**
+**Albert Najjar — Test performance patches · 測試效能修正**
 
 Benchmark a slow text formatter on a fixed document. Reject any faster patch that changes expected spacing and check the rejection is recorded.
 
 用固定文件量測一個偏慢的排版工具。若加速版本改變預期空格，就不採用並確認有留下紀錄。
 
-**Udit Goenka · Measure iterative improvements · 量測逐次改善成效**
+**Udit Goenka — Measure iterative improvements · 量測逐次改善成效**
 
 Use a fixed set of sample pages and a target for build time. Repeat the best run and confirm that every expected page is still produced.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Abdelhamid Bakhta · Study typed judgments · 理解有型別的判斷
+# Abdelhamid Bakhta — Study typed judgments · 理解有型別的判斷
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Abdelhamid Bakhta](README.md) · [Steve Darlow](../steve-darlow/README.md)
 
@@ -15,7 +15,7 @@ Abdelhamid Bakhta curates Jev examples around a boundary in software design. A m
 
 Abdelhamid Bakhta 整理的 Jev 範例聚焦軟體分工。模型回傳有明確型別的判斷，由應用程式決定後續動作。
 
-## Compared with Steve Darlow · 與 Steve Darlow 的作品比較
+## Compared with Steve Darlow — 與 Steve Darlow 的作品比較
 
 **kerpopule/hermes-jev-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Abdelhamid Bakhta · Study typed judgments · 理解有型別的判斷**
+**Abdelhamid Bakhta — Study typed judgments · 理解有型別的判斷**
 
 Read a starter example as a reviewer. Mark where a judgment enters the application and where an unexpected value would be handled.
 
 閱讀入門範例，標出判斷結果進入程式的位置，以及程式遇到非預期值時的處理位置。
 
-**Steve Darlow · Select a relevant skill · 挑選對應技能**
+**Steve Darlow — Select a relevant skill · 挑選對應技能**
 
 Try a one-word acknowledgment and a clear translation request. Check that only the latter suggests a relevant skill.
 

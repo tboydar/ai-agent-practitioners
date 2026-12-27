@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Dave Ebbelaar · Prototype a Mac utility · 製作 Mac 工具雛形
+# Dave Ebbelaar — Prototype a Mac utility · 製作 Mac 工具雛形
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Dave Ebbelaar](README.md) · [Thomas Ricouard](../thomas-ricouard/README.md)
 
@@ -15,7 +15,7 @@ Dave Ebbelaar’s bama takes a macOS utility from a screen plan to a native Swif
 
 Dave Ebbelaar 的 bama 從畫面規劃開始，以 SwiftUI 實作原生 macOS 工具，並將資料儲存在本機。
 
-## Compared with Thomas Ricouard · 與 Thomas Ricouard 的作品比較
+## Compared with Thomas Ricouard — 與 Thomas Ricouard 的作品比較
 
 **Dimillian/Skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Dave Ebbelaar · Prototype a Mac utility · 製作 Mac 工具雛形**
+**Dave Ebbelaar — Prototype a Mac utility · 製作 Mac 工具雛形**
 
 Prototype an offline checklist. Add two tasks, quit and reopen the app, and confirm the completion states remain intact.
 
 製作離線清單雛形，新增兩筆任務後關閉再開啟應用程式，確認各自的完成狀態仍然保留。
 
-**Thomas Ricouard · Sequence a shared refactor · 安排共用模組重構**
+**Thomas Ricouard — Sequence a shared refactor · 安排共用模組重構**
 
 Plan a shared store refactor for two SwiftUI screens. Check that the store contract is settled before either screen depends on it.
 

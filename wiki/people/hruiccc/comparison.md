@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# HRuiCcc · Tilt a layered card · 傾斜查看分層卡面
+# HRuiCcc — Tilt a layered card · 傾斜查看分層卡面
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [HRuiCcc](README.md) · [Sam Yost](../sam-yost/README.md)
 
@@ -15,7 +15,7 @@ HRuiCcc turns a card illustration into four aligned layers. Separating lettering
 
 HRuiCcc 將卡面拆成文字、線稿、主體和背景，在 Blender 裡分層對齊，讓網頁上的卡片隨傾斜角度呈現景深。
 
-## Compared with Sam Yost · 與 Sam Yost 的作品比較
+## Compared with Sam Yost — 與 Sam Yost 的作品比較
 
 **samyost1/3dicon**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**HRuiCcc · Tilt a layered card · 傾斜查看分層卡面**
+**HRuiCcc — Tilt a layered card · 傾斜查看分層卡面**
 
 Try an original lighthouse card. Tilt it both ways and check that the title stays legible as the foil moves.
 
 試做原創燈塔卡，左右傾斜，確認箔面反光移動時仍能讀到標題。
 
-**Sam Yost · Loop a transparent icon · 循環播放透明圖示**
+**Sam Yost — Loop a transparent icon · 循環播放透明圖示**
 
 Place a spinning compass on light and dark cards. Look for a fringe around its edge and a jump at the loop boundary.
 

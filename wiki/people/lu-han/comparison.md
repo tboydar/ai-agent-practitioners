@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Lu Han · Review economic arguments · 檢視經濟學論證
+# Lu Han — Review economic arguments · 檢視經濟學論證
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Lu Han](README.md) · [Lorena A. Barba](../lorena-a-barba/README.md)
 
@@ -15,7 +15,7 @@ Lu Han’s economics writing guide offers different section structures for theor
 
 Lu Han 的經濟學寫作指南依理論、實證與描述性論文安排不同章節，並整理如何說明識別策略。
 
-## Compared with Lorena A. Barba · 與 Lorena A. Barba 的作品比較
+## Compared with Lorena A. Barba — 與 Lorena A. Barba 的作品比較
 
 **labarba/sciwrite**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Lu Han · Review economic arguments · 檢視經濟學論證**
+**Lu Han — Review economic arguments · 檢視經濟學論證**
 
 Review a descriptive study’s abstract against its tables. Check that it states the observed relationship without adding a causal claim.
 
 將描述性研究的摘要與表格比對，確認只陳述觀察到的關聯，沒有額外加入因果主張。
 
-**Lorena A. Barba · Clarify scientific prose · 釐清科學文稿**
+**Lorena A. Barba — Clarify scientific prose · 釐清科學文稿**
 
 Give it a paragraph that obscures who measured a result. Check the revision identifies the actor without strengthening the conclusion.
 

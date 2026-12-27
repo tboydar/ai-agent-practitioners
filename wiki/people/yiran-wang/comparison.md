@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Yiran Wang · Adjudicate manuscript feedback · 判讀論文審查意見
+# Yiran Wang — Adjudicate manuscript feedback · 判讀論文審查意見
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Yiran Wang](README.md) · [Albus White](../albus-white/README.md)
 
@@ -15,7 +15,7 @@ Yiran Wang’s PaperJury keeps voting, patch application and stopping rules sepa
 
 Yiran Wang 的 PaperJury 把投票、套用修改與停止條件交給固定規則處理，讓模型專注於判讀 LaTeX 稿件。
 
-## Compared with Albus White · 與 Albus White 的作品比較
+## Compared with Albus White — 與 Albus White 的作品比較
 
 **Spark-To-Paper-Skills/spark-to-paper-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Yiran Wang · Adjudicate manuscript feedback · 判讀論文審查意見**
+**Yiran Wang — Adjudicate manuscript feedback · 判讀論文審查意見**
 
 Flag a claim that needs a new experiment. Verify that the review hands it back to the author and leaves the result unwritten.
 
 標出一項需補做實驗的主張，確認審查流程把問題交回作者，不會自行補寫實驗結果。
 
-**Albus White · Trace reported numbers · 追溯報告數值**
+**Albus White — Trace reported numbers · 追溯報告數值**
 
 Use a small results table to draft a figure and caption. Trace a plotted value back to its row and compare its unit in all three places.
 

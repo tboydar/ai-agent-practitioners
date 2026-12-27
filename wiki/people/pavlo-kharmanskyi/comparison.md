@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Pavlo Kharmanskyi · Explain work in plain language · 用白話回報進度
+# Pavlo Kharmanskyi — Explain work in plain language · 用白話回報進度
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Pavlo Kharmanskyi](README.md) · [Noah Kim](../noah-kim/README.md)
 
@@ -21,7 +21,7 @@ Pavlo Kharmanskyi built Open Steps for his solo product work after struggling to
 
 Pavlo Kharmanskyi 獨自開發產品時，很難從代理回報的技術術語判斷工作是否完成，因此為自己的開發流程打造了 Open Steps。
 
-## Compared with Noah Kim · 與 Noah Kim 的作品比較
+## Compared with Noah Kim — 與 Noah Kim 的作品比較
 
 **nykooi1/vibe-wise**
 
@@ -48,13 +48,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Pavlo Kharmanskyi · Explain work in plain language · 用白話回報進度**
+**Pavlo Kharmanskyi — Explain work in plain language · 用白話回報進度**
 
 Ask someone who never saw the code to read a session summary. Can they tell what works, what remains unverified and what to decide next?
 
 讓沒看過程式碼的人讀工作摘要，請他指出哪些功能可用、哪些還沒驗證、下一步要做什麼決定。
 
-**Noah Kim · Reason before coding · 寫程式前先想取捨**
+**Noah Kim — Reason before coding · 寫程式前先想取捨**
 
 Propose two ways to sort a reading list. Choose one and ask the learner to explain how it handles ties.
 

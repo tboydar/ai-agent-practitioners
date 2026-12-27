@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Matteo Collina · Review Fastify route documentation · 核對路由說明
+# Matteo Collina — Review Fastify route documentation · 核對路由說明
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Matteo Collina](README.md) · [Samuel Berthe](../samuel-berthe/README.md)
 
@@ -15,7 +15,7 @@ Matteo Collina’s collection pairs Fastify development guidance with documentat
 
 Matteo Collina 的技能集同時提供 Fastify 開發指南，以及依 Diátaxis 架構整理技術文件的做法。
 
-## Compared with Samuel Berthe · 與 Samuel Berthe 的作品比較
+## Compared with Samuel Berthe — 與 Samuel Berthe 的作品比較
 
 **samber/cc-skills-golang**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Matteo Collina · Review Fastify route documentation · 核對路由說明**
+**Matteo Collina — Review Fastify route documentation · 核對路由說明**
 
 Review a sample JSON route and its reference page. Compare the documented response fields with the result of a local request.
 
 審查回傳 JSON 的範例路由及參考文件，將文件所列欄位與本機請求取得的回應逐項比對。
 
-**Samuel Berthe · Benchmark Go code · 評測 Go 程式效能**
+**Samuel Berthe — Benchmark Go code · 評測 Go 程式效能**
 
 Benchmark two versions of a parser with identical fixtures. Compare time and allocations per operation after checking both return the same output.
 

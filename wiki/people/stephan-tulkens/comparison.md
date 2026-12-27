@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Stéphan Tulkens · Check snippet context · 檢查程式片段脈絡
+# Stéphan Tulkens — Check snippet context · 檢查程式片段脈絡
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Stéphan Tulkens](README.md) · [Safi Shamsi](../safi-shamsi/README.md)
 
@@ -15,7 +15,7 @@ Stéphan Tulkens shares the Semble project credit with Thomas van Dongen. Its sn
 
 Stéphan Tulkens 與 Thomas van Dongen 共同署名 Semble。這套搜尋工具以程式片段為單位，適合探討讀懂結果還需要多少周邊程式碼。
 
-## Compared with Safi Shamsi · 與 Safi Shamsi 的作品比較
+## Compared with Safi Shamsi — 與 Safi Shamsi 的作品比較
 
 **Graphify-Labs/graphify**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Stéphan Tulkens · Check snippet context · 檢查程式片段脈絡**
+**Stéphan Tulkens — Check snippet context · 檢查程式片段脈絡**
 
 Find where a display label is formatted. Check whether the snippet explains the value’s origin or whether you need to follow a caller.
 
 找出畫面標籤的格式化位置，檢查片段是否交代數值來源，或仍需往上查呼叫端。
 
-**Safi Shamsi · Trace dependency evidence · 追查相依關係的依據**
+**Safi Shamsi — Trace dependency evidence · 追查相依關係的依據**
 
 Trace a checkout request to the invoice module. Pick one link of each kind and check what in the source supports it.
 

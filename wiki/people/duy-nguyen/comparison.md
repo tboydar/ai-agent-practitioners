@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Duy Nguyen · Verify App Store settings · 核對 App Store 送審設定
+# Duy Nguyen — Verify App Store settings · 核對 App Store 送審設定
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Duy Nguyen](README.md) · [Rudrank Riyam](../rudrank-riyam/README.md)
 
@@ -15,7 +15,7 @@ Duy Nguyen’s preflight review groups App Store checks by app type and examines
 
 Duy Nguyen 的送審前檢查依應用程式類型整理規則，並把專案設定與送審資料放在一起檢視。
 
-## Compared with Rudrank Riyam · 與 Rudrank Riyam 的作品比較
+## Compared with Rudrank Riyam — 與 Rudrank Riyam 的作品比較
 
 **rorkai/app-store-connect-cli-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Duy Nguyen · Verify App Store settings · 核對 App Store 送審設定**
+**Duy Nguyen — Verify App Store settings · 核對 App Store 送審設定**
 
 Use a sample subscription app missing a description. Verify the report identifies the affected metadata and the relevant rule.
 
 以缺少說明的訂閱制範例應用程式試查，核對報告是否列出缺漏的欄位與對應規則。
 
-**Rudrank Riyam · Plan a TestFlight release · 規劃測試版發布**
+**Rudrank Riyam — Plan a TestFlight release · 規劃測試版發布**
 
 Prepare a test release plan without uploading. Check its app identifier, build number and tester group against an existing test record.
 

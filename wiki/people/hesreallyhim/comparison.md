@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# hesreallyhim · Follow curated references · 追查選編資源
+# hesreallyhim — Follow curated references · 追查選編資源
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [hesreallyhim](README.md) · [Dave Poon](../dave-poon/README.md)
 
@@ -15,7 +15,7 @@ hesreallyhim curates Awesome Claude Code by hand. Its entries give readers a rou
 
 hesreallyhim 人工選編 Awesome Claude Code，讓讀者從簡短介紹一路追到原維護者的說明。
 
-## Compared with Dave Poon · 與 Dave Poon 的作品比較
+## Compared with Dave Poon — 與 Dave Poon 的作品比較
 
 **davepoon/buildwithclaude**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**hesreallyhim · Follow curated references · 追查選編資源**
+**hesreallyhim — Follow curated references · 追查選編資源**
 
 Choose two references on project setup. Follow their source links and note which one documents the setup you actually use.
 
 挑兩份專案設定指南，沿連結回查原文，記下哪一份涵蓋自己實際使用的環境。
 
-**Dave Poon · Browse Claude extensions · 依類別找 Claude 擴充**
+**Dave Poon — Browse Claude extensions · 依類別找 Claude 擴充**
 
 Look for a release-note helper. Compare one command with one hook and identify what starts each one.
 

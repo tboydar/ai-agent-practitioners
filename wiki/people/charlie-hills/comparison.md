@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Charlie Hills · Compare social post formats · 比較社群貼文格式
+# Charlie Hills — Compare social post formats · 比較社群貼文格式
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Charlie Hills](README.md) · [Serge Bulaev](../serge-bulaev/README.md)
 
@@ -15,7 +15,7 @@ Charlie Hills’s social media toolkit separates analysis of source data from pe
 
 Charlie Hills 的社群工具組將原始資料分析和個人化寫作分開處理，寫作時再參考作者認可的語氣設定。
 
-## Compared with Serge Bulaev · 與 Serge Bulaev 的作品比較
+## Compared with Serge Bulaev — 與 Serge Bulaev 的作品比較
 
 **sergebulaev/linkedin-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Charlie Hills · Compare social post formats · 比較社群貼文格式**
+**Charlie Hills — Compare social post formats · 比較社群貼文格式**
 
 Provide a small table of post formats, views and replies. Recalculate replies per view for each format and check whether the comparison uses the same denominator throughout.
 
 提供一張列有貼文格式、觀看數與回覆數的小表格，重算各格式的回覆數占觀看數比例，確認比較時採用一致的分母。
 
-**Serge Bulaev · Draft LinkedIn posts and replies · 試寫貼文與回覆**
+**Serge Bulaev — Draft LinkedIn posts and replies · 試寫貼文與回覆**
 
 Provide notes from a completed project and request a post plus a reply to a likely question. Check that both stay in draft form and cite only documented results.
 

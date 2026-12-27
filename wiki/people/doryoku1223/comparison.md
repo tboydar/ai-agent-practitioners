@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Doryoku1223 · Align thesis figures · 核對論文圖文
+# Doryoku1223 — Align thesis figures · 核對論文圖文
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Doryoku1223](README.md) · [旬常](../旬常/README.md)
 
@@ -15,7 +15,7 @@ Doryoku1223 connects a software project’s facts, diagrams and screenshots to a
 
 Doryoku1223 將軟體專案的事實、圖表和畫面截圖整合成 Word 論文初稿，寫作時也要核對圖文是否一致。
 
-## Compared with 旬常 · 與 旬常 的作品比較
+## Compared with 旬常 — 與 旬常 的作品比較
 
 **Norman-bury/research-writing-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Doryoku1223 · Align thesis figures · 核對論文圖文**
+**Doryoku1223 — Align thesis figures · 核對論文圖文**
 
 Supply a sample schema and one screenshot. Trace a field name through the diagram, caption and paragraph and flag unsupported details.
 
 提供範例資料結構和一張截圖，沿著圖表、圖說與內文核對同一欄位的名稱，標出缺乏依據的細節。
 
-**旬常 · Resume a manuscript plan · 接續論文規劃**
+**旬常 — Resume a manuscript plan · 接續論文規劃**
 
 Set a thesis topic and a required chapter order, then start a new session. Verify that both choices survive in the recovered outline.
 

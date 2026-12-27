@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Alex Yang · Compare valuation assumptions · 比較估值假設
+# Alex Yang — Compare valuation assumptions · 比較估值假設
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Alex Yang](README.md) · [muxu](../muxu/README.md)
 
@@ -15,7 +15,7 @@ Alex Yang places discounted cash flow, peer comparison and separate business-uni
 
 Alex Yang 將現金流量折現、同業比較和各事業部門分別估值整合到同一項企業分析技能。
 
-## Compared with muxu · 與 muxu 的作品比較
+## Compared with muxu — 與 muxu 的作品比較
 
 **muxuuu/serenity-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Alex Yang · Compare valuation assumptions · 比較估值假設**
+**Alex Yang — Compare valuation assumptions · 比較估值假設**
 
 Compare two hypothetical company reports and check that each estimate identifies the period, currency and assumptions it uses.
 
 拿兩份假想公司報告做比較，核對各項估算是否標明期間、幣別及採用的假設。
 
-**muxu · Trace supply constraints · 追查供應瓶頸**
+**muxu — Trace supply constraints · 追查供應瓶頸**
 
 Choose a fictional industry scenario and two public reports. Check that each proposed bottleneck has a cited source or an uncertainty label.
 

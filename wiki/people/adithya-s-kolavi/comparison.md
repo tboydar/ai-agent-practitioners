@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Adithya S Kolavi · Animate a math concept · 製作數學動畫
+# Adithya S Kolavi — Animate a math concept · 製作數學動畫
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Adithya S Kolavi](README.md) · [Aaryan](../aaryan/README.md)
 
@@ -15,7 +15,7 @@ Adithya S Kolavi separates examples for Manim Community Edition and ManimGL so m
 
 Adithya S Kolavi 分別整理 Manim 社群版與 ManimGL 的範例，讓數學場景採用相應的繪製方式。
 
-## Compared with Aaryan · 與 Aaryan 的作品比較
+## Compared with Aaryan — 與 Aaryan 的作品比較
 
 **Aaryan1524/Visualize**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Adithya S Kolavi · Animate a math concept · 製作數學動畫**
+**Adithya S Kolavi — Animate a math concept · 製作數學動畫**
 
 Animate a tangent moving along a parabola in one edition. Check that the line touches the curve at the marked point throughout.
 
 選一個版本，製作切線沿拋物線移動的動畫，檢查切線是否始終通過標記的切點。
 
-**Aaryan · Explore a simulation · 操作互動模擬**
+**Aaryan — Explore a simulation · 操作互動模擬**
 
 Request an interactive sorting lesson. Step through a three-number input and check each visible swap against the narration.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Kenny Vaneetvelde · Swap one pipeline component · 替換流程中的元件
+# Kenny Vaneetvelde — Swap one pipeline component · 替換流程中的元件
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Kenny Vaneetvelde](README.md) · [Shaun Smith](../shaun-smith/README.md)
 
@@ -15,7 +15,7 @@ Kenny Vaneetvelde builds Atomic Agents around small interchangeable components. 
 
 Kenny Vaneetvelde 的 Atomic Agents 以可替換的小元件組合流程，開發者能在交接點檢查元件之間傳遞的資料。
 
-## Compared with Shaun Smith · 與 Shaun Smith 的作品比較
+## Compared with Shaun Smith — 與 Shaun Smith 的作品比較
 
 **evalstate/fast-agent**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Kenny Vaneetvelde · Swap one pipeline component · 替換流程中的元件**
+**Kenny Vaneetvelde — Swap one pipeline component · 替換流程中的元件**
 
 Replace the summarizer in a two-stage reading assistant. Check whether the same downstream component can still consume its output.
 
 更換兩階段閱讀助理中的摘要元件，確認下一個元件仍能讀取輸出。
 
-**Shaun Smith · Compare agent configurations · 比較代理設定**
+**Shaun Smith — Compare agent configurations · 比較代理設定**
 
 Ask two configurations to classify the same five notes. Record which labels changed and whether both runs returned five answers.
 

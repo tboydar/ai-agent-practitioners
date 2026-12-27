@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Edison Li · Diagnose competing actions · 診斷按鈕主次不明
+# Edison Li — Diagnose competing actions · 診斷按鈕主次不明
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Edison Li](README.md) · [s13k](../s13k/README.md)
 
@@ -15,7 +15,7 @@ Edison Li adds a diagnostic step to an independent adaptation of Refactoring UI.
 
 Edison Li 在自行改編的《Refactoring UI》技能裡加入診斷步驟，從按鈕互搶注意力等症狀追問畫面該強調什麼。
 
-## Compared with s13k · 與 s13k 的作品比較
+## Compared with s13k — 與 s13k 的作品比較
 
 **s0xDk/refactoring-ui-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Edison Li · Diagnose competing actions · 診斷按鈕主次不明**
+**Edison Li — Diagnose competing actions · 診斷按鈕主次不明**
 
 Review a form with equally prominent Save and Cancel buttons. Ask a reader to identify the primary action before and after revision.
 
 檢視「儲存」和「取消」同樣醒目的表單，請讀者在修改前後各指出一次主要動作。
 
-**s13k · Standardize spacing · 統一介面間距**
+**s13k — Standardize spacing · 統一介面間距**
 
 Review a settings panel with five different gaps. Reduce them to a small scale and check whether related controls still form groups.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Jane (小耳) · Verify reproduced interactions · 驗證重製互動
+# Jane (小耳) — Verify reproduced interactions · 驗證重製互動
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Jane (小耳)](README.md) · [Boyang Hu](../boyang-hu/README.md)
 
@@ -15,7 +15,7 @@ Jane (小耳) starts web reconstruction with the actual page sources and chooses
 
 Jane (小耳) 從實際網頁原始資料著手，依靜態頁面或互動展示選擇不同的重建方式。
 
-## Compared with Boyang Hu · 與 Boyang Hu 的作品比較
+## Compared with Boyang Hu — 與 Boyang Hu 的作品比較
 
 **boyang-hu/website-rebuild-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Jane (小耳) · Verify reproduced interactions · 驗證重製互動**
+**Jane (小耳) — Verify reproduced interactions · 驗證重製互動**
 
 Use an authorized page with an expandable menu. Compare the original and local version both before and after opening it.
 
 用一個已取得授權、含有展開式選單的網頁試做，比對原站與本機版本在選單開啟前後的畫面。
 
-**Boyang Hu · Verify a rebuilt page · 驗證重建頁面**
+**Boyang Hu — Verify a rebuilt page · 驗證重建頁面**
 
 Rebuild your own landing page from an approved snapshot. Compare both versions at phone and desktop widths and document visible differences.
 

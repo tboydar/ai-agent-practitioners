@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Nidhin Joseph Nelson · Adapt prompts by model · 依模型調整提示詞
+# Nidhin Joseph Nelson — Adapt prompts by model · 依模型調整提示詞
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Nidhin Joseph Nelson](README.md) · [Oscar (Yutao) Wu](../oscar-yutao-wu/README.md)
 
@@ -15,7 +15,7 @@ Nidhin Joseph Nelson’s Prompt Master uses tool-specific profiles and asks targ
 
 Nidhin Joseph Nelson 的 Prompt Master 針對不同工具建立設定檔，遇到會影響結果的資訊缺口時先追問。
 
-## Compared with Oscar (Yutao) Wu · 與 Oscar (Yutao) Wu 的作品比較
+## Compared with Oscar (Yutao) Wu — 與 Oscar (Yutao) Wu 的作品比較
 
 **wuyoscar/GPT-Image2-Skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Nidhin Joseph Nelson · Adapt prompts by model · 依模型調整提示詞**
+**Nidhin Joseph Nelson — Adapt prompts by model · 依模型調整提示詞**
 
 Give two image tools the same packaging brief. Check that each prompt preserves the product shape and requests the aspect ratio in a form its tool accepts.
 
 將同一份包裝設計需求交給兩種生圖工具，檢查兩版提示詞是否保留產品形狀，並採用各自支援的長寬比寫法。
 
-**Oscar (Yutao) Wu · Describe a visual reference · 描述視覺參考圖**
+**Oscar (Yutao) Wu — Describe a visual reference · 描述視覺參考圖**
 
 Use your own still life photograph. Check that the suggested prompt captures light direction and subject placement, then compare those two details in a fresh image.
 

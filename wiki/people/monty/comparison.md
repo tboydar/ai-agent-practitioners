@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Monty · Review risk assumptions · 檢視風險假設
+# Monty — Review risk assumptions · 檢視風險假設
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Monty](README.md) · [FloatFu-true](../floatfu-true/README.md)
 
@@ -15,7 +15,7 @@ Monty’s Claude Trading Skills connects market review and risk notes with a jou
 
 Monty 的 Claude Trading Skills 把市場回顧、風險筆記與日誌串起來，方便讀者回查先前評估採用了哪些假設。
 
-## Compared with FloatFu-true · 與 FloatFu-true 的作品比較
+## Compared with FloatFu-true — 與 FloatFu-true 的作品比較
 
 **wbh604/UZI-Skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Monty · Review risk assumptions · 檢視風險假設**
+**Monty — Review risk assumptions · 檢視風險假設**
 
 Use a fictional market diary with dates obscured on one entry. Check that the summary separates observations from assumptions and marks the missing date.
 
 提供一份虛構的市場日誌，遮去其中一筆日期。確認摘要分開記錄觀察與假設，並標示日期缺漏。
 
-**FloatFu-true · Compare company disclosures · 比較公司公開資料**
+**FloatFu-true — Compare company disclosures · 比較公司公開資料**
 
 Use two historical annual reports for a retrospective comparison. Confirm the tables identify the period and currency and keep commentary separate from reported figures.
 

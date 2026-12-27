@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Koudai Aono · Detect outdated Python models · 找出過期的模型
+# Koudai Aono — Detect outdated Python models · 找出過期的模型
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Koudai Aono](README.md) · [Matteo Collina](../matteo-collina/README.md)
 
@@ -15,7 +15,7 @@ Koudai Aono’s datamodel-code-generator derives Python models from schemas and 
 
 Koudai Aono 開發的 datamodel-code-generator 依資料結構定義產生 Python 模型，也能比對產出檔案是否跟上最新定義。
 
-## Compared with Matteo Collina · 與 Matteo Collina 的作品比較
+## Compared with Matteo Collina — 與 Matteo Collina 的作品比較
 
 **mcollina/skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Koudai Aono · Detect outdated Python models · 找出過期的模型**
+**Koudai Aono — Detect outdated Python models · 找出過期的模型**
 
 Make one field mandatory in a sample schema. Confirm the check detects stale models and passes after regeneration.
 
 在範例結構中將一個欄位改為必填，確認檢查能找出過期模型，重新產生後可通過檢查。
 
-**Matteo Collina · Review Fastify route documentation · 核對路由說明**
+**Matteo Collina — Review Fastify route documentation · 核對路由說明**
 
 Review a sample JSON route and its reference page. Compare the documented response fields with the result of a local request.
 

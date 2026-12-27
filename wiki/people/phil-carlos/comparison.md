@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Phil Carlos · Compare traditional chart systems · 比較傳統排盤系統
+# Phil Carlos — Compare traditional chart systems · 比較傳統排盤系統
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Phil Carlos](README.md) · [金尘马](../金尘马/README.md)
 
@@ -15,7 +15,7 @@ Phil Carlos separates the calculation procedures of several traditional Chinese 
 
 Phil Carlos 將多種傳統術數的排盤程序拆成獨立的 Python 模組，方便比較各自的計算方式。
 
-## Compared with 金尘马 · 與 金尘马 的作品比較
+## Compared with 金尘马 — 與 金尘马 的作品比較
 
 **jinchenma94/bazi-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Phil Carlos · Compare traditional chart systems · 比較傳統排盤系統**
+**Phil Carlos — Compare traditional chart systems · 比較傳統排盤系統**
 
 Use the same fictional timestamp in two systems. Verify that the output labels each tradition and records its calendar assumptions separately.
 
 將同一個虛構時間輸入兩種系統，核對輸出是否分別註明流派與採用的曆法假設。
 
-**金尘马 · Check calendar conversions · 核對曆法換算**
+**金尘马 — Check calendar conversions · 核對曆法換算**
 
 Enter one fictional date in equivalent solar and lunar forms. Verify that both charts agree on all four pillars.
 

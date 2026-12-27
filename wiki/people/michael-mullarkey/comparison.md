@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Michael Mullarkey · Plan a repository tour · 規劃專案導讀
+# Michael Mullarkey — Plan a repository tour · 規劃專案導讀
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Michael Mullarkey](README.md) · [Zara Zhang](../zara-zhang/README.md)
 
@@ -15,7 +15,7 @@ Michael Mullarkey is the machine learning engineer credited for Orient. It prepa
 
 機器學習工程師 Michael Mullarkey 署名的 Orient 會為初次接觸專案的開發者安排導讀計畫。
 
-## Compared with Zara Zhang · 與 Zara Zhang 的作品比較
+## Compared with Zara Zhang — 與 Zara Zhang 的作品比較
 
 **zarazhangrui/codebase-to-course**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Michael Mullarkey · Plan a repository tour · 規劃專案導讀**
+**Michael Mullarkey — Plan a repository tour · 規劃專案導讀**
 
 Pick a small unfamiliar project. Follow one suggested lesson and check that you can point to the implementation of the feature it introduced.
 
 挑一個不熟悉的小專案，依照建議完成一課，再試著指出該功能的實作位置。
 
-**Zara Zhang · Teach from source code · 用原始碼教學**
+**Zara Zhang — Teach from source code · 用原始碼教學**
 
 Generate a lesson about a small app’s routing code. Answer one quiz question from the displayed snippet and verify it against the original file.
 

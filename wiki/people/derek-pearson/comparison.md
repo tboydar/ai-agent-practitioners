@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Derek Pearson · Test iOS data storage · 保存 iOS 資料
+# Derek Pearson — Test iOS data storage · 保存 iOS 資料
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Derek Pearson](README.md) · [Charles Wiltgen](../charles-wiltgen/README.md)
 
@@ -15,7 +15,7 @@ Derek Pearson’s Swift collection separates guidance for persistence, asynchron
 
 Derek Pearson 的 Swift 技能集依框架分別整理資料儲存、非同步網路請求與購買流程。
 
-## Compared with Charles Wiltgen · 與 Charles Wiltgen 的作品比較
+## Compared with Charles Wiltgen — 與 Charles Wiltgen 的作品比較
 
 **CharlesWiltgen/Axiom**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Derek Pearson · Test iOS data storage · 保存 iOS 資料**
+**Derek Pearson — Test iOS data storage · 保存 iOS 資料**
 
 Build a sample reading list with SwiftData. Add two books, close the app and verify that both remain after reopening.
 
 用 SwiftData 試做閱讀清單，加入兩本書後關閉應用程式，重新開啟時確認兩筆都還在。
 
-**Charles Wiltgen · Compare performance traces · 比對效能追蹤資料**
+**Charles Wiltgen — Compare performance traces · 比對效能追蹤資料**
 
 Record the same long-list scroll before and after a fix. Compare the busiest functions and CPU time over equal intervals.
 

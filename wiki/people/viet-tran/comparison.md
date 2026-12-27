@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Viet Tran · Define a shared design system · 建立共用設計規範
+# Viet Tran — Define a shared design system · 建立共用設計規範
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Viet Tran](README.md) · [Hassan El Mghari](../hassan-el-mghari/README.md)
 
@@ -17,7 +17,7 @@ Viet Tran 在 UI UX Pro Max 加入搜尋工具，讓團隊能把共用設計規�
 
 **Tools & skills · 工具與技能**　ui-ux-pro-max, search.py, CSS
 
-## Compared with Hassan El Mghari · 與 Hassan El Mghari 的作品比較
+## Compared with Hassan El Mghari — 與 Hassan El Mghari 的作品比較
 
 **Nutlope/hallmark**
 
@@ -46,13 +46,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Viet Tran · Define a shared design system · 建立共用設計規範**
+**Viet Tran — Define a shared design system · 建立共用設計規範**
 
 Provide a booking app brief and request two screens. Compare the button colors and type sizes on both with the saved specification.
 
 提供預約應用程式的需求，請代理設計兩個畫面，再逐一對照按鈕顏色與字級是否符合儲存的規格。
 
-**Hassan El Mghari · Test a visual theme · 測試視覺主題**
+**Hassan El Mghari — Test a visual theme · 測試視覺主題**
 
 Use a pricing page with three plans. Switch themes and confirm the selected plan, prices and primary action remain easy to distinguish on a phone.
 

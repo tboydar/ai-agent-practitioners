@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Shaw Walters · Separate runtime responsibilities · 區分執行環境的責任
+# Shaw Walters — Separate runtime responsibilities · 區分執行環境的責任
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Shaw Walters](README.md) · [Teknium](../teknium/README.md)
 
@@ -15,7 +15,7 @@ Shaw Walters is credited alongside the elizaOS contributors. The project documen
 
 Shaw Walters 與 elizaOS 貢獻者共同列名。專案說明裝置端的代理執行環境、雲端服務和助理外掛如何配合。
 
-## Compared with Teknium · 與 Teknium 的作品比較
+## Compared with Teknium — 與 Teknium 的作品比較
 
 **NousResearch/hermes-agent**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Shaw Walters · Separate runtime responsibilities · 區分執行環境的責任**
+**Shaw Walters — Separate runtime responsibilities · 區分執行環境的責任**
 
 Diagram a fictional offline note request. Label which responsibilities belong to the device and which would need a connection.
 
 畫出虛構的離線筆記請求，標出哪些工作由裝置處理、哪些需要網路連線。
 
-**Teknium · Refine a reusable routine · 修訂可重用的工作流程**
+**Teknium — Refine a reusable routine · 修訂可重用的工作流程**
 
 Repeat a weekly reading roundup with different articles. Inspect the saved procedure for stale headlines that belong only to the first week.
 

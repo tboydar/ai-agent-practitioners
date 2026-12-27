@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Arnav · Retrieve a prior solution · 找回先前解法
+# Arnav — Retrieve a prior solution · 找回先前解法
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Arnav](README.md) · [Kiro 有点Yes](../kiro-有点yes/README.md)
 
@@ -15,7 +15,7 @@ Arnav’s Obsidian Wiki connects solutions from agent sessions to existing notes
 
 Arnav 的 Obsidian Wiki 將代理工作階段得到的解法連回既有筆記，並提供可追查引文的本機網頁檢視器。
 
-## Compared with Kiro 有点Yes · 與 Kiro 有点Yes 的作品比較
+## Compared with Kiro 有点Yes — 與 Kiro 有点Yes 的作品比較
 
 **sdyckjq-lab/llm-wiki-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Arnav · Retrieve a prior solution · 找回先前解法**
+**Arnav — Retrieve a prior solution · 找回先前解法**
 
 Save a bug fix with its explanation. Ask about the same symptom in a fresh session and follow the citation back to the original note.
 
 儲存錯誤修正與原因說明，在新的工作階段詢問相同症狀，再沿著引文回到原始筆記。
 
-**Kiro 有点Yes · Link articles to concepts · 串連文章與概念**
+**Kiro 有点Yes — Link articles to concepts · 串連文章與概念**
 
 Add two essays on the same term. Follow links from the shared concept page and verify that each definition leads to its own source.
 

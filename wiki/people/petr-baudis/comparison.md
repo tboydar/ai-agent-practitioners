@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Petr Baudis · Inspect a live tab · 檢視現有分頁
+# Petr Baudis — Inspect a live tab · 檢視現有分頁
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Petr Baudis](README.md) · [Bryan Lackey](../bryan-lackey/README.md)
 
@@ -15,7 +15,7 @@ Petr Baudis connects the agent to an existing Chrome session through the DevTool
 
 Petr Baudis 透過 DevTools Protocol 讓代理連接現有的 Chrome 工作階段，保留使用者眼前的網頁狀態。
 
-## Compared with Bryan Lackey · 與 Bryan Lackey 的作品比較
+## Compared with Bryan Lackey — 與 Bryan Lackey 的作品比較
 
 **lackeyjb/playwright-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Petr Baudis · Inspect a live tab · 檢視現有分頁**
+**Petr Baudis — Inspect a live tab · 檢視現有分頁**
 
 Open a local demo and select a filter before inspection. Check that the agent reports the existing selection without reloading the page.
 
 先在本機範例頁選好篩選條件，再請代理檢視，確認它能讀到現有選項且不重新載入網頁。
 
-**Bryan Lackey · Test form submission · 測試表單送出**
+**Bryan Lackey — Test form submission · 測試表單送出**
 
 Submit a test form with an empty required field, then fill it in. Verify that the warning clears and exactly one confirmation appears.
 

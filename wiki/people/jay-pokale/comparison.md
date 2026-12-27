@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Jay Pokale · Compare concise code · 比較精簡程式碼
+# Jay Pokale — Compare concise code · 比較精簡程式碼
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Jay Pokale](README.md) · [Julius Brussee](../julius-brussee/README.md)
 
@@ -15,7 +15,7 @@ Jay Pokale’s Chisle publishes raw coding responses alongside benchmarks so rea
 
 Jay Pokale 的 Chisle 同時公開評測結果與原始程式回答，讓讀者看得出縮短篇幅時刪了哪些內容。
 
-## Compared with Julius Brussee · 與 Julius Brussee 的作品比較
+## Compared with Julius Brussee — 與 Julius Brussee 的作品比較
 
 **JuliusBrussee/caveman**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Jay Pokale · Compare concise code · 比較精簡程式碼**
+**Jay Pokale — Compare concise code · 比較精簡程式碼**
 
 Ask for a parser with three invalid input cases. Compare answer lengths only after both versions pass the same tests.
 
 請代理寫一個需處理三種錯誤輸入的剖析器，兩版都通過同一組測試後再比回答篇幅。
 
-**Julius Brussee · Condense review findings · 精簡審查意見**
+**Julius Brussee — Condense review findings · 精簡審查意見**
 
 Pass in three verbose review comments. See whether each still identifies the exact line and a distinct correction after shortening.
 

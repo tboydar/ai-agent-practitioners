@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Steven Yu · Revisit a Zotero annotation · 回查 Zotero 註記
+# Steven Yu — Revisit a Zotero annotation · 回查 Zotero 註記
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Steven Yu](README.md) · [P.S Zhang](../p-s-zhang/README.md)
 
@@ -15,7 +15,7 @@ Steven Yu’s Zotero MCP lets an agent search, annotate and cite papers already 
 
 Steven Yu 的 Zotero MCP 讓代理處理研究者已收藏的論文，搜尋、註記和引用都能回到自己的書庫。
 
-## Compared with P.S Zhang · 與 P.S Zhang 的作品比較
+## Compared with P.S Zhang — 與 P.S Zhang 的作品比較
 
 **openags/paper-search-mcp**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Steven Yu · Revisit a Zotero annotation · 回查 Zotero 註記**
+**Steven Yu — Revisit a Zotero annotation · 回查 Zotero 註記**
 
 Choose an annotated paper from a sample library. Compare the returned citation and page reference with the original annotation.
 
 從範例書庫挑一篇有註記的論文，比對回傳的引文、頁碼與原始註記。
 
-**P.S Zhang · Search across paper indexes · 跨索引搜尋論文**
+**P.S Zhang — Search across paper indexes · 跨索引搜尋論文**
 
 Search for one title across two sources. Compare identifiers and publication years before counting the results as distinct works.
 

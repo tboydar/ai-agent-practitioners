@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# 程意 · Distinguish original subtitles · 辨別原始字幕
+# 程意 — Distinguish original subtitles · 辨別原始字幕
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [程意](README.md) · [Leo Huang](../leo-huang/README.md)
 
@@ -15,7 +15,7 @@
 
 程意將影片原有的字幕與後來加在截圖上的台詞分成兩種模式，後製字幕會另外標示。
 
-## Compared with Leo Huang · 與 Leo Huang 的作品比較
+## Compared with Leo Huang — 與 Leo Huang 的作品比較
 
 **HUANGCHIHHUNGLeo/claude-real-video**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**程意 · Distinguish original subtitles · 辨別原始字幕**
+**程意 — Distinguish original subtitles · 辨別原始字幕**
 
 Use a short interview you recorded with one captioned passage and one silent frame. Check that only the added caption carries the editing label.
 
 用自錄訪談中一段有字幕的內容和一張無字幕的影格測試，確認只有後加的台詞標示為後製字幕。
 
-**Leo Huang · Match speech to frames · 比對語音與影格**
+**Leo Huang — Match speech to frames · 比對語音與影格**
 
 Find the moment a presenter names a chart. Follow the timestamp and confirm that the visible chart title matches the transcript.
 

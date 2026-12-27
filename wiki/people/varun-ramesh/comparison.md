@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Varun Ramesh · Recover missing experience · 補齊遺漏經歷
+# Varun Ramesh — Recover missing experience · 補齊遺漏經歷
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Varun Ramesh](README.md) · [Celio B Junior](../celio-b-junior/README.md)
 
@@ -15,7 +15,7 @@ Varun Ramesh’s résumé workflow uses branching interview questions to uncover
 
 Varun Ramesh 的履歷流程利用逐步追問，找出過去履歷沒寫到、卻符合職缺的經驗。
 
-## Compared with Celio B Junior · 與 Celio B Junior 的作品比較
+## Compared with Celio B Junior — 與 Celio B Junior 的作品比較
 
 **devcelio/resume-template**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Varun Ramesh · Recover missing experience · 補齊遺漏經歷**
+**Varun Ramesh — Recover missing experience · 補齊遺漏經歷**
 
 Give it a job description and two old résumés. Check each new bullet against a source document or an answer you supplied.
 
 提供職缺說明與兩份舊履歷，逐條對照新增內容是否出自原始文件或本人補充的回答。
 
-**Celio B Junior · Tailor a LaTeX resume · 調整 LaTeX 履歷**
+**Celio B Junior — Tailor a LaTeX resume · 調整 LaTeX 履歷**
 
 Use a sample resume and two job descriptions. Compare the PDFs for role-specific emphasis and verify that dates and achievements stay unchanged.
 

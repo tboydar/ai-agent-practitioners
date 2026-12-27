@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Mason Mosen · Plan segment continuity · 規劃片段銜接
+# Mason Mosen — Plan segment continuity · 規劃片段銜接
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Mason Mosen](README.md) · [废才 Feicai](../废才-feicai/README.md)
 
@@ -15,7 +15,7 @@ Mason Mosen documents how to plan Muse video segments, join them and inspect fra
 
 Mason Mosen 以旅遊短片為範例，記錄如何規劃 Muse 的影片片段、串接鏡頭與檢查影格。
 
-## Compared with 废才 Feicai · 與 废才 Feicai 的作品比較
+## Compared with 废才 Feicai — 與 废才 Feicai 的作品比較
 
 **feicaiclub/video-spec-builder**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Mason Mosen · Plan segment continuity · 規劃片段銜接**
+**Mason Mosen — Plan segment continuity · 規劃片段銜接**
 
 Prepare a three-shot travel sequence on paper. Check that the ending pose of each shot matches the start of the next before rendering.
 
 先在紙上規劃三個旅遊鏡頭，製作前逐一確認上個鏡頭的結尾姿勢能接到下一個鏡頭的起點。
 
-**废才 Feicai · Time a shot list · 安排鏡頭秒數**
+**废才 Feicai — Time a shot list · 安排鏡頭秒數**
 
 Plan a fifteen-second café tour. Add up the shot durations and check that each cut has a named destination.
 

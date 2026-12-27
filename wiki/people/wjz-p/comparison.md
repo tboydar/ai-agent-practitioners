@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# WJZ_P · Collect full-size drafts · 整理原尺寸草圖
+# WJZ_P — Collect full-size drafts · 整理原尺寸草圖
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [WJZ_P](README.md) · [Oscar (Yutao) Wu](../oscar-yutao-wu/README.md)
 
@@ -15,7 +15,7 @@ WJZ_P’s Gemini workflow connects browser-based image generation to retrieval o
 
 WJZ_P 的 Gemini 流程把網頁版生圖與從對話取回原始尺寸圖片的步驟串在一起。
 
-## Compared with Oscar (Yutao) Wu · 與 Oscar (Yutao) Wu 的作品比較
+## Compared with Oscar (Yutao) Wu — 與 Oscar (Yutao) Wu 的作品比較
 
 **wuyoscar/GPT-Image2-Skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**WJZ_P · Collect full-size drafts · 整理原尺寸草圖**
+**WJZ_P — Collect full-size drafts · 整理原尺寸草圖**
 
 Create two original landscape drafts. Match each saved image to its prompt and verify the dimensions against the full-size version.
 
 製作兩張原創風景草圖，逐一比對存檔與提示詞，再核對圖片尺寸是否符合原圖。
 
-**Oscar (Yutao) Wu · Describe a visual reference · 描述視覺參考圖**
+**Oscar (Yutao) Wu — Describe a visual reference · 描述視覺參考圖**
 
 Use your own still life photograph. Check that the suggested prompt captures light direction and subject placement, then compare those two details in a fresh image.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Jeff Dickey · Pin development tools · 固定開發工具版本
+# Jeff Dickey — Pin development tools · 固定開發工具版本
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Jeff Dickey](README.md) · [Mahmoud Zalt](../mahmoud-zalt/README.md)
 
@@ -15,7 +15,7 @@ Jeff Dickey’s mise puts tool versions, environment settings and named tasks in
 
 Jeff Dickey 的 mise 將工具版本、環境設定和具名任務放在同一份專案檔裡，方便追查兩位開發者建置結果不同的原因。
 
-## Compared with Mahmoud Zalt · 與 Mahmoud Zalt 的作品比較
+## Compared with Mahmoud Zalt — 與 Mahmoud Zalt 的作品比較
 
 **laradock/laradock**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Jeff Dickey · Pin development tools · 固定開發工具版本**
+**Jeff Dickey — Pin development tools · 固定開發工具版本**
 
 Compare two clean checkouts of a sample project. Record the selected runtime version and the exact task name used for the build.
 
 比較兩份乾淨的範例專案，記錄各自選用的執行環境版本與建置任務名稱。
 
-**Mahmoud Zalt · Assemble PHP services · 組合 PHP 開發服務**
+**Mahmoud Zalt — Assemble PHP services · 組合 PHP 開發服務**
 
 Read a sample Laravel setup. List the services needed to load the first page and separate optional development tools.
 

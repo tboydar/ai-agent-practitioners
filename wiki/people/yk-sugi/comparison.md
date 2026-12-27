@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# YK Sugi · Recall the last prompt · 回想最後一則指令
+# YK Sugi — Recall the last prompt · 回想最後一則指令
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [YK Sugi](README.md) · [Jarrod Watts](../jarrod-watts/README.md)
 
@@ -21,7 +21,7 @@ YK Sugi customized the Claude Code status line to show his last message alongsid
 
 YK Sugi 自訂 Claude Code 狀態列，讓最後一則訊息與 Git 狀態、詞元用量一起顯示，方便一眼想起手上的任務。
 
-## Compared with Jarrod Watts · 與 Jarrod Watts 的作品比較
+## Compared with Jarrod Watts — 與 Jarrod Watts 的作品比較
 
 **jarrodwatts/claude-hud**
 
@@ -48,13 +48,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**YK Sugi · Recall the last prompt · 回想最後一則指令**
+**YK Sugi — Recall the last prompt · 回想最後一則指令**
 
 Switch between two sample sessions. Without scrolling, identify the most recent task in each and confirm it against the transcript.
 
 切換兩個範例對話，不往上捲動就先說出各自最後處理的任務，再回查對話紀錄。
 
-**Jarrod Watts · Read live session indicators · 讀取即時工作指標**
+**Jarrod Watts — Read live session indicators · 讀取即時工作指標**
 
 Observe a short editing session. Note which indicator changes when a tool starts and which reflects the remaining context.
 

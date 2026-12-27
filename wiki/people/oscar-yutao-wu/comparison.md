@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Oscar (Yutao) Wu · Describe a visual reference · 描述視覺參考圖
+# Oscar (Yutao) Wu — Describe a visual reference · 描述視覺參考圖
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Oscar (Yutao) Wu](README.md) · [Nidhin Joseph Nelson](../nidhin-joseph-nelson/README.md)
 
@@ -15,7 +15,7 @@ Oscar (Yutao) Wu’s GPT Image collection pairs numbered prompts with reference 
 
 Oscar (Yutao) Wu 的 GPT Image 合集將編號提示詞與參考圖配對，也收錄社群貢獻的看圖撰寫提示詞技能。
 
-## Compared with Nidhin Joseph Nelson · 與 Nidhin Joseph Nelson 的作品比較
+## Compared with Nidhin Joseph Nelson — 與 Nidhin Joseph Nelson 的作品比較
 
 **nidhinjs/prompt-master**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Oscar (Yutao) Wu · Describe a visual reference · 描述視覺參考圖**
+**Oscar (Yutao) Wu — Describe a visual reference · 描述視覺參考圖**
 
 Use your own still life photograph. Check that the suggested prompt captures light direction and subject placement, then compare those two details in a fresh image.
 
 用自己拍攝的靜物照試做。確認提示詞有交代光線方向與主體位置，再比對新圖中的這兩項細節。
 
-**Nidhin Joseph Nelson · Adapt prompts by model · 依模型調整提示詞**
+**Nidhin Joseph Nelson — Adapt prompts by model · 依模型調整提示詞**
 
 Give two image tools the same packaging brief. Check that each prompt preserves the product shape and requests the aspect ratio in a form its tool accepts.
 

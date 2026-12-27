@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Dan Jones · Document review ownership · 記錄審查資料歸屬
+# Dan Jones — Document review ownership · 記錄審查資料歸屬
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Dan Jones](README.md) · [Mahipal Jangra](../mahipal-jangra/README.md)
 
@@ -17,7 +17,7 @@ Dan Jones 參與編寫的 Cloudflare 安全審查專案把人員指引與代理�
 
 **Tools & skills · 工具與技能**　security-audit, Cloudflare
 
-## Compared with Mahipal Jangra · 與 Mahipal Jangra 的作品比較
+## Compared with Mahipal Jangra — 與 Mahipal Jangra 的作品比較
 
 **mukul975/Anthropic-Cybersecurity-Skills**
 
@@ -46,13 +46,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Dan Jones · Document review ownership · 記錄審查資料歸屬**
+**Dan Jones — Document review ownership · 記錄審查資料歸屬**
 
 Prepare a catalog entry from the published documentation. Verify that it names the publisher, identifies the intended readers and links to the license for that revision.
 
 依公開文件撰寫目錄條目，確認已標示發布單位、適用讀者，並連到該版本的授權條款。
 
-**Mahipal Jangra · Compare compliance references · 比對合規文件依據**
+**Mahipal Jangra — Compare compliance references · 比對合規文件依據**
 
 Compare the index headings for two frameworks. Verify that each heading in your notes retains its original framework name and source reference.
 

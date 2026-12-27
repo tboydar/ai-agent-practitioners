@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Alex Greenshpun · Animate coded brushstrokes · 用程式製作筆畫動畫
+# Alex Greenshpun — Animate coded brushstrokes · 用程式製作筆畫動畫
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Alex Greenshpun](README.md) · [geekcatx](../geekcatx/README.md)
 
@@ -15,7 +15,7 @@ Alex Greenshpun’s anidoodle expresses individual strokes and musical cues in c
 
 Alex Greenshpun 的 anidoodle 以程式描述筆畫與配樂節點，讓同一幅插畫能以不同尺寸重繪。
 
-## Compared with geekcatx · 與 geekcatx 的作品比較
+## Compared with geekcatx — 與 geekcatx 的作品比較
 
 **gnipbao/story-to-handdrawn-video**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Alex Greenshpun · Animate coded brushstrokes · 用程式製作筆畫動畫**
+**Alex Greenshpun — Animate coded brushstrokes · 用程式製作筆畫動畫**
 
 Animate an original sketch of a growing plant at two resolutions. Compare the order of the strokes and the timing of the final leaf.
 
 以兩種解析度製作原創植物生長手繪動畫，比對筆畫順序與最後一片葉子出現的時間。
 
-**geekcatx · Animate a Chinese story · 製作中文故事動畫**
+**geekcatx — Animate a Chinese story · 製作中文故事動畫**
 
 Use a three-scene bedtime story. Watch the silent draft and verify that the captions match the scenes and leave enough time to read aloud.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Zara Zhang · Teach from source code · 用原始碼教學
+# Zara Zhang — Teach from source code · 用原始碼教學
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Zara Zhang](README.md) · [Yuxiang Lin](../yuxiang-lin/README.md)
 
@@ -15,7 +15,7 @@ Zara Zhang’s Codebase to Course places source snippets beside plain-language e
 
 Zara Zhang 的 Codebase to Course 將程式碼片段與白話解說並排，在同一份 HTML 教材加入小測驗和動畫。
 
-## Compared with Yuxiang Lin · 與 Yuxiang Lin 的作品比較
+## Compared with Yuxiang Lin — 與 Yuxiang Lin 的作品比較
 
 **Egonex-AI/Understand-Anything**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Zara Zhang · Teach from source code · 用原始碼教學**
+**Zara Zhang — Teach from source code · 用原始碼教學**
 
 Generate a lesson about a small app’s routing code. Answer one quiz question from the displayed snippet and verify it against the original file.
 
 用小型應用程式的路由程式碼製作教材，依頁面上的片段回答一題測驗，再回到原始檔核對答案。
 
-**Yuxiang Lin · Tour an unfamiliar codebase · 導覽陌生專案**
+**Yuxiang Lin — Tour an unfamiliar codebase · 導覽陌生專案**
 
 Open a small unfamiliar app and follow a guided tour from a button to its handler. Verify the route by opening the two files.
 
@@ -59,8 +59,8 @@ Open a small unfamiliar app and follow a guided tour from a button to its handle
 ### Sources and credits · 來源與署名
 
 - **Zara Zhang** · [zarazhangrui/codebase-to-course](https://github.com/zarazhangrui/codebase-to-course/blob/ff8837ecf8e9f6ce9874ffa42e42633394a52a00/README.md)
-- **Yuxiang Lin** · [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything/blob/0d4ee57b5a517e674684ed7a14e027924878b1c2/README.md) · [Source · 出處](https://github.com/Lum1104) · [Lum1104](https://github.com/Lum1104)<br>
-  Lin identifies himself as the original creator and lead maintainer. EgonexAI now hosts the project.<br>
-  Yuxiang Lin 在個人頁說明自己是原創者與主要維護者。專案目前由 EgonexAI 管理。
+- **Yuxiang Lin** · [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything/blob/0d4ee57b5a517e674684ed7a14e027924878b1c2/README.md) · [Source · 出處](https://github.com/Lum1104/Lum1104/blob/362616b248fbaf50f136556b593801c66d5c3e2c/README.md) · [Lum1104](https://github.com/Lum1104)<br>
+  Lin identifies himself as the original creator and current main maintainer in his profile README. The project is now maintained under KnowifyLab.<br>
+  Yuxiang Lin 在個人檔案的 README 自述為原創者與現任主要維護者。專案目前由 KnowifyLab 維護。
 
 [Editorial exercises · 編輯設計的練習](../../topics/attribution.md) · [Next · 延伸閱讀　Yuxiang Lin × Safi Shamsi](../yuxiang-lin/comparison.md)

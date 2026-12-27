@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# FengZhenfei · Retrieve local evidence · 從本機查找佐證
+# FengZhenfei — Retrieve local evidence · 從本機查找佐證
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [FengZhenfei](README.md) · [Teng Lin](../teng-lin/README.md)
 
@@ -15,7 +15,7 @@ FengZhenfei’s Carrel lets agents retrieve passages and images from a self-host
 
 FengZhenfei 的 Carrel 讓代理從自架資料庫取回段落與圖片，也可用知識圖譜呈現資料間的關係。
 
-## Compared with Teng Lin · 與 Teng Lin 的作品比較
+## Compared with Teng Lin — 與 Teng Lin 的作品比較
 
 **teng-lin/notebooklm-py**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**FengZhenfei · Retrieve local evidence · 從本機查找佐證**
+**FengZhenfei — Retrieve local evidence · 從本機查找佐證**
 
 Index two versions of a handbook. Ask for a changed policy and verify that the cited passage comes from the requested edition.
 
 匯入兩版手冊，詢問一條有變動的規定，核對引文是否來自指定版本。
 
-**Teng Lin · Organize NotebookLM sources · 整理 NotebookLM 來源**
+**Teng Lin — Organize NotebookLM sources · 整理 NotebookLM 來源**
 
 Use a notebook with three public references. Compare its source list with a local checklist and identify a missing edition.
 

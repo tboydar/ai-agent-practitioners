@@ -1,0 +1,45 @@
+Notices · 權利說明
+=================
+
+This repository contains several kinds of material under different terms.
+
+本專案包含不同種類的內容，適用不同條款。
+
+Original wiki text · 原創 Wiki 文字
+-----------------------------------
+
+Original wiki prose and editorial content, including the generated person,
+comparison and index pages and the practice exercises, are licensed under the
+Creative Commons Attribution 4.0 International License (see LICENSE).
+
+本站原創 Wiki 文字與編輯內容，包括自動產生的人物、比較與索引頁面及實作練習，
+採 Creative Commons 姓名標示 4.0 國際授權（見 LICENSE）。
+
+Suggested attribution · 建議標示方式:
+  AI Agent Practitioners, https://github.com/tboydar/ai-agent-practitioners,
+  licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+Maintenance code · 維護程式碼
+-----------------------------
+
+The maintenance scripts in scripts/ are licensed under the MIT License
+(see LICENSE-CODE).
+
+scripts/ 目錄下的維護程式碼採 MIT 授權（見 LICENSE-CODE）。
+
+Third-party material · 第三方內容
+---------------------------------
+
+Public names, project titles, quoted passages, metadata, repository links and
+rankings remain with their original authors and sources and are subject to
+their own terms. This includes ranking data from The Skill Leaderboard
+(https://www.skillleaderboard.com/) and AI Plugin Rankings
+(https://github.com/thejesh23/ai-plugin-rankings), as recorded in raw/README.md.
+Their inclusion here does not relicense them. Check each project's own license
+and permissions before installing or reusing its files.
+
+公開姓名、專案標題、引用內容、中繼資料、專案連結與榜單資料仍屬原創作者或來源所有，
+依其各自條款使用。其中包含 The Skill Leaderboard（https://www.skillleaderboard.com/）
+與 AI Plugin Rankings（https://github.com/thejesh23/ai-plugin-rankings）的排名資料，
+擷取範圍見 raw/README.md。收錄於本站不代表重新授權；安裝或再利用各專案檔案前，
+請自行查閱該專案的授權與權限。

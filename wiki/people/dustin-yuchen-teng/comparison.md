@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Dustin Yuchen Teng · Simplify procedural English · 簡化英文操作步驟
+# Dustin Yuchen Teng — Simplify procedural English · 簡化英文操作步驟
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Dustin Yuchen Teng](README.md) · [Amin Boulegroun](../amin-boulegroun/README.md)
 
@@ -15,7 +15,7 @@ Dustin Yuchen Teng applies Simplified Technical English to agent output, flaggin
 
 Dustin Yuchen Teng 將簡化技術英文用於代理輸出，逐句標出執行者不明或混合多項指令的問題。
 
-## Compared with Amin Boulegroun · 與 Amin Boulegroun 的作品比較
+## Compared with Amin Boulegroun — 與 Amin Boulegroun 的作品比較
 
 **AminBlg/SimpleEnglish**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Dustin Yuchen Teng · Simplify procedural English · 簡化英文操作步驟**
+**Dustin Yuchen Teng — Simplify procedural English · 簡化英文操作步驟**
 
 Rewrite a paragraph about exporting a report. Ask a colleague to follow it and confirm each step names one action and makes clear who performs it.
 
 改寫一段匯出報告的說明，請同事照著操作，確認每一步只交代一項動作，也看得出應由誰執行。
 
-**Amin Boulegroun · Compare plain English styles · 比較淺白英文寫法**
+**Amin Boulegroun — Compare plain English styles · 比較淺白英文寫法**
 
 Rewrite the same account setup paragraph in both modes. Ask a new reader to identify the first action and verify that neither version drops the prerequisite.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Miqdad Badjuber · Clarify interface messages · 寫清楚介面提示
+# Miqdad Badjuber — Clarify interface messages · 寫清楚介面提示
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Miqdad Badjuber](README.md) · [Jalaaldeen](../jalaaldeen/README.md)
 
@@ -15,7 +15,7 @@ Miqdad Badjuber’s anti-slop rulebook covers interface text alongside layout, g
 
 Miqdad Badjuber 的 anti-slop 規則手冊一併涵蓋介面文案與版面設計，讓程式代理修改使用者看得到的文字時有具體依據。
 
-## Compared with Jalaaldeen · 與 Jalaaldeen 的作品比較
+## Compared with Jalaaldeen — 與 Jalaaldeen 的作品比較
 
 **jalaalrd/anti-ai-slop-writing**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Miqdad Badjuber · Clarify interface messages · 寫清楚介面提示**
+**Miqdad Badjuber — Clarify interface messages · 寫清楚介面提示**
 
 Rewrite a vague success message after a file upload. Check that it names the file and tells the reader where to find it without inventing a destination.
 
 改寫檔案上傳後語意模糊的成功訊息，核對檔名與實際儲存位置，確認使用者知道去哪裡找檔案。
 
-**Jalaaldeen · Tighten everyday copy · 精簡日常文案**
+**Jalaaldeen — Tighten everyday copy · 精簡日常文案**
 
 Revise a launch email with three generic promises. Check that the release date survives and each remaining claim names a real change.
 

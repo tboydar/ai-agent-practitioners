@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Shikhar · Fold a paper scene · 摺成立體紙景
+# Shikhar — Fold a paper scene · 摺成立體紙景
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Shikhar](README.md) · [Alisa Qian](../alisa-qian/README.md)
 
@@ -15,7 +15,7 @@ Shikhar gives digital papercraft a physical structure by anchoring cutouts to fo
 
 Shikhar 以印刷底板上的折線固定紙片，搭配層層疊起的陰影，讓數位紙藝場景具備立體書的結構。
 
-## Compared with Alisa Qian · 與 Alisa Qian 的作品比較
+## Compared with Alisa Qian — 與 Alisa Qian 的作品比較
 
 **Alisa0808/vox-director**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Shikhar · Fold a paper scene · 摺成立體紙景**
+**Shikhar — Fold a paper scene · 摺成立體紙景**
 
 Build a tiny paper orchard. Watch the trees rise and confirm that each trunk stays attached to its fold as the page opens.
 
 製作迷你紙藝果園，觀察翻頁時樹木立起的過程，確認每棵樹的根部都緊貼折線。
 
-**Alisa Qian · Direct a collage explainer · 製作拼貼解說片**
+**Alisa Qian — Direct a collage explainer · 製作拼貼解說片**
 
 Explain how a postcard travels across town. Watch the cut between sorting and delivery and check that the narration changes with the image.
 

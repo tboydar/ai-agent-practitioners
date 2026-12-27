@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# 袁一哲 · Inspect final figure layout · 檢查投稿圖表版面
+# 袁一哲 — Inspect final figure layout · 檢查投稿圖表版面
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [袁一哲](README.md) · [Haojae](../haojae/README.md)
 
@@ -17,7 +17,7 @@
 
 **Tools & skills · 工具與技能**　nature-figure, Python, R
 
-## Compared with Haojae · 與 Haojae 的作品比較
+## Compared with Haojae — 與 Haojae 的作品比較
 
 **Haojae/scipilot-figure-skill**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**袁一哲 · Inspect final figure layout · 檢查投稿圖表版面**
+**袁一哲 — Inspect final figure layout · 檢查投稿圖表版面**
 
 Prepare a two-panel chart with a deliberately long legend. Inspect the exported PDF at publication size for clipped labels and mismatched axes.
 
 製作一張並排兩幅子圖的圖表，刻意放入較長的圖例。以刊登尺寸檢視匯出的 PDF，檢查標籤有沒有被裁切、座標軸是否對齊。
 
-**Haojae · Choose a research figure · 選擇研究圖表**
+**Haojae — Choose a research figure · 選擇研究圖表**
 
 Compare travel times for two routes with the same average. Check that the chart exposes the wider spread and labels the units.
 

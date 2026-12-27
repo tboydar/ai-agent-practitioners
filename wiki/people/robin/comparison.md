@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# robin · Design an agent team · 設計代理團隊分工
+# robin — Design an agent team · 設計代理團隊分工
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [robin](README.md) · [Sio Tou Lai](../sio-tou-lai/README.md)
 
@@ -15,7 +15,7 @@ robin is the author named in the Harness plugin manifest. The project turns a de
 
 Harness 外掛資訊檔署名 robin。這個專案把領域需求轉成代理分工，再為各角色配上技能。
 
-## Compared with Sio Tou Lai · 與 Sio Tou Lai 的作品比較
+## Compared with Sio Tou Lai — 與 Sio Tou Lai 的作品比較
 
 **lst97/claude-code-sub-agents**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**robin · Design an agent team · 設計代理團隊分工**
+**robin — Design an agent team · 設計代理團隊分工**
 
 Describe a small editorial desk. Trace one correction from writer to reviewer and check who has the final decision.
 
 描述一個小型編輯部，追蹤勘誤從撰稿到審稿的過程，確認最後由誰決定。
 
-**Sio Tou Lai · Assign a development specialist · 指派開發專家**
+**Sio Tou Lai — Assign a development specialist · 指派開發專家**
 
 Choose roles for a slow query and a confusing filter panel. Check that each reviewer asks for different evidence.
 

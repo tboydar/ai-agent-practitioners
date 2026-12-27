@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Rohit Ghumare · Recall decisions across agents · 跨代理取回決策
+# Rohit Ghumare — Recall decisions across agents · 跨代理取回決策
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Rohit Ghumare](README.md) · [Alex Newman](../alex-newman/README.md)
 
@@ -15,7 +15,7 @@ Rohit Ghumare’s agentmemory carries coding context across sessions and agent c
 
 Rohit Ghumare 的 agentmemory 讓開發脈絡跨越工作階段與代理用戶端，適合觀察在一個編輯器做的決定能否從另一個取回。
 
-## Compared with Alex Newman · 與 Alex Newman 的作品比較
+## Compared with Alex Newman — 與 Alex Newman 的作品比較
 
 **thedotmack/claude-mem**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Rohit Ghumare · Recall decisions across agents · 跨代理取回決策**
+**Rohit Ghumare — Recall decisions across agents · 跨代理取回決策**
 
 Record a naming convention in a sample project. Switch clients and ask which spelling was chosen and for which module.
 
 在範例專案記錄一條命名規則，更換用戶端後詢問選定的拼法與適用模組。
 
-**Alex Newman · Recall yesterday’s decision · 找回昨天的決策**
+**Alex Newman — Recall yesterday’s decision · 找回昨天的決策**
 
 Record why a test uses a fixed date. Start a new session and compare the reason it recalls with the original note.
 

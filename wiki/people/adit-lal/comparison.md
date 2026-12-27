@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Adit Lal · Share a Compose screen · 跨平台共用 Compose 畫面
+# Adit Lal — Share a Compose screen · 跨平台共用 Compose 畫面
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Adit Lal](README.md) · [Nguyễn Đức Tuấn Minh](../nguyen-đuc-tuan-minh/README.md)
 
@@ -15,7 +15,7 @@ Adit Lal grounds Compose guidance in AndroidX and Compose Multiplatform source c
 
 Adit Lal 以 AndroidX 與 Compose Multiplatform 原始碼為指引依據，讓開發者一起檢視共用介面邏輯和平台特有行為。
 
-## Compared with Nguyễn Đức Tuấn Minh · 與 Nguyễn Đức Tuấn Minh 的作品比較
+## Compared with Nguyễn Đức Tuấn Minh — 與 Nguyễn Đức Tuấn Minh 的作品比較
 
 **maxrave-dev/kotlin-footguns**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Adit Lal · Share a Compose screen · 跨平台共用 Compose 畫面**
+**Adit Lal — Share a Compose screen · 跨平台共用 Compose 畫面**
 
 Try the same counter on a phone and a desktop. Verify the count after repeated input and identify which code handles platform differences.
 
 在手機與桌面試用同一個計數器，反覆操作後核對數值，並找出負責平台差異的程式碼。
 
-**Nguyễn Đức Tuấn Minh · Spot Kotlin pitfalls · 找出 Kotlin 陷阱**
+**Nguyễn Đức Tuấn Minh — Spot Kotlin pitfalls · 找出 Kotlin 陷阱**
 
 Compare a sample change with a documented pitfall. Confirm that the report points to the affected code and the warning disappears after correction.
 

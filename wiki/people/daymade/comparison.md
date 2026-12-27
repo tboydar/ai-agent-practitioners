@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# daymade · Package a reusable skill · 封裝可重用技能
+# daymade — Package a reusable skill · 封裝可重用技能
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [daymade](README.md) · [Kulaxyz](../kulaxyz/README.md)
 
@@ -15,7 +15,7 @@ daymade’s adaptation of skill-creator guides authors through choosing between 
 
 daymade 改編的 skill-creator 協助作者判斷，技能應沿用目前對話，還是另開獨立的上下文。
 
-## Compared with Kulaxyz · 與 Kulaxyz 的作品比較
+## Compared with Kulaxyz — 與 Kulaxyz 的作品比較
 
 **Kulaxyz/self-learning-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**daymade · Package a reusable skill · 封裝可重用技能**
+**daymade — Package a reusable skill · 封裝可重用技能**
 
 Package a meeting-summary template and test it in a fresh session. Check it asks for missing notes instead of reusing a previous meeting.
 
 把會議摘要範本打包成技能，在新對話試用。缺少筆記時應要求補件，不能沿用上次會議內容。
 
-**Kulaxyz · Select reusable lessons · 篩選可重用經驗**
+**Kulaxyz — Select reusable lessons · 篩選可重用經驗**
 
 Offer a repeatable test procedure and a temporary room change. Check that only the procedure becomes a reusable skill.
 

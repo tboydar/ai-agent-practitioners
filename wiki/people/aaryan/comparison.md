@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Aaryan · Explore a simulation · 操作互動模擬
+# Aaryan — Explore a simulation · 操作互動模擬
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Aaryan](README.md) · [Adithya S Kolavi](../adithya-s-kolavi/README.md)
 
@@ -15,7 +15,7 @@ Aaryan builds interactive explanations around a simulation, with browser checks 
 
 Aaryan 以模擬模型製作互動解說，透過瀏覽器檢查畫面，再由兩位審查者分別檢視成果。
 
-## Compared with Adithya S Kolavi · 與 Adithya S Kolavi 的作品比較
+## Compared with Adithya S Kolavi — 與 Adithya S Kolavi 的作品比較
 
 **adithya-s-k/manim_skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Aaryan · Explore a simulation · 操作互動模擬**
+**Aaryan — Explore a simulation · 操作互動模擬**
 
 Request an interactive sorting lesson. Step through a three-number input and check each visible swap against the narration.
 
 試做排序演算法互動教學。輸入三個數字，逐步比對畫面中的交換動作與旁白。
 
-**Adithya S Kolavi · Animate a math concept · 製作數學動畫**
+**Adithya S Kolavi — Animate a math concept · 製作數學動畫**
 
 Animate a tangent moving along a parabola in one edition. Check that the line touches the curve at the marked point throughout.
 

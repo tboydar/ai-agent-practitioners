@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# SerKo · Check Vue route changes · 檢查 Vue 路由切換
+# SerKo — Check Vue route changes · 檢查 Vue 路由切換
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [SerKo](README.md) · [Anthony Fu](../anthony-fu/README.md)
 
@@ -15,7 +15,7 @@ SerKo co-authored Vue 3 guidance with separate references for router navigation 
 
 SerKo 共同撰寫的 Vue 3 指南分別整理路由導覽守衛，以及 Pinia 儲存區的響應式狀態。
 
-## Compared with Anthony Fu · 與 Anthony Fu 的作品比較
+## Compared with Anthony Fu — 與 Anthony Fu 的作品比較
 
 **antfu/skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**SerKo · Check Vue route changes · 檢查 Vue 路由切換**
+**SerKo — Check Vue route changes · 檢查 Vue 路由切換**
 
 Switch between two profiles using the same view. Check that the URL and displayed profile always identify the same user after navigation.
 
 以同一個畫面切換兩份使用者資料，確認導覽後網址與顯示內容都指向同一位使用者。
 
-**Anthony Fu · Review Vue tooling choices · 檢視 Vue 工具選擇**
+**Anthony Fu — Review Vue tooling choices · 檢視 Vue 工具選擇**
 
 Ask for a testing setup for an existing Vue app. Check that the proposed commands match its package manager and that team preferences are identified separately from tool requirements.
 

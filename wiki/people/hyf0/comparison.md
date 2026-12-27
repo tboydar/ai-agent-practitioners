@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# hyf0 · Test a Vue component · 測試 Vue 元件
+# hyf0 — Test a Vue component · 測試 Vue 元件
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [hyf0](README.md) · [Anthony Fu](../anthony-fu/README.md)
 
@@ -15,7 +15,7 @@ hyf0 co-authored an experimental Vue 3 collection that draws on reported issues 
 
 hyf0 共同編寫的實驗性 Vue 3 技能集取材自實際問題，涵蓋元件測試與瀏覽器端對端測試。
 
-## Compared with Anthony Fu · 與 Anthony Fu 的作品比較
+## Compared with Anthony Fu — 與 Anthony Fu 的作品比較
 
 **antfu/skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**hyf0 · Test a Vue component · 測試 Vue 元件**
+**hyf0 — Test a Vue component · 測試 Vue 元件**
 
 Use a counter that increments twice per click. Confirm a component test fails before the fix and the browser shows one increment afterward.
 
 提供一個按一次卻增加兩次的計數器，確認修正前元件測試會失敗，修正後瀏覽器每次只增加一。
 
-**Anthony Fu · Review Vue tooling choices · 檢視 Vue 工具選擇**
+**Anthony Fu — Review Vue tooling choices · 檢視 Vue 工具選擇**
 
 Ask for a testing setup for an existing Vue app. Check that the proposed commands match its package manager and that team preferences are identified separately from tool requirements.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Shogo Kajiyama · Verify a local video cut · 檢查本機剪輯成品
+# Shogo Kajiyama — Verify a local video cut · 檢查本機剪輯成品
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Shogo Kajiyama](README.md) · [Samuel Gursky](../samuel-gursky/README.md)
 
@@ -17,7 +17,7 @@ Shogo Kajiyama 的 FFmpeg 技能在本機剪輯影片並檢查輸出，讓使用
 
 **Tools & skills · 工具與技能**　ffmpeg-skill, FFmpeg, MCP
 
-## Compared with Samuel Gursky · 與 Samuel Gursky 的作品比較
+## Compared with Samuel Gursky — 與 Samuel Gursky 的作品比較
 
 **samuelgursky/davinci-resolve-mcp**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Shogo Kajiyama · Verify a local video cut · 檢查本機剪輯成品**
+**Shogo Kajiyama — Verify a local video cut · 檢查本機剪輯成品**
 
 Trim a ten-second sample to six seconds. Check the duration, first frame and audio at the cut.
 
 把十秒範例短片剪成六秒，檢查長度、第一個影格和剪接點的聲音。
 
-**Samuel Gursky · Edit a Resolve timeline · 編輯 Resolve 時間軸**
+**Samuel Gursky — Edit a Resolve timeline · 編輯 Resolve 時間軸**
 
 Duplicate a timeline with three clips. Verify the target clip and timecode in the editor before accepting an edit.
 

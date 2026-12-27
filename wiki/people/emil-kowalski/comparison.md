@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Emil Kowalski · Compare interface easing · 比較介面緩動效果
+# Emil Kowalski — Compare interface easing · 比較介面緩動效果
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Emil Kowalski](README.md) · [Tejas Makwana](../tejas-makwana/README.md)
 
@@ -23,7 +23,7 @@ Emil Kowalski taught his agents his design preferences through skills and used t
 
 Emil Kowalski 把設計偏好寫成技能交給代理，再用這些技能製作帶有抖色效果的互動式 Linear 標誌。
 
-## Compared with Tejas Makwana · 與 Tejas Makwana 的作品比較
+## Compared with Tejas Makwana — 與 Tejas Makwana 的作品比較
 
 **Tejashmakwana/motionmaxxing**
 
@@ -50,13 +50,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Emil Kowalski · Compare interface easing · 比較介面緩動效果**
+**Emil Kowalski — Compare interface easing · 比較介面緩動效果**
 
 Try two versions of a drawer with the same duration but different easing. Compare recordings to see which one responds sooner to a tap.
 
 讓側欄以相同時長、不同緩動曲線進場，錄下兩版畫面，比較哪一版在點擊後較快開始移動。
 
-**Tejas Makwana · Tune motion easing · 微調動畫緩動曲線**
+**Tejas Makwana — Tune motion easing · 微調動畫緩動曲線**
 
 Apply two curves to the same logo entrance. Compare the midpoint positions and confirm that both versions finish on the required beat.
 

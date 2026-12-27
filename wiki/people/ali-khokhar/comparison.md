@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Ali Khokhar · Change model providers · 切換模型供應商
+# Ali Khokhar — Change model providers · 切換模型供應商
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Ali Khokhar](README.md) · [Chris S](../chris-s/README.md)
 
@@ -17,7 +17,7 @@ Ali Khokhar 維護獨立專案 Free Claude Code，利用路由層把熟悉的程
 
 **Tools & skills · 工具與技能**　Free Claude Code, Ollama, Claude Code
 
-## Compared with Chris S · 與 Chris S 的作品比較
+## Compared with Chris S — 與 Chris S 的作品比較
 
 **nyldn/claude-octopus**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Ali Khokhar · Change model providers · 切換模型供應商**
+**Ali Khokhar — Change model providers · 切換模型供應商**
 
 Use a harmless formatting request as a smoke test. Confirm that the response came from the intended local provider before comparing style.
 
 用單純的排版需求做基本測試，先確認回應來自指定的本機服務，再比較風格。
 
-**Chris S · Compare model judgments · 比較模型判斷**
+**Chris S — Compare model judgments · 比較模型判斷**
 
 Give two models a migration plan with an unspecified rollback window. Check which answers notice the omission and which assume a deadline.
 

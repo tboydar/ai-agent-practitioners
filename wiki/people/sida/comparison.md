@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Sida · Design a simple mascot · 設計簡潔吉祥物
+# Sida — Design a simple mascot · 設計簡潔吉祥物
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Sida](README.md) · [Kaan Kızıltuğ](../kaan-kızıltug/README.md)
 
@@ -15,7 +15,7 @@ Sida’s IP as Logo limits the number of details in a mascot and uses a rounded 
 
 Sida 的 IP as Logo 限制吉祥物的細節數量，搭配圓潤輪廓與單色背景，讓外形容易辨認。
 
-## Compared with Kaan Kızıltuğ · 與 Kaan Kızıltuğ 的作品比較
+## Compared with Kaan Kızıltuğ — 與 Kaan Kızıltuğ 的作品比較
 
 **kaankiziltug/logo-design-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Sida · Design a simple mascot · 設計簡潔吉祥物**
+**Sida — Design a simple mascot · 設計簡潔吉祥物**
 
 Specify an original cloud mascot and a blue background. Shrink the result to an app icon and see whether the face remains recognizable without extra decoration.
 
 指定原創雲朵吉祥物與藍色背景，縮小到應用程式圖示尺寸，確認不用額外裝飾仍能認出表情。
 
-**Kaan Kızıltuğ · Check small logo sizes · 檢查小尺寸標誌**
+**Kaan Kızıltuğ — Check small logo sizes · 檢查小尺寸標誌**
 
 Try two original marks at 64 and 16 pixels. Check whether the inner gaps remain open at the smaller size before selecting a color palette.
 

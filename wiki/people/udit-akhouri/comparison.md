@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Udit Akhouri · Filter competing ideas · 篩選不同構想
+# Udit Akhouri — Filter competing ideas · 篩選不同構想
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Udit Akhouri](README.md) · [Ole Lehmann](../ole-lehmann/README.md)
 
@@ -15,7 +15,7 @@ Udit Akhouri separates idea generation from criticism in ADHD so that a fresh mo
 
 Udit Akhouri 在 ADHD 中將發想與評析分開，另一次模型呼叫負責歸類相似方案並評估可行性。
 
-## Compared with Ole Lehmann · 與 Ole Lehmann 的作品比較
+## Compared with Ole Lehmann — 與 Ole Lehmann 的作品比較
 
 **aiwithremy/claude-skills-llm-council**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Udit Akhouri · Filter competing ideas · 篩選不同構想**
+**Udit Akhouri — Filter competing ideas · 篩選不同構想**
 
 Ask for ways to shorten checkout. Check that the shortlist combines duplicates and explains the biggest risk of each remaining option.
 
 請代理提出縮短結帳流程的做法，檢查候選清單是否合併重複構想，並說明每個方案的主要風險。
 
-**Ole Lehmann · Weigh five perspectives · 權衡五種觀點**
+**Ole Lehmann — Weigh five perspectives · 權衡五種觀點**
 
 Ask whether to hold a workshop online or in person. Check that the recommendation accounts for both the budget and a dissenting view.
 

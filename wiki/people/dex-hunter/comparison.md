@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Dex Hünter · Assign video reference roles · 分配影片素材用途
+# Dex Hünter — Assign video reference roles · 分配影片素材用途
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Dex Hünter](README.md) · [Mason Mosen](../mason-mosen/README.md)
 
@@ -15,7 +15,7 @@ Dex Hünter maps media references to camera directions in a Seedance prompt so a
 
 Dex Hünter 的 Seedance 技能將參考素材對應到運鏡指示，讓靜態圖片與動態片段各有明確用途。
 
-## Compared with Mason Mosen · 與 Mason Mosen 的作品比較
+## Compared with Mason Mosen — 與 Mason Mosen 的作品比較
 
 **masonmosen/muse-video-prompt-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Dex Hünter · Assign video reference roles · 分配影片素材用途**
+**Dex Hünter — Assign video reference roles · 分配影片素材用途**
 
 Provide a product photo and an original tracking shot. Check that the prompt identifies which file controls appearance and which controls movement.
 
 提供商品照片與自攝的跟拍片段，確認提示詞明確指定哪個檔案決定外觀、哪個決定鏡頭移動。
 
-**Mason Mosen · Plan segment continuity · 規劃片段銜接**
+**Mason Mosen — Plan segment continuity · 規劃片段銜接**
 
 Prepare a three-shot travel sequence on paper. Check that the ending pose of each shot matches the start of the next before rendering.
 

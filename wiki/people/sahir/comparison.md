@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Sahir · Test competing explanations · 驗證不同解釋
+# Sahir — Test competing explanations · 驗證不同解釋
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Sahir](README.md) · [Hugh](../hugh/README.md)
 
@@ -15,7 +15,7 @@ Sahir’s Fable Method asks the agent to classify a task and define what complet
 
 Sahir 的 Fable Method 要求代理先判斷任務類型並定義完成條件，再依實際變更與執行行為評估成效。
 
-## Compared with Hugh · 與 Hugh 的作品比較
+## Compared with Hugh — 與 Hugh 的作品比較
 
 **HughYau/qiushi-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Sahir · Test competing explanations · 驗證不同解釋**
+**Sahir — Test competing explanations · 驗證不同解釋**
 
 Give two explanations for a failing sort test. Ask for an example that distinguishes the two and verify the conclusion against the observed order.
 
 為排序測試失敗提出兩種解釋，請代理提供能區分兩者的例子，再用實際排序結果核對結論。
 
-**Hugh · Investigate conflicting accounts · 釐清矛盾說法**
+**Hugh — Investigate conflicting accounts · 釐清矛盾說法**
 
 Provide conflicting explanations for late deliveries. Check whether the report names the missing evidence that could settle the disagreement.
 

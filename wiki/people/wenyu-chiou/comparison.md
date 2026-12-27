@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Wenyu Chiou · Choose a learning route · 挑選學習路線
+# Wenyu Chiou — Choose a learning route · 挑選學習路線
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Wenyu Chiou](README.md) · [程序员鱼皮](../程序员鱼皮/README.md)
 
@@ -15,7 +15,7 @@ Wenyu Chiou maps a common foundation for learning about agents, then offers sepa
 
 Wenyu Chiou 先整理 AI 代理的共通基礎，再分出命令列使用者與代理開發者的學習路線，提供三種語文版本。
 
-## Compared with 程序员鱼皮 · 與 程序员鱼皮 的作品比較
+## Compared with 程序员鱼皮 — 與 程序员鱼皮 的作品比較
 
 **liyupi/ai-guide**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Wenyu Chiou · Choose a learning route · 挑選學習路線**
+**Wenyu Chiou — Choose a learning route · 挑選學習路線**
 
 Give a designer and a developer the same starting lesson. Ask each to choose the next exercise and explain what skill it builds.
 
 讓設計師和開發者先讀同一堂入門課，再各選下一個練習，說明能培養什麼能力。
 
-**程序员鱼皮 · Find a beginner tutorial · 查找入門教學**
+**程序员鱼皮 — Find a beginner tutorial · 查找入門教學**
 
 Pick a personal website exercise. Identify its prerequisites and one visible change that shows the lesson worked.
 

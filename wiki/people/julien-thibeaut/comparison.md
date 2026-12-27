@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Julien Thibeaut · Plan interface fixes · 規劃介面修正
+# Julien Thibeaut — Plan interface fixes · 規劃介面修正
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Julien Thibeaut](README.md) · [Thientan Soparat](../thientan-soparat/README.md)
 
@@ -15,7 +15,7 @@ Julien Thibeaut’s improve-ui skill turns verified interface issues into implem
 
 Julien Thibeaut 的 improve-ui 把已確認的介面問題整理成實作計畫，另有技能專門處理無障礙與網頁中繼資料。
 
-## Compared with Thientan Soparat · 與 Thientan Soparat 的作品比較
+## Compared with Thientan Soparat — 與 Thientan Soparat 的作品比較
 
 **plugin87/ux-ui-agent-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Julien Thibeaut · Plan interface fixes · 規劃介面修正**
+**Julien Thibeaut — Plan interface fixes · 規劃介面修正**
 
 Review a mobile checkout with a clipped button. Check that the plan identifies the affected screen size and gives a way to verify the fix.
 
 審查按鈕遭裁切的手機結帳頁，確認計畫指出受影響的螢幕尺寸，也說明修正後怎麼驗證。
 
-**Thientan Soparat · Measure interface accessibility · 實測介面無障礙表現**
+**Thientan Soparat — Measure interface accessibility · 實測介面無障礙表現**
 
 Try a dialog with a faint focus ring. Confirm the review identifies the affected state and that focus remains visible after the fix.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Ludovic Guénet · Model booking constraints · 定義預約限制
+# Ludovic Guénet — Model booking constraints · 定義預約限制
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Ludovic Guénet](README.md) · [Taylor Wilsdon](../taylor-wilsdon/README.md)
 
@@ -15,7 +15,7 @@ Ludovic Guénet’s Laravel Zap represents availability, appointments and blocke
 
 Ludovic Guénet 的 Laravel Zap 將可用時段、預約和封鎖時段分開表示，讓看似空白的時段也能對照排程限制。
 
-## Compared with Taylor Wilsdon · 與 Taylor Wilsdon 的作品比較
+## Compared with Taylor Wilsdon — 與 Taylor Wilsdon 的作品比較
 
 **taylorwilsdon/google_workspace_mcp**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Ludovic Guénet · Model booking constraints · 定義預約限制**
+**Ludovic Guénet — Model booking constraints · 定義預約限制**
 
 Create a fictional studio calendar with a lunch break and one booking. Confirm that suggested times overlap neither interval.
 
 建立含午休與一筆預約的虛構工作室行事曆，確認建議時段與兩者都不重疊。
 
-**Taylor Wilsdon · Connect events and documents · 連結活動與文件**
+**Taylor Wilsdon — Connect events and documents · 連結活動與文件**
 
 Create a fictional meeting brief from a sample event and agenda. Verify the date, title and document reference without sending invitations.
 

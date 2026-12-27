@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Shawn Yang · Audit a skill draft · 審查技能草稿
+# Shawn Yang — Audit a skill draft · 審查技能草稿
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Shawn Yang](README.md) · [Eoghan Henn](../eoghan-henn/README.md)
 
@@ -15,7 +15,7 @@ Shawn Yang’s skill reviewer checks how a skill describes its purpose, how it o
 
 Shawn Yang 的技能審查工具會檢查用途說明、執行順序與多餘的詞元消耗。
 
-## Compared with Eoghan Henn · 與 Eoghan Henn 的作品比較
+## Compared with Eoghan Henn — 與 Eoghan Henn 的作品比較
 
 **rebelytics/one-skill-to-rule-them-all**
 
@@ -48,13 +48,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Shawn Yang · Audit a skill draft · 審查技能草稿**
+**Shawn Yang — Audit a skill draft · 審查技能草稿**
 
 Give it a skill with a repeated paragraph and a vague trigger. Look for separate findings and a targeted fix for each.
 
 放入一段重複文字和一個模糊的觸發條件，確認工具分別指出問題並提供對應修法。
 
-**Eoghan Henn · Learn from repeated corrections · 從重複修正整理規則**
+**Eoghan Henn — Learn from repeated corrections · 從重複修正整理規則**
 
 Correct the same formatting mistake in two sessions. Review whether the proposed rule addresses both corrections without changing unrelated formatting.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Bryan Lackey · Test form submission · 測試表單送出
+# Bryan Lackey — Test form submission · 測試表單送出
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Bryan Lackey](README.md) · [Petr Baudis](../petr-baudis/README.md)
 
@@ -15,7 +15,7 @@ Bryan Lackey’s Playwright skill writes a browser script for each request and s
 
 Bryan Lackey 的 Playwright 技能會依每次需求撰寫瀏覽器腳本，預設開啟視窗顯示操作過程。
 
-## Compared with Petr Baudis · 與 Petr Baudis 的作品比較
+## Compared with Petr Baudis — 與 Petr Baudis 的作品比較
 
 **pasky/chrome-cdp-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Bryan Lackey · Test form submission · 測試表單送出**
+**Bryan Lackey — Test form submission · 測試表單送出**
 
 Submit a test form with an empty required field, then fill it in. Verify that the warning clears and exactly one confirmation appears.
 
 先空著必填欄位送出測試表單，再補齊內容，確認警告消失且只出現一次成功訊息。
 
-**Petr Baudis · Inspect a live tab · 檢視現有分頁**
+**Petr Baudis — Inspect a live tab · 檢視現有分頁**
 
 Open a local demo and select a filter before inspection. Check that the agent reports the existing selection without reloading the page.
 

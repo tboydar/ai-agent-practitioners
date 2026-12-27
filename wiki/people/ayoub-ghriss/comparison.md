@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Ayoub Ghriss · Identify the next action · 指出下一步行動
+# Ayoub Ghriss — Identify the next action · 指出下一步行動
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Ayoub Ghriss](README.md) · [Julius Brussee](../julius-brussee/README.md)
 
@@ -17,7 +17,7 @@ Ayoub Ghriss 設計的回覆格式先說明要做的動作，再列出編號步�
 
 **Tools & skills · 工具與技能**　i-have-adhd, Claude Code
 
-## Compared with Julius Brussee · 與 Julius Brussee 的作品比較
+## Compared with Julius Brussee — 與 Julius Brussee 的作品比較
 
 **JuliusBrussee/caveman**
 
@@ -46,13 +46,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Ayoub Ghriss · Identify the next action · 指出下一步行動**
+**Ayoub Ghriss — Identify the next action · 指出下一步行動**
 
 Give the agent a failed build log and then one new test result. The second reply should acknowledge that result and end with one clear next step.
 
 先提供建置失敗紀錄，再補上一筆測試結果。第二次回覆應反映新結果，並以一項明確的下一步收尾。
 
-**Julius Brussee · Condense review findings · 精簡審查意見**
+**Julius Brussee — Condense review findings · 精簡審查意見**
 
 Pass in three verbose review comments. See whether each still identifies the exact line and a distinct correction after shortening.
 

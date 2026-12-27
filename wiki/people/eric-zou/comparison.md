@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Eric Zou · Reconstruct a design decision · 推導設計決策
+# Eric Zou — Reconstruct a design decision · 推導設計決策
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Eric Zou](README.md) · [Cat Hicks](../cat-hicks/README.md)
 
@@ -15,7 +15,7 @@ Eric Zou’s rederive guides a reader through repository design by asking how th
 
 Eric Zou 的 rederive 逐步提問，請讀者從基本需求出發，自己推導專案各部分的設計。
 
-## Compared with Cat Hicks · 與 Cat Hicks 的作品比較
+## Compared with Cat Hicks — 與 Cat Hicks 的作品比較
 
 **DrCatHicks/learning-opportunities**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Eric Zou · Reconstruct a design decision · 推導設計決策**
+**Eric Zou — Reconstruct a design decision · 推導設計決策**
 
 Choose a caching module and explain why it needs an expiration policy. Compare your prediction with the code and one passing test.
 
 挑選一個快取模組，說明為何需要到期規則，再用程式碼及一項通過的測試核對自己的推論。
 
-**Cat Hicks · Predict effects of a change · 預測修改的影響**
+**Cat Hicks — Predict effects of a change · 預測修改的影響**
 
 After a schema change, predict which fixture will fail before running tests. Compare your reasoning with the observed failure.
 

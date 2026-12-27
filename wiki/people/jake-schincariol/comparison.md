@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Jake Schincariol · Plan an Instagram carousel · 規劃 IG 輪播貼文
+# Jake Schincariol — Plan an Instagram carousel · 規劃 IG 輪播貼文
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Jake Schincariol](README.md) · [Tw93](../tw93/README.md)
 
@@ -21,7 +21,7 @@ Jake Schincariol tested the opening-line scorer on 74 YouTube Shorts and found i
 
 Jake Schincariol 用 74 支 YouTube Shorts 測試開場白評分工具，發現它很難分辨同一位創作者的熱門影片與觀看次數較少的作品。
 
-## Compared with Tw93 · 與 Tw93 的作品比較
+## Compared with Tw93 — 與 Tw93 的作品比較
 
 **tw93/Kami**
 
@@ -54,13 +54,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Jake Schincariol · Plan an Instagram carousel · 規劃 IG 輪播貼文**
+**Jake Schincariol — Plan an Instagram carousel · 規劃 IG 輪播貼文**
 
 Try a four-card tutorial. Preview the cover and collapsed caption together to see whether they explain the topic and give readers a reason to swipe.
 
 製作四張圖卡的教學貼文，一起預覽封面和未展開的圖說，確認讀者能看懂主題，也知道往後滑能學到什麼。
 
-**Tw93 · Align a card series · 統一系列圖卡排版**
+**Tw93 — Align a card series · 統一系列圖卡排版**
 
 Prepare three cards with headings of different lengths. Compare margins and heading sizes, then check the longest title for clipping.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Ahmed Nagdy · Delegate testing only · 只委派測試工作
+# Ahmed Nagdy — Delegate testing only · 只委派測試工作
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Ahmed Nagdy](README.md) · [David Ondrej](../david-ondrej/README.md)
 
@@ -15,7 +15,7 @@ Ahmed Nagdy separates feature work, testing and interface changes into delegatio
 
 Ahmed Nagdy 將功能開發、測試和介面修改分成不同委派選項，由協調者保留審查及提交的決定權。
 
-## Compared with David Ondrej · 與 David Ondrej 的作品比較
+## Compared with David Ondrej — 與 David Ondrej 的作品比較
 
 **davidondrej/skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Ahmed Nagdy · Delegate testing only · 只委派測試工作**
+**Ahmed Nagdy — Delegate testing only · 只委派測試工作**
 
 Delegate only tests for a new validation rule. Check that the returned diff leaves application code untouched and awaits review.
 
 只委派新驗證規則的測試工作，確認代理交回的差異沒有改到應用程式碼，並留待審查。
 
-**David Ondrej · Isolate parallel coding tasks · 隔開並行開發任務**
+**David Ondrej — Isolate parallel coding tasks · 隔開並行開發任務**
 
 Plan a search page and an export feature together. Verify that the plan reflects the answers and each worktree contains only its assigned changes.
 

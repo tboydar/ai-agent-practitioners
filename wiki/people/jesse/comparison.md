@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Jesse · Compare Chinese community discussions · 比較中文社群討論
+# Jesse — Compare Chinese community discussions · 比較中文社群討論
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Jesse](README.md) · [Matt Van Horn](../matt-van-horn/README.md)
 
@@ -15,7 +15,7 @@ Jesse groups a month of discussions across Chinese-language platforms, ranking p
 
 Jesse 彙整多個中文平台近一個月的討論，依相關性、時間和互動量排序，並保留原文連結。
 
-## Compared with Matt Van Horn · 與 Matt Van Horn 的作品比較
+## Compared with Matt Van Horn — 與 Matt Van Horn 的作品比較
 
 **mvanhorn/last30days-skill**
 
@@ -50,13 +50,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Jesse · Compare Chinese community discussions · 比較中文社群討論**
+**Jesse — Compare Chinese community discussions · 比較中文社群討論**
 
 Compare reactions to one launch on two platforms. Open a source for each viewpoint and check that its date falls inside the requested month.
 
 比較兩個平台對同一場發表會的反應，逐一開啟不同觀點的來源，查看日期是否落在指定月份。
 
-**Matt Van Horn · Compare recent public reactions · 比較近期公開反應**
+**Matt Van Horn — Compare recent public reactions · 比較近期公開反應**
 
 Choose a recent app release and compare two recurring complaints. Open the dated sources to check that both concern the new version.
 

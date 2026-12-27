@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Nyxera · Show an exploded view · 展示立體分解圖
+# Nyxera — Show an exploded view · 展示立體分解圖
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Nyxera](README.md) · [Siddharth Ahuja](../siddharth-ahuja/README.md)
 
@@ -15,7 +15,7 @@ Nyxera’s cutaway turns a reference image into a Three.js model whose parts mov
 
 Nyxera 的 cutaway 以參考圖建立 Three.js 模型，再讓零件分開移動，呈現外觀各部分如何組合。
 
-## Compared with Siddharth Ahuja · 與 Siddharth Ahuja 的作品比較
+## Compared with Siddharth Ahuja — 與 Siddharth Ahuja 的作品比較
 
 **ahujasid/mcp-for-blender**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Nyxera · Show an exploded view · 展示立體分解圖**
+**Nyxera — Show an exploded view · 展示立體分解圖**
 
 Use a drawing of a toy clock. Compare its closed silhouette with the drawing and label any imagined interior parts.
 
 用玩具時鐘的草圖試做，核對組合後的外形，並標出哪些內部零件是自行想像的。
 
-**Siddharth Ahuja · Edit a Blender scene · 調整 Blender 場景**
+**Siddharth Ahuja — Edit a Blender scene · 調整 Blender 場景**
 
 Place a lamp beside a model desk. Move the lamp and check the object list and camera view to confirm that the desk stayed in place.
 

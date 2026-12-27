@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# LightChuan · Resume a research project · 接續研究專案
+# LightChuan — Resume a research project · 接續研究專案
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [LightChuan](README.md) · [HJ Ding](../hj-ding/README.md)
 
@@ -15,7 +15,7 @@ LightChuan’s Light-Science carries the reasons for research decisions and the 
 
 LightChuan 的 Light-Science 會把研究決策的理由和採用的圖稿版本保留到下一次工作。
 
-## Compared with HJ Ding · 與 HJ Ding 的作品比較
+## Compared with HJ Ding — 與 HJ Ding 的作品比較
 
 **917Dhj/DeepPaperNote**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**LightChuan · Resume a research project · 接續研究專案**
+**LightChuan — Resume a research project · 接續研究專案**
 
 Save two versions of a chart and mark one as adopted. Reopen the project and verify that the outline cites the chosen chart and reason.
 
 保存兩版圖表並指定其中一版。重開專案，核對大綱引用的是選定版本，也能查到當初的理由。
 
-**HJ Ding · Annotate paper figures · 整理論文圖說**
+**HJ Ding — Annotate paper figures · 整理論文圖說**
 
 Import a paper with adjacent charts. Open the note and verify each caption, image and quoted value against the PDF.
 

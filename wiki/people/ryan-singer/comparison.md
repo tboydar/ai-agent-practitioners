@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Ryan Singer · Map interaction wiring · 畫出互動關係
+# Ryan Singer — Map interaction wiring · 畫出互動關係
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Ryan Singer](README.md) · [空格的键盘](../空格的键盘/README.md)
 
@@ -15,7 +15,7 @@ Ryan Singer’s early Shape Up experiment maps user actions to code and connecti
 
 Ryan Singer 早期以 Shape Up 做的實驗，把使用者操作、程式行為與兩者的連結畫在同一張圖上。他已註明這組技能過時。
 
-## Compared with 空格的键盘 · 與 空格的键盘 的作品比較
+## Compared with 空格的键盘 — 與 空格的键盘 的作品比較
 
 **SpaceZephyr/pm-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Ryan Singer · Map interaction wiring · 畫出互動關係**
+**Ryan Singer — Map interaction wiring · 畫出互動關係**
 
 Sketch the flow for cancelling a booking. Trace the cancel control through the state change to the confirmation screen.
 
 試畫取消預約的流程，從取消按鈕一路追到狀態更新與確認畫面，檢查中間有沒有斷點。
 
-**空格的键盘 · Question feature demand · 檢視功能需求**
+**空格的键盘 — Question feature demand · 檢視功能需求**
 
 Bring a feature request backed by one interview. Check which assumptions the review flags and what evidence the team should seek next.
 

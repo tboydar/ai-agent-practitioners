@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Arjun Shukla · Plan a Blender animation · 規劃 Blender 動畫
+# Arjun Shukla — Plan a Blender animation · 規劃 Blender 動畫
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Arjun Shukla](README.md) · [Siddharth Ahuja](../siddharth-ahuja/README.md)
 
@@ -17,7 +17,7 @@ Arjun Shukla 的 Blender Skills 將專門指引依製作流程編組，串連建
 
 **Tools & skills · 工具與技能**　blender-skills, Blender MCP, GLB
 
-## Compared with Siddharth Ahuja · 與 Siddharth Ahuja 的作品比較
+## Compared with Siddharth Ahuja — 與 Siddharth Ahuja 的作品比較
 
 **ahujasid/mcp-for-blender**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Arjun Shukla · Plan a Blender animation · 規劃 Blender 動畫**
+**Arjun Shukla — Plan a Blender animation · 規劃 Blender 動畫**
 
 Animate an original folding paper fan in Blender. Render the opening, midpoint and closing frames to check that every fold pivots around the same pin.
 
 在 Blender 製作原創摺扇動畫。算繪開頭、中段與結尾的影格，確認每片扇骨都繞著同一個固定點旋轉。
 
-**Siddharth Ahuja · Edit a Blender scene · 調整 Blender 場景**
+**Siddharth Ahuja — Edit a Blender scene · 調整 Blender 場景**
 
 Place a lamp beside a model desk. Move the lamp and check the object list and camera view to confirm that the desk stayed in place.
 

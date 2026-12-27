@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Steph Ango · Link notes on a canvas · 在白板串連筆記
+# Steph Ango — Link notes on a canvas · 在白板串連筆記
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Steph Ango](README.md) · [Axton Liu](../axton-liu/README.md)
 
@@ -17,7 +17,7 @@ Steph Ango 參與的 Obsidian Skills 收錄 JSON Canvas 技能，可將筆記、
 
 **Tools & skills · 工具與技能**　Obsidian, obsidian-markdown, json-canvas, Defuddle
 
-## Compared with Axton Liu · 與 Axton Liu 的作品比較
+## Compared with Axton Liu — 與 Axton Liu 的作品比較
 
 **axtonliu/axton-obsidian-visual-skills**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Steph Ango · Link notes on a canvas · 在白板串連筆記**
+**Steph Ango — Link notes on a canvas · 在白板串連筆記**
 
 Place three project notes on a canvas and group two of them. Reopen the board in Obsidian to check the grouping and open each linked note.
 
 把三篇專案筆記放上白板，將其中兩篇分成一組。用 Obsidian 重新開啟白板，核對分組並試開每個筆記連結。
 
-**Axton Liu · Visualize Obsidian notes · 圖解筆記內容**
+**Axton Liu — Visualize Obsidian notes · 圖解筆記內容**
 
 Turn a five-step approval process into a canvas and a flowchart. Verify that both preserve the branch for rejected applications.
 

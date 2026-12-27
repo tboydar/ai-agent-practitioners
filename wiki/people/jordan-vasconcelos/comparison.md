@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Jordan Vasconcelos · Compare narration and frames · 比對旁白與影格
+# Jordan Vasconcelos — Compare narration and frames · 比對旁白與影格
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Jordan Vasconcelos](README.md) · [Louise de Sadeleer](../louise-de-sadeleer/README.md)
 
@@ -15,7 +15,7 @@ Jordan Vasconcelos’s Claude Video Vision combines frames extracted with FFmpeg
 
 Jordan Vasconcelos 的 Claude Video Vision 結合 FFmpeg 擷取的影格與語音轉錄結果，讓讀者對照錄影中的畫面與說話內容。
 
-## Compared with Louise de Sadeleer · 與 Louise de Sadeleer 的作品比較
+## Compared with Louise de Sadeleer — 與 Louise de Sadeleer 的作品比較
 
 **louisedesadeleer/clipify**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Jordan Vasconcelos · Compare narration and frames · 比對旁白與影格**
+**Jordan Vasconcelos — Compare narration and frames · 比對旁白與影格**
 
 Review a narrated product demo. Find when the speaker mentions a setting and verify whether it is visible in the corresponding frame.
 
 檢視一段產品解說，找出講者提及某項設定的時刻，確認對應影格能否看到該設定。
 
-**Louise de Sadeleer · Pick interview highlights · 挑選訪談精華**
+**Louise de Sadeleer — Pick interview highlights · 挑選訪談精華**
 
 Start with a three-minute interview. Watch the selected clip on mute and check that the captions preserve both question and answer.
 

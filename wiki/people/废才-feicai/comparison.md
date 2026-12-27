@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# 废才 Feicai · Time a shot list · 安排鏡頭秒數
+# 废才 Feicai — Time a shot list · 安排鏡頭秒數
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [废才 Feicai](README.md) · [FANTASY 梵想美学](../fantasy-梵想美学/README.md)
 
@@ -15,7 +15,7 @@
 
 废才 Feicai 的影片規劃技能透過追問釐清需求，逐鏡寫下主體、秒數與轉場方式，再交給 HyperFrames。
 
-## Compared with FANTASY 梵想美学 · 與 FANTASY 梵想美学 的作品比較
+## Compared with FANTASY 梵想美学 — 與 FANTASY 梵想美学 的作品比較
 
 **dacnay816y62-hub/cinema-dna-21x9x3**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**废才 Feicai · Time a shot list · 安排鏡頭秒數**
+**废才 Feicai — Time a shot list · 安排鏡頭秒數**
 
 Plan a fifteen-second café tour. Add up the shot durations and check that each cut has a named destination.
 
 規劃十五秒的咖啡店導覽，加總各鏡頭秒數，並確認每次轉場都寫清楚下一個畫面。
 
-**FANTASY 梵想美学 · Plan continuous shots · 規劃連貫鏡頭**
+**FANTASY 梵想美学 — Plan continuous shots · 規劃連貫鏡頭**
 
 Storyboard a cyclist passing a café. Check that the rider moves in the same screen direction in all three frames.
 

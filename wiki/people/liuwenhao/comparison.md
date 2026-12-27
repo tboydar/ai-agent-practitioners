@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# LIUwenhao · Summarize accepted changes · 摘要定案變更
+# LIUwenhao — Summarize accepted changes · 摘要定案變更
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [LIUwenhao](README.md) · [dualface](../dualface/README.md)
 
@@ -15,7 +15,7 @@ LIUwenhao’s no-negative-echo rebuilds handoff text from the accepted changes s
 
 LIUwenhao 的 no-negative-echo 依照最後採用的變更重寫交接文字，避免提交訊息與審查摘要又提到已放棄的構想。
 
-## Compared with dualface · 與 dualface 的作品比較
+## Compared with dualface — 與 dualface 的作品比較
 
 **dualface/ste-zh**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**LIUwenhao · Summarize accepted changes · 摘要定案變更**
+**LIUwenhao — Summarize accepted changes · 摘要定案變更**
 
 Give it a diff and two discarded proposals. Verify the title and summary describe only what the diff actually delivers.
 
 提供一份變更差異和兩個已捨棄的提案，確認標題與摘要只描述實際交付的結果。
 
-**dualface · Report verified status · 回報已驗證狀態**
+**dualface — Report verified status · 回報已驗證狀態**
 
 Summarize a patch with passing tests and a pending deployment. Check that the update distinguishes both states without changing the code.
 

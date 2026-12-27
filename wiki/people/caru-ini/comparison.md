@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# caru-ini · Diagram a service stack · 繪製服務架構圖
+# caru-ini — Diagram a service stack · 繪製服務架構圖
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [caru-ini](README.md) · [tt-a1i](../tt-a1i/README.md)
 
@@ -15,7 +15,7 @@ caru-ini translates a short description of a software stack into a diagram with 
 
 caru-ini 將簡短的技術架構描述轉成圖表，用服務標誌和連線標出各元件的關係。
 
-## Compared with tt-a1i · 與 tt-a1i 的作品比較
+## Compared with tt-a1i — 與 tt-a1i 的作品比較
 
 **tt-a1i/archify**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**caru-ini · Diagram a service stack · 繪製服務架構圖**
+**caru-ini — Diagram a service stack · 繪製服務架構圖**
 
 Describe a frontend, an API and a database that only the API can reach. Check that the diagram contains no direct browser-to-database link.
 
 描述前端、API 與只供 API 存取的資料庫，確認圖中沒有從瀏覽器直連資料庫的線。
 
-**tt-a1i · Explore a change path · 探索變更路徑**
+**tt-a1i — Explore a change path · 探索變更路徑**
 
 Diagram a change that routes email through a queue. Follow the new route and verify that the producer, queue and consumer appear in order.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Julio Barbosa · Build a portfolio from a brief · 依簡介建立作品集
+# Julio Barbosa — Build a portfolio from a brief · 依簡介建立作品集
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Julio Barbosa](README.md) · [Zhihuang Lin](../zhihuang-lin/README.md)
 
@@ -15,7 +15,7 @@ Julio Barbosa combines creative direction, design and frontend implementation in
 
 Julio Barbosa 將創意方向、設計與前端實作整合在一項網站技能中，並透過實際瀏覽器檢查成品。
 
-## Compared with Zhihuang Lin · 與 Zhihuang Lin 的作品比較
+## Compared with Zhihuang Lin — 與 Zhihuang Lin 的作品比較
 
 **oil-oil/oil-ui**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Julio Barbosa · Build a portfolio from a brief · 依簡介建立作品集**
+**Julio Barbosa — Build a portfolio from a brief · 依簡介建立作品集**
 
 Provide a one-sentence portfolio brief. Open the result on a phone and verify that the featured work and contact link are both easy to locate.
 
 用一句話描述作品集需求，在手機開啟成品，確認精選作品和聯絡連結都容易找到。
 
-**Zhihuang Lin · Compare three interface directions · 比較三種介面方向**
+**Zhihuang Lin — Compare three interface directions · 比較三種介面方向**
 
 Use the same invoice data in three layouts. Check which one keeps the overdue total visible on a phone and record that choice.
 

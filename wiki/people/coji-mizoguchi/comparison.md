@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Coji Mizoguchi · Preserve uncertainty in Japanese · 保留日文原有語氣
+# Coji Mizoguchi — Preserve uncertainty in Japanese · 保留日文原有語氣
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Coji Mizoguchi](README.md) · [大賀 愛一郎](../大賀-愛一郎/README.md)
 
@@ -15,7 +15,7 @@ Coji Mizoguchi’s natural-japanese uses examples from technical articles and PR
 
 Coji Mizoguchi 的 natural-japanese 取材自技術文章與 PR 說明，示範模糊措辭如何掩蓋故障造成的影響。
 
-## Compared with 大賀 愛一郎 · 與 大賀 愛一郎 的作品比較
+## Compared with 大賀 愛一郎 — 與 大賀 愛一郎 的作品比較
 
 **nanaism/yomiyasu**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Coji Mizoguchi · Preserve uncertainty in Japanese · 保留日文原有語氣**
+**Coji Mizoguchi — Preserve uncertainty in Japanese · 保留日文原有語氣**
 
 Rewrite a Japanese status report that offers two tentative explanations. Ask a reader to distinguish both hypotheses from the verified facts.
 
 改寫一份提出兩種暫定解釋的日文進度報告，請讀者分辨哪些是推測、哪些是已確認的事實。
 
-**大賀 愛一郎 · Clarify Japanese conditions · 釐清日文條件句**
+**大賀 愛一郎 — Clarify Japanese conditions · 釐清日文條件句**
 
 Edit a maintenance notice that excludes one office. Ask a reader to identify the affected offices and time window from the revised version alone.
 

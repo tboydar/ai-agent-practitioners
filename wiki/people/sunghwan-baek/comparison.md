@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Sunghwan Baek · Check sprite continuity · 核對遊戲影格連貫性
+# Sunghwan Baek — Check sprite continuity · 核對遊戲影格連貫性
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Sunghwan Baek](README.md) · [0xfunky](../0xfunky/README.md)
 
@@ -15,7 +15,7 @@ Sunghwan Baek’s SpriteCast tackles frame continuity in game art. Facing direct
 
 Sunghwan Baek 的 SpriteCast 關注遊戲圖像連續播放時的一致性，包括朝向、跨步動作和影子的位置。
 
-## Compared with 0xfunky · 與 0xfunky 的作品比較
+## Compared with 0xfunky — 與 0xfunky 的作品比較
 
 **0x0funky/agent-sprite-forge**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Sunghwan Baek · Check sprite continuity · 核對遊戲影格連貫性**
+**Sunghwan Baek — Check sprite continuity · 核對遊戲影格連貫性**
 
 Animate an original courier walking east. Overlay successive frames to spot a flipped pose or a foot that slides during contact.
 
 製作原創信差向東走的動畫，疊合相鄰影格，檢查朝向有沒有翻轉、腳著地時是否滑動。
 
-**0xfunky · Animate a game sprite · 製作遊戲角色動畫**
+**0xfunky — Animate a game sprite · 製作遊戲角色動畫**
 
 Start with your own robot sketch and request idle and walk cycles. Compare the frame where each loop restarts to check for jumps in size or position.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Qinghong Lin · Align dubbed audio · 同步翻譯配音
+# Qinghong Lin — Align dubbed audio · 同步翻譯配音
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Qinghong Lin](README.md) · [Peter Yang](../peter-yang/README.md)
 
@@ -15,7 +15,7 @@ Qinghong Lin coauthored Violin, which synthesizes each translated segment separa
 
 Qinghong Lin 共同開發的 Violin 逐段合成譯文配音，再用 FFmpeg 調整畫面時間以配合新旁白。
 
-## Compared with Peter Yang · 與 Peter Yang 的作品比較
+## Compared with Peter Yang — 與 Peter Yang 的作品比較
 
 **petergyang/video-explainer**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Qinghong Lin · Align dubbed audio · 同步翻譯配音**
+**Qinghong Lin — Align dubbed audio · 同步翻譯配音**
 
 Dub a clip whose translated second sentence runs long. Check the next scene begins with its own narration and no words are cut off.
 
 試配一段第二句譯文較長的短片，確認下個場景能搭上自己的旁白，前句也沒有被截斷。
 
-**Peter Yang · Explain with captions · 製作字幕解說**
+**Peter Yang — Explain with captions · 製作字幕解說**
 
 Adapt one paragraph about a lunar eclipse. Play the result without sound and check whether the captions and visuals still explain the sequence.
 

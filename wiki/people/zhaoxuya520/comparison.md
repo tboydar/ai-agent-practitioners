@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# zhaoxuya520 · Record software provenance · 記錄軟體出處
+# zhaoxuya520 — Record software provenance · 記錄軟體出處
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [zhaoxuya520](README.md) · [Alex Gao](../alex-gao/README.md)
 
@@ -17,7 +17,7 @@ zhaoxuya520 在 reverse-skill 專案分列簡介、致謝與授權章節，方�
 
 **Tools & skills · 工具與技能**　reverse-skill, LICENSE
 
-## Compared with Alex Gao · 與 Alex Gao 的作品比較
+## Compared with Alex Gao — 與 Alex Gao 的作品比較
 
 **alexgaoth/awesome-reverse-engineered**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**zhaoxuya520 · Record software provenance · 記錄軟體出處**
+**zhaoxuya520 — Record software provenance · 記錄軟體出處**
 
 Draft an inventory record from the project’s public notices. Check that the named contributors and the license reference occupy separate fields.
 
 根據專案公開聲明建立清冊紀錄，確認貢獻者與授權依據分別列在不同欄位。
 
-**Alex Gao · Review software catalog metadata · 核對軟體目錄資料**
+**Alex Gao — Review software catalog metadata · 核對軟體目錄資料**
 
 For a catalog of file format documentation, compare an entry’s title, project link and license with its original publication.
 

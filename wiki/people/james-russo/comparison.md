@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# James Russo · Time scenes in HTML · 用 HTML 安排場景時間
+# James Russo — Time scenes in HTML · 用 HTML 安排場景時間
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [James Russo](README.md) · [Shane Murphy](../shane-murphy/README.md)
 
@@ -17,7 +17,7 @@ James Russo 共同開發的 HyperFrames 把時間與軌道資訊寫進 HTML 元�
 
 **Tools & skills · 工具與技能**　hyperframes, slideshow, HTML, FFmpeg
 
-## Compared with Shane Murphy · 與 Shane Murphy 的作品比較
+## Compared with Shane Murphy — 與 Shane Murphy 的作品比較
 
 **shinyobjectz/raea**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**James Russo · Time scenes in HTML · 用 HTML 安排場景時間**
+**James Russo — Time scenes in HTML · 用 HTML 安排場景時間**
 
 Place two captions over a short product clip and move only the second one later. Check that the first caption and the video still start on their original frames.
 
 在產品短片加上兩段字幕，只將第二段延後。檢查第一段字幕和影片是否仍從原本的影格開始。
 
-**Shane Murphy · Render a React animation · 算繪 React 動畫**
+**Shane Murphy — Render a React animation · 算繪 React 動畫**
 
 Animate a progress indicator from zero to full in three seconds. Inspect the first, middle and final frames to check the timing and final value.
 

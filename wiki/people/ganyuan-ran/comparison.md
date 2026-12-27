@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Ganyuan Ran · Verify a change · 驗證修改成效
+# Ganyuan Ran — Verify a change · 驗證修改成效
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Ganyuan Ran](README.md) · [Uday Sharma](../uday-sharma/README.md)
 
@@ -15,7 +15,7 @@ Ganyuan Ran’s Aegis asks an agent to record the starting state before an edit 
 
 Ganyuan Ran 的 Aegis 要求代理在修改前記下原始狀態，完成後重新蒐集驗證資料。
 
-## Compared with Uday Sharma · 與 Uday Sharma 的作品比較
+## Compared with Uday Sharma — 與 Uday Sharma 的作品比較
 
 **udaysharmadev/Gravitas**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Ganyuan Ran · Verify a change · 驗證修改成效**
+**Ganyuan Ran — Verify a change · 驗證修改成效**
 
 Start with one failing date test. Confirm the report shows the original failure and a new passing run of that same test.
 
 用一個會失敗的日期測試試跑，確認報告同時列出原始失敗紀錄與修改後同一測試的通過紀錄。
 
-**Uday Sharma · Check evidence freshness · 確認證據時效**
+**Uday Sharma — Check evidence freshness · 確認證據時效**
 
 Change a test fixture after a successful run. Check that the earlier result no longer suffices until validation runs again.
 

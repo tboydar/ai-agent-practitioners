@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Dabing · Check handoff versions · 核對交接版本
+# Dabing — Check handoff versions · 核對交接版本
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Dabing](README.md) · [Ahmed Nagdy](../ahmed-nagdy/README.md)
 
@@ -15,7 +15,7 @@ Dabing’s collaboration kit separates production and review roles and asks both
 
 Dabing 的協作工具把製作與審查分派給不同角色，要求雙方開啟同一版本的交付成果。
 
-## Compared with Ahmed Nagdy · 與 Ahmed Nagdy 的作品比較
+## Compared with Ahmed Nagdy — 與 Ahmed Nagdy 的作品比較
 
 **amElnagdy/delegate-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Dabing · Check handoff versions · 核對交接版本**
+**Dabing — Check handoff versions · 核對交接版本**
 
 Hand off a revised proposal beside an older copy. Check the reviewer cites the current revision and returns comments to the original requester.
 
 交接一份新提案並保留舊版，確認審查者引用最新版本，且意見回到原本的委託人手上。
 
-**Ahmed Nagdy · Delegate testing only · 只委派測試工作**
+**Ahmed Nagdy — Delegate testing only · 只委派測試工作**
 
 Delegate only tests for a new validation rule. Check that the returned diff leaves application code untouched and awaits review.
 

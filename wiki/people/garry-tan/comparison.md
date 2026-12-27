@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Garry Tan · Test features in a browser · 實測功能行為
+# Garry Tan — Test features in a browser · 實測功能行為
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Garry Tan](README.md) · [Michael Denyer](../michael-denyer/README.md)
 
@@ -23,7 +23,7 @@ Garry Tan used gstack’s retro command to review a week of commits and code cha
 
 Garry Tan 用 gstack 的 retro 指令回顧三個專案一週內的提交紀錄與程式碼變更。
 
-## Compared with Michael Denyer · 與 Michael Denyer 的作品比較
+## Compared with Michael Denyer — 與 Michael Denyer 的作品比較
 
 **michael-denyer/pstack-claude**
 
@@ -50,13 +50,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Garry Tan · Test features in a browser · 實測功能行為**
+**Garry Tan — Test features in a browser · 實測功能行為**
 
 Try a saved-filter feature. Compare the reviewer’s predictions with what actually survives a browser reload.
 
 試做儲存篩選條件的功能，比對審查意見與瀏覽器重整後實際保留的設定。
 
-**Michael Denyer · Verify adapted project rules · 驗證調整後的專案規則**
+**Michael Denyer — Verify adapted project rules · 驗證調整後的專案規則**
 
 Try a small change to a form validator. Check that the change is verified against valid and invalid examples and that any project-specific review rule is traceable.
 

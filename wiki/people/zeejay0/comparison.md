@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Zeejay0 · Compare collage and illustration · 比較拼貼與插畫
+# Zeejay0 — Compare collage and illustration · 比較拼貼與插畫
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Zeejay0](README.md) · [Jim Liu](../jim-liu/README.md)
 
@@ -15,7 +15,7 @@ Zeejay0’s Gathered Scenes Zine offers a collage that retains the original phot
 
 Zeejay0 的拾景小誌提供兩條創作路徑，一種把原照保留在拼貼中，另一種取材自照片的情緒與主題，另繪插畫。
 
-## Compared with Jim Liu · 與 Jim Liu 的作品比較
+## Compared with Jim Liu — 與 Jim Liu 的作品比較
 
 **JimLiu/baoyu-skills**
 
@@ -50,13 +50,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Zeejay0 · Compare collage and illustration · 比較拼貼與插畫**
+**Zeejay0 — Compare collage and illustration · 比較拼貼與插畫**
 
 Use your own market photo in both modes. Check that the collage retains the photographed scene and the illustration conveys the same theme through new shapes.
 
 將自己拍攝的市場照片交給兩種模式，確認拼貼保留實景，插畫則用新造型表達相同主題。
 
-**Jim Liu · Plan illustrations by passage · 依段落規劃插圖**
+**Jim Liu — Plan illustrations by passage · 依段落規劃插圖**
 
 Give it an article with one process and one comparison. Verify that each illustration clarifies the surrounding paragraph while both use the same palette.
 
@@ -69,4 +69,4 @@ Give it an article with one process and one comparison. Verify that each illustr
   The marketplace metadata names Jim Liu (Baoyu) as owner and describes the skills as his shared workflows.<br>
   外掛市集資訊將 Jim Liu（寶玉）列為擁有者，並說明這是他分享的工作流程。
 
-[Editorial exercises · 編輯設計的練習](../../topics/attribution.md) · [Next · 延伸閱讀　Jim Liu × Gimi（米未可）](../jim-liu/comparison.md)
+[Editorial exercises · 編輯設計的練習](../../topics/attribution.md) · [Next · 延伸閱讀　Jim Liu × Gimi (米未可)](../jim-liu/comparison.md)

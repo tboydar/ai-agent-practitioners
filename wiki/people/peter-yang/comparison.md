@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Peter Yang · Explain with captions · 製作字幕解說
+# Peter Yang — Explain with captions · 製作字幕解說
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Peter Yang](README.md) · [Aaryan](../aaryan/README.md)
 
@@ -15,7 +15,7 @@ Peter Yang’s explainer workflow lets the author choose motion graphics, illust
 
 Peter Yang 的解說影片流程讓作者先挑選動態圖像、插畫或 3D 風格，再搭配旁白和一致的字幕。
 
-## Compared with Aaryan · 與 Aaryan 的作品比較
+## Compared with Aaryan — 與 Aaryan 的作品比較
 
 **Aaryan1524/Visualize**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Peter Yang · Explain with captions · 製作字幕解說**
+**Peter Yang — Explain with captions · 製作字幕解說**
 
 Adapt one paragraph about a lunar eclipse. Play the result without sound and check whether the captions and visuals still explain the sequence.
 
 把介紹月食的一段文字改成短片，靜音播放，檢查能否只靠字幕與畫面理解前後順序。
 
-**Aaryan · Explore a simulation · 操作互動模擬**
+**Aaryan — Explore a simulation · 操作互動模擬**
 
 Request an interactive sorting lesson. Step through a three-number input and check each visible swap against the narration.
 

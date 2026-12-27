@@ -55,3 +55,7 @@ This repository follows [Andrej Karpathy’s LLM Wiki pattern](https://gist.gith
 ```sh
 python3 scripts/wiki.py --check
 ```
+
+## License
+
+Original wiki prose and editorial content, including generated pages and the practice exercises, are licensed under [Creative Commons Attribution 4.0 International](LICENSE). The maintenance code in `scripts/` is licensed under the [MIT License](LICENSE-CODE). Third-party names, project titles, quoted material, metadata and upstream rankings remain with their authors and sources under their own terms; see [NOTICE](NOTICE) and the [source register](raw/README.md). This repository’s licenses do not relicense third-party work.

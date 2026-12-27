@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# 子圭时安 · Approve a sample card · 確認輪播樣圖
+# 子圭时安 — Approve a sample card · 確認輪播樣圖
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [子圭时安](README.md) · [ZhangJia](../zhangjia/README.md)
 
@@ -15,7 +15,7 @@
 
 子圭时安 先用十個問題釐清小紅書輪播圖的需求，再製作一張樣圖，等確認後才展開整組設計。
 
-## Compared with ZhangJia · 與 ZhangJia 的作品比較
+## Compared with ZhangJia — 與 ZhangJia 的作品比較
 
 **comeonzhj/Auto-Redbook-Skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**子圭时安 · Approve a sample card · 確認輪播樣圖**
+**子圭时安 — Approve a sample card · 確認輪播樣圖**
 
 Ask for a café guide and change the sample headline. Check every later card follows the approved typography.
 
 試做咖啡店指南，在樣圖階段調整標題字體，再檢查後續每張圖卡是否沿用確認過的字體。
 
-**ZhangJia · Lay out social cards · 排版社群圖卡**
+**ZhangJia — Lay out social cards · 排版社群圖卡**
 
 Format a recipe as a set of draft cards. Check that the ingredient quantities remain intact and each step fits on its card before publication.
 

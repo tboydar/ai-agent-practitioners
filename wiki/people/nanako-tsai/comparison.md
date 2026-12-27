@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Nanako Tsai · Repair narrative perspective · 修整敘事視角
+# Nanako Tsai — Repair narrative perspective · 修整敘事視角
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Nanako Tsai](README.md) · [Zoeus](../zoeus/README.md)
 
@@ -21,7 +21,7 @@ For the Threads post announcing version 0.12.0, Nanako Tsai reports that a sepia
 
 Nanako Tsai 記錄了 0.12.0 版 Threads 發布貼文的修改過程，經 sepia 審閱後只調整開頭與結尾，保留中間段落。
 
-## Compared with Zoeus · 與 Zoeus 的作品比較
+## Compared with Zoeus — 與 Zoeus 的作品比較
 
 **MrGeDiao/shuorenhua**
 
@@ -48,13 +48,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Nanako Tsai · Repair narrative perspective · 修整敘事視角**
+**Nanako Tsai — Repair narrative perspective · 修整敘事視角**
 
 Submit a scene that shifts viewpoint halfway through. Check that the revision restores a consistent narrator and preserves the sequence of events.
 
 提供一段中途轉換視角的場景，檢查改稿能否維持一致的敘事觀點，同時保留事件順序。
 
-**Zoeus · Trim a Chinese update · 精簡中文進度報告**
+**Zoeus — Trim a Chinese update · 精簡中文進度報告**
 
 Edit a weekly update with a conditional deadline. Confirm the shorter version retains both the date and the condition that could delay it.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Aaron Stannard · Test connected services · 測試服務整合
+# Aaron Stannard — Test connected services · 測試服務整合
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Aaron Stannard](README.md) · [Claire Novotny](../claire-novotny/README.md)
 
@@ -15,7 +15,7 @@ Aaron Stannard groups .NET testing techniques by the boundary under review, from
 
 Aaron Stannard 依測試範圍整理 .NET 測試方法，從單項快照比對到 Aspire 中多服務的整合測試都有涵蓋。
 
-## Compared with Claire Novotny · 與 Claire Novotny 的作品比較
+## Compared with Claire Novotny — 與 Claire Novotny 的作品比較
 
 **novotnyllc/dotnet-artisan**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Aaron Stannard · Test connected services · 測試服務整合**
+**Aaron Stannard — Test connected services · 測試服務整合**
 
 Connect a sample order service to a test mailbox. Place one order and verify that exactly one confirmation arrives with the right number.
 
 把訂單範例服務接到測試信箱。下一筆訂單後，核對是否只收到一封確認信，且訂單編號正確。
 
-**Claire Novotny · Route a .NET question · 分派 .NET 問題**
+**Claire Novotny — Route a .NET question · 分派 .NET 問題**
 
 Present a mobile display bug and a server validation bug. Check that each review cites the relevant layer of the application.
 

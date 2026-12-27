@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Ran Aroussi · Coordinate through issues · 透過議題分工
+# Ran Aroussi — Coordinate through issues · 透過議題分工
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Ran Aroussi](README.md) · [Siage](../siage/README.md)
 
@@ -15,7 +15,7 @@ Ran Aroussi’s CCPM carries a product requirement into GitHub issues. Parallel 
 
 Ran Aroussi 的 CCPM 把產品需求拆成 GitHub 議題，讓平行作業的成員能從議題看出各自負責的計畫範圍。
 
-## Compared with Siage · 與 Siage 的作品比較
+## Compared with Siage — 與 Siage 的作品比較
 
 **cjo4m06/mcp-shrimp-task-manager**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Ran Aroussi · Coordinate through issues · 透過議題分工**
+**Ran Aroussi — Coordinate through issues · 透過議題分工**
 
 Split a report feature into data and display work. Check whether each issue names its dependency and a visible completion condition.
 
 把報表功能拆成資料與畫面工作，確認每張議題都寫明相依項目和可觀察的完成條件。
 
-**Siage · Map task dependencies · 整理任務相依關係**
+**Siage — Map task dependencies · 整理任務相依關係**
 
 Plan a chart fed by a new API. Identify work that can start with sample data and the check that needs the live response.
 

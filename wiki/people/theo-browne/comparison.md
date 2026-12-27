@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Theo Browne · Stop before merging · 保留人工合併
+# Theo Browne — Stop before merging · 保留人工合併
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Theo Browne](README.md) · [Michael Denyer](../michael-denyer/README.md)
 
@@ -15,7 +15,7 @@ Theo Browne gives tstack two distinct stopping points for a pull request, one fo
 
 Theo Browne 在 tstack 設計了兩種 PR 處理流程，一種留待人工核准，另一種可自動合併。
 
-## Compared with Michael Denyer · 與 Michael Denyer 的作品比較
+## Compared with Michael Denyer — 與 Michael Denyer 的作品比較
 
 **michael-denyer/pstack-claude**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Theo Browne · Stop before merging · 保留人工合併**
+**Theo Browne — Stop before merging · 保留人工合併**
 
 Try full-stop on a sample change. Confirm that review findings are addressed and the PR remains open for its owner.
 
 用 full-stop 處理一筆範例變更，確認審查意見已處理，而且 PR 仍開啟等候負責人合併。
 
-**Michael Denyer · Verify adapted project rules · 驗證調整後的專案規則**
+**Michael Denyer — Verify adapted project rules · 驗證調整後的專案規則**
 
 Try a small change to a form validator. Check that the change is verified against valid and invalid examples and that any project-specific review rule is traceable.
 

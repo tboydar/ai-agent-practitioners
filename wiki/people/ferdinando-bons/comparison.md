@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Ferdinando Bons · Test startup positioning · 驗證新創定位
+# Ferdinando Bons — Test startup positioning · 驗證新創定位
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Ferdinando Bons](README.md) · [Francesco Mistero](../francesco-mistero/README.md)
 
@@ -15,7 +15,7 @@ Ferdinando Bons connects competitor comparisons and market positioning to a thir
 
 Ferdinando Bons 把競品比較與市場定位延伸成新產品前三十天的行動計畫。
 
-## Compared with Francesco Mistero · 與 Francesco Mistero 的作品比較
+## Compared with Francesco Mistero — 與 Francesco Mistero 的作品比較
 
 **Kappaemme-git/codex-first-customer-finder-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Ferdinando Bons · Test startup positioning · 驗證新創定位**
+**Ferdinando Bons — Test startup positioning · 驗證新創定位**
 
 Give the skill a booking app idea and two alternatives. Check that the first proposed experiment tests a claimed advantage over both.
 
 提供一個預約工具構想和兩個替代產品，檢查首項實驗能否驗證相較於兩者的優勢。
 
-**Francesco Mistero · Find early customers · 尋找首批客戶**
+**Francesco Mistero — Find early customers · 尋找首批客戶**
 
 Describe an invoicing app for freelancers. Reject a poor match and check the next report cites relevant needs from independent workers.
 

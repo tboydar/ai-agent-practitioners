@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Alireza Rezvani · Compile release notes · 彙整版本說明
+# Alireza Rezvani — Compile release notes · 彙整版本說明
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Alireza Rezvani](README.md) · [LIUwenhao](../liuwenhao/README.md)
 
@@ -17,7 +17,7 @@ Alireza Rezvani 的技能集依工作角色分類，其中包含版本紀錄產�
 
 **Tools & skills · 工具與技能**　Claude Code, changelog-generator, Conventional Commits
 
-## Compared with LIUwenhao · 與 LIUwenhao 的作品比較
+## Compared with LIUwenhao — 與 LIUwenhao 的作品比較
 
 **LB623/no-negative-echo**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Alireza Rezvani · Compile release notes · 彙整版本說明**
+**Alireza Rezvani — Compile release notes · 彙整版本說明**
 
 Provide a feature commit, a fix and a message missing its type. Confirm the first two appear under appropriate headings and the last is flagged for review.
 
 提供一筆新功能、一筆修正和一筆缺少類型的提交，確認前兩筆正確分類，最後一筆被標出來供人檢查。
 
-**LIUwenhao · Summarize accepted changes · 摘要定案變更**
+**LIUwenhao — Summarize accepted changes · 摘要定案變更**
 
 Give it a diff and two discarded proposals. Verify the title and summary describe only what the diff actually delivers.
 

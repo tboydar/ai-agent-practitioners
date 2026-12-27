@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Patrick · Plan one continuous take · 規劃一鏡到底
+# Patrick — Plan one continuous take · 規劃一鏡到底
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Patrick](README.md) · [Wei Yihao](../wei-yihao/README.md)
 
@@ -15,7 +15,7 @@ Patrick’s onetake plans a product film as a continuous camera move, carrying v
 
 Patrick 的 onetake 將產品短片規劃成一鏡到底，讓上一段功能展示的視覺元素延續到下一段。
 
-## Compared with Wei Yihao · 與 Wei Yihao 的作品比較
+## Compared with Wei Yihao — 與 Wei Yihao 的作品比較
 
 **Vincentwei1021/video-shotcraft**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Patrick · Plan one continuous take · 規劃一鏡到底**
+**Patrick — Plan one continuous take · 規劃一鏡到底**
 
 Show a list expanding into a detail view and returning to the selected row. Watch at half speed for abrupt cuts or a lost selection.
 
 展示清單展開為詳細畫面，再回到已選資料列的過程。用半速播放，檢查有沒有突然切鏡或選取狀態消失的情況。
 
-**Wei Yihao · Edit a launch sequence · 剪輯發表短片**
+**Wei Yihao — Edit a launch sequence · 剪輯發表短片**
 
 Use three screens from your own app. Slow down the feature reveal in the editor and check that the final title still appears at the intended moment.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Bhanu Namikaze · Prioritize SEO changes · 排列 SEO 改善順序
+# Bhanu Namikaze — Prioritize SEO changes · 排列 SEO 改善順序
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Bhanu Namikaze](README.md) · [Juan Camilo Auriti](../juan-camilo-auriti/README.md)
 
@@ -15,7 +15,7 @@ Bhanu Namikaze structures SEO findings around supporting evidence and expected i
 
 Bhanu Namikaze 把 SEO 發現、佐證與預期影響整理在一起，再依改善成本與效益排出優先順序。
 
-## Compared with Juan Camilo Auriti · 與 Juan Camilo Auriti 的作品比較
+## Compared with Juan Camilo Auriti — 與 Juan Camilo Auriti 的作品比較
 
 **Auriti-Labs/geo-optimizer-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Bhanu Namikaze · Prioritize SEO changes · 排列 SEO 改善順序**
+**Bhanu Namikaze — Prioritize SEO changes · 排列 SEO 改善順序**
 
 Review three pages with repeated titles. Check the report names the affected pages and explains why its first fix takes priority.
 
 檢查三個標題重複的頁面，確認報告列出受影響的網址，並交代首項修正為何優先。
 
-**Juan Camilo Auriti · Assess search readiness · 評估搜尋可讀性**
+**Juan Camilo Auriti — Assess search readiness · 評估搜尋可讀性**
 
 Add product markup to a test page and compare both reports. Check that the newly detected markup has evidence on the page.
 

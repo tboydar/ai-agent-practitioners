@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Jakub Krehel · Review text at larger sizes · 檢查放大後的文字
+# Jakub Krehel — Review text at larger sizes · 檢查放大後的文字
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Jakub Krehel](README.md) · [Emil Kowalski](../emil-kowalski/README.md)
 
@@ -15,7 +15,7 @@ Jakub Krehel pairs whole-screen reviews with a typography skill that examines li
 
 Jakub Krehel 的技能集涵蓋整體畫面審查，也能專門檢查文字換行、間距與截斷方式。
 
-## Compared with Emil Kowalski · 與 Emil Kowalski 的作品比較
+## Compared with Emil Kowalski — 與 Emil Kowalski 的作品比較
 
 **emilkowalski/skills**
 
@@ -50,13 +50,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Jakub Krehel · Review text at larger sizes · 檢查放大後的文字**
+**Jakub Krehel — Review text at larger sizes · 檢查放大後的文字**
 
 Try a settings page with long labels and larger text enabled. Check that each label stays readable and remains visually paired with its switch.
 
 在設定頁放入較長的標籤並放大文字，檢查每個標籤能否完整閱讀，也能一眼看出對應的開關。
 
-**Emil Kowalski · Compare interface easing · 比較介面緩動效果**
+**Emil Kowalski — Compare interface easing · 比較介面緩動效果**
 
 Try two versions of a drawer with the same duration but different easing. Compare recordings to see which one responds sooner to a tap.
 

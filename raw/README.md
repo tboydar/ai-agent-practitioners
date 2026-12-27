@@ -14,6 +14,11 @@ Captured 13 December 2026 in Taiwan. These files contain public identifiers, nor
 | [github.jsonl](github.jsonl) | Public GitHub revisions and inspected paths on 2026-12-13. Use the recorded revision for attribution. 預設分支的公開版本、封存狀態與查閱的檔案。 |
 | [initial.jsonl](initial.jsonl) | Selected root commits used to cross-check weaker credits. 為交叉比對署名而查閱的部分初版提交。 |
 
+### Correction · 更正（2026-12-27）
+
+- `paul-nameless/tg`: the inspected `files` list now includes `readme.md` at the pinned revision `a6b5e7a61c2cbfe121a26c03b23a8a8ffb4bfe9a`. The file existed at that revision; the initial capture omitted it. The revision and other inspected paths are unchanged.<br>
+  `paul-nameless/tg` 的查核清單在固定版本 `a6b5e7a61c2cbfe121a26c03b23a8a8ffb4bfe9a` 補列 `readme.md`。該檔在當時已存在，初次擷取漏列；版本與其他查核路徑不變。
+
 ## Reproduce the inventory · 重建清單
 
 1. Use the [documented public API](https://www.skillleaderboard.com/developers). Read repository pages in rank order. For the file list, narrow searches by repository or path fragment and combine the results by exact repository and path. Keep only pages carrying the same snapshot date.<br>

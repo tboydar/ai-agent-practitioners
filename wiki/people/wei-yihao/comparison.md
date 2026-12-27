@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Wei Yihao · Edit a launch sequence · 剪輯發表短片
+# Wei Yihao — Edit a launch sequence · 剪輯發表短片
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Wei Yihao](README.md) · [Patrick](../patrick/README.md)
 
@@ -17,7 +17,7 @@ Wei Yihao 的 video-shotcraft 從運鏡素材庫挑選適合的動作來規劃�
 
 **Tools & skills · 工具與技能**　video-shotcraft, Remotion, Motion Workbench
 
-## Compared with Patrick · 與 Patrick 的作品比較
+## Compared with Patrick — 與 Patrick 的作品比較
 
 **feitangyuan/onetake**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Wei Yihao · Edit a launch sequence · 剪輯發表短片**
+**Wei Yihao — Edit a launch sequence · 剪輯發表短片**
 
 Use three screens from your own app. Slow down the feature reveal in the editor and check that the final title still appears at the intended moment.
 
 提供自家應用程式的三個畫面，在編輯器放慢展示功能的鏡頭，確認片尾標題仍在預定時間出現。
 
-**Patrick · Plan one continuous take · 規劃一鏡到底**
+**Patrick — Plan one continuous take · 規劃一鏡到底**
 
 Show a list expanding into a detail view and returning to the selected row. Watch at half speed for abrupt cuts or a lost selection.
 

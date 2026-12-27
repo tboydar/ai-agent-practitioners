@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# tt-a1i · Explore a change path · 探索變更路徑
+# tt-a1i — Explore a change path · 探索變更路徑
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [tt-a1i](README.md) · [Nico Bailon](../nico-bailon/README.md)
 
@@ -17,7 +17,7 @@ tt-a1i 的 Archify 讓讀者在互動圖中選取元件，再沿著連線追蹤�
 
 **Tools & skills · 工具與技能**　archify, archify-pr, HTML
 
-## Compared with Nico Bailon · 與 Nico Bailon 的作品比較
+## Compared with Nico Bailon — 與 Nico Bailon 的作品比較
 
 **nicobailon/visual-explainer**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**tt-a1i · Explore a change path · 探索變更路徑**
+**tt-a1i — Explore a change path · 探索變更路徑**
 
 Diagram a change that routes email through a queue. Follow the new route and verify that the producer, queue and consumer appear in order.
 
 將改用佇列寄信的變更畫成圖，沿新路徑檢查生產者、佇列、消費者是否依序出現。
 
-**Nico Bailon · Explain changes in HTML · 用網頁說明變更**
+**Nico Bailon — Explain changes in HTML · 用網頁說明變更**
 
 Compare a feature plan with a patch that omits one requirement. Verify that the page makes the omission visible beside the completed work.
 

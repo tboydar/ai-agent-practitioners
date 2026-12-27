@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Son Nguyen · Monitor multiple sessions · 監看多個工作階段
+# Son Nguyen — Monitor multiple sessions · 監看多個工作階段
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Son Nguyen](README.md) · [Marcus Vorwaller](../marcus-vorwaller/README.md)
 
@@ -15,7 +15,7 @@ Son Nguyen’s Agent Monitor displays Claude Code, Cursor and Codex sessions in 
 
 Son Nguyen 的 Agent Monitor 將 Claude Code、Cursor 和 Codex 工作階段放在本機儀表板上，方便同時追蹤多個代理。
 
-## Compared with Marcus Vorwaller · 與 Marcus Vorwaller 的作品比較
+## Compared with Marcus Vorwaller — 與 Marcus Vorwaller 的作品比較
 
 **marcus/sidecar**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Son Nguyen · Monitor multiple sessions · 監看多個工作階段**
+**Son Nguyen — Monitor multiple sessions · 監看多個工作階段**
 
 Start two sample tasks with different names. Match each tool event to its session and record when the shorter task finishes.
 
 建立兩個名稱不同的測試任務，將工具事件對回各自的工作階段，記錄較短任務完成的時刻。
 
-**Marcus Vorwaller · Inspect the actual diff · 檢查實際檔案差異**
+**Marcus Vorwaller — Inspect the actual diff · 檢查實際檔案差異**
 
 Ask for a single label change. Inspect the diff for accidental edits outside the component.
 

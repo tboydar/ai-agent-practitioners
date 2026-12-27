@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Trystan Sarrade · Measure a user journey · 量測使用者操作流程
+# Trystan Sarrade — Measure a user journey · 量測使用者操作流程
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Trystan Sarrade](README.md) · [MC Dean](../mc-dean/README.md)
 
@@ -15,7 +15,7 @@ Trystan Sarrade turns the number of actions in a product journey into a testable
 
 Trystan Sarrade 將產品流程中的操作次數設為可測試的上限，並在推出後檢視功能採用情形。
 
-## Compared with MC Dean · 與 MC Dean 的作品比較
+## Compared with MC Dean — 與 MC Dean 的作品比較
 
 **Owl-Listener/designer-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Trystan Sarrade · Measure a user journey · 量測使用者操作流程**
+**Trystan Sarrade — Measure a user journey · 量測使用者操作流程**
 
 Set a four-click limit for inviting a teammate. Walk through the flow and check whether a newly added confirmation exceeds that limit.
 
 將邀請隊友的流程上限定為四次點擊，實際走一遍，確認新增的確認步驟是否超出上限。
 
-**MC Dean · Choose a design method · 挑選設計方法**
+**MC Dean — Choose a design method · 挑選設計方法**
 
 Start with three user interview notes. Check that the chosen skill turns observations into findings before proposing a screen redesign.
 

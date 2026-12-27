@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Song Xinyang · Catalog publication updates · 整理發表後更新
+# Song Xinyang — Catalog publication updates · 整理發表後更新
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Song Xinyang](README.md) · [Benyou Wang](../benyou-wang/README.md)
 
@@ -15,7 +15,7 @@ Song Xinyang co-authored a medical imaging resource that includes research gover
 
 Song Xinyang 共同編寫的醫學影像資源在文件導覽中納入研究治理與發表後維護。
 
-## Compared with Benyou Wang · 與 Benyou Wang 的作品比較
+## Compared with Benyou Wang — 與 Benyou Wang 的作品比較
 
 **FreedomIntelligence/OpenClaw-Medical-Skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Song Xinyang · Catalog publication updates · 整理發表後更新**
+**Song Xinyang — Catalog publication updates · 整理發表後更新**
 
 Make a document inventory for a journal club. Verify that submission notes and post-publication updates have separate entries and clear source links.
 
 為讀書會整理文件清冊，確認投稿說明與發表後更新各自列項並附有明確的來源連結。
 
-**Benyou Wang · Catalog medical references · 編目醫學參考資料**
+**Benyou Wang — Catalog medical references · 編目醫學參考資料**
 
 Prepare a bibliography entry for the collection. Check the author list and license link against the original project before sharing the record.
 

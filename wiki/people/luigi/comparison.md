@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Luigi · Inspect a tool contract · 檢視工具的欄位約定
+# Luigi — Inspect a tool contract · 檢視工具的欄位約定
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Luigi](README.md) · [Fatih Kadir Akın](../fatih-kadir-akın/README.md)
 
@@ -15,7 +15,7 @@ Luigi is a co-creator of mcp-use. The shared framework includes an Inspector for
 
 Luigi 是 mcp-use 的共同創作者。團隊在框架中提供 Inspector，讓開發者檢視服務如何描述工具與回傳資料。
 
-## Compared with Fatih Kadir Akın · 與 Fatih Kadir Akın 的作品比較
+## Compared with Fatih Kadir Akın — 與 Fatih Kadir Akın 的作品比較
 
 **f/mcptools**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Luigi · Inspect a tool contract · 檢視工具的欄位約定**
+**Luigi — Inspect a tool contract · 檢視工具的欄位約定**
 
 Inspect a sample event lookup. Compare its declared inputs with the fields supplied by a test client and flag any mismatch.
 
 檢視範例活動查詢，把宣告的輸入與測試用戶端提供的欄位逐一比對，標出差異。
 
-**Fatih Kadir Akın · Inspect MCP in a terminal · 從終端機檢視 MCP**
+**Fatih Kadir Akın — Inspect MCP in a terminal · 從終端機檢視 MCP**
 
 Read the inventory of a sample notes service. Identify a readable resource and a callable tool and explain what input each expects.
 

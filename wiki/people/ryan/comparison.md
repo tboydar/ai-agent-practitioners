@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Ryan · Explain with moving parts · 用可操作零件解說
+# Ryan — Explain with moving parts · 用可操作零件解說
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Ryan](README.md) · [Aaryan](../aaryan/README.md)
 
@@ -17,7 +17,7 @@ Ryan 的 Anatomy 把概念做成可操作的物件，透過 SVG 或 3D 零件呈
 
 **Tools & skills · 工具與技能**　anatomy, SVG, HTML, React
 
-## Compared with Aaryan · 與 Aaryan 的作品比較
+## Compared with Aaryan — 與 Aaryan 的作品比較
 
 **Aaryan1524/Visualize**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Ryan · Explain with moving parts · 用可操作零件解說**
+**Ryan — Explain with moving parts · 用可操作零件解說**
 
 Model a queue with three numbered items. Remove the first item and verify that the other two advance without changing their order.
 
 用三個編號物件示範佇列。移除第一個物件後，確認其餘兩個依原順序前進。
 
-**Aaryan · Explore a simulation · 操作互動模擬**
+**Aaryan — Explore a simulation · 操作互動模擬**
 
 Request an interactive sorting lesson. Step through a three-number input and check each visible swap against the narration.
 

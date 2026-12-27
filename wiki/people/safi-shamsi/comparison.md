@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Safi Shamsi · Trace dependency evidence · 追查相依關係的依據
+# Safi Shamsi — Trace dependency evidence · 追查相依關係的依據
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Safi Shamsi](README.md) · [Yuxiang Lin](../yuxiang-lin/README.md)
 
@@ -17,7 +17,7 @@ Safi Shamsi 建立了 Graphify 最初的圖譜處理流程。圖上每條連線�
 
 **Tools & skills · 工具與技能**　graphify, graphify path, graphify explain
 
-## Compared with Yuxiang Lin · 與 Yuxiang Lin 的作品比較
+## Compared with Yuxiang Lin — 與 Yuxiang Lin 的作品比較
 
 **Egonex-AI/Understand-Anything**
 
@@ -46,13 +46,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Safi Shamsi · Trace dependency evidence · 追查相依關係的依據**
+**Safi Shamsi — Trace dependency evidence · 追查相依關係的依據**
 
 Trace a checkout request to the invoice module. Pick one link of each kind and check what in the source supports it.
 
 從結帳請求追到發票模組，分別挑一條直接擷取與推論的連線，回到原始資料核對依據。
 
-**Yuxiang Lin · Tour an unfamiliar codebase · 導覽陌生專案**
+**Yuxiang Lin — Tour an unfamiliar codebase · 導覽陌生專案**
 
 Open a small unfamiliar app and follow a guided tour from a button to its handler. Verify the route by opening the two files.
 
@@ -63,8 +63,8 @@ Open a small unfamiliar app and follow a guided tour from a button to its handle
 - **Safi Shamsi** · [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify/blob/464e551a0dea57f821965c5b2085ab0aa99dfc53/README.md) · [Source · 出處](https://github.com/Graphify-Labs/graphify/commit/77966a76225725c1b492c9ac9ad77949f656c504) · [safishamsi](https://github.com/safishamsi)<br>
   Shamsi authored Graphify’s initial graph pipeline and lists Graphify in his public profile. Graphify Labs publishes it.<br>
   Safi Shamsi 提交 Graphify 第一版圖譜處理流程，並在個人頁列出這項作品。專案由 Graphify Labs 發布。
-- **Yuxiang Lin** · [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything/blob/0d4ee57b5a517e674684ed7a14e027924878b1c2/README.md) · [Source · 出處](https://github.com/Lum1104) · [Lum1104](https://github.com/Lum1104)<br>
-  Lin identifies himself as the original creator and lead maintainer. EgonexAI now hosts the project.<br>
-  Yuxiang Lin 在個人頁說明自己是原創者與主要維護者。專案目前由 EgonexAI 管理。
+- **Yuxiang Lin** · [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything/blob/0d4ee57b5a517e674684ed7a14e027924878b1c2/README.md) · [Source · 出處](https://github.com/Lum1104/Lum1104/blob/362616b248fbaf50f136556b593801c66d5c3e2c/README.md) · [Lum1104](https://github.com/Lum1104)<br>
+  Lin identifies himself as the original creator and current main maintainer in his profile README. The project is now maintained under KnowifyLab.<br>
+  Yuxiang Lin 在個人檔案的 README 自述為原創者與現任主要維護者。專案目前由 KnowifyLab 維護。
 
 [Editorial exercises · 編輯設計的練習](../../topics/attribution.md) · [Next · 延伸閱讀　Yuxiang Lin × Safi Shamsi](../yuxiang-lin/comparison.md)

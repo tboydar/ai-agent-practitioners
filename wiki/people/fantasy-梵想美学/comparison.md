@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# FANTASY 梵想美学 · Plan continuous shots · 規劃連貫鏡頭
+# FANTASY 梵想美学 — Plan continuous shots · 規劃連貫鏡頭
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [FANTASY 梵想美学](README.md) · [废才 Feicai](../废才-feicai/README.md)
 
@@ -15,7 +15,7 @@ FANTASY 梵想美学 organizes camera position, lighting and continuity into thr
 
 FANTASY 梵想美学 先在三格或九格分鏡中安排機位、光線與鏡頭連貫性，再撰寫影片提示詞。
 
-## Compared with 废才 Feicai · 與 废才 Feicai 的作品比較
+## Compared with 废才 Feicai — 與 废才 Feicai 的作品比較
 
 **feicaiclub/video-spec-builder**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**FANTASY 梵想美学 · Plan continuous shots · 規劃連貫鏡頭**
+**FANTASY 梵想美学 — Plan continuous shots · 規劃連貫鏡頭**
 
 Storyboard a cyclist passing a café. Check that the rider moves in the same screen direction in all three frames.
 
 把單車騎過咖啡店的過程畫成三格分鏡，確認車子在每格畫面中的移動方向一致。
 
-**废才 Feicai · Time a shot list · 安排鏡頭秒數**
+**废才 Feicai — Time a shot list · 安排鏡頭秒數**
 
 Plan a fifteen-second café tour. Add up the shot durations and check that each cut has a named destination.
 

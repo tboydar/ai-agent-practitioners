@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# bigfly sun · Control slide density · 控制簡報資訊密度
+# bigfly sun — Control slide density · 控制簡報資訊密度
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [bigfly sun](README.md) · [forguse MA](../forguse-ma/README.md)
 
@@ -15,7 +15,7 @@ bigfly sun separates research, outline and layout planning across agents and giv
 
 bigfly sun 讓不同代理分別負責研究、大綱與版面規劃，並為每張投影片設定資訊密度上限。
 
-## Compared with forguse MA · 與 forguse MA 的作品比較
+## Compared with forguse MA — 與 forguse MA 的作品比較
 
 **forguse/ref-to-pptx-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**bigfly sun · Control slide density · 控制簡報資訊密度**
+**bigfly sun — Control slide density · 控制簡報資訊密度**
 
 Provide a dense page of survey findings. Check the exported deck for overlapping labels and compare each slide with its planned content limit.
 
 提供一頁資訊密集的調查結果，檢查簡報文字是否重疊，再比對每頁的內容是否超出規劃上限。
 
-**forguse MA · Match a slide reference · 比對參考簡報**
+**forguse MA — Match a slide reference · 比對參考簡報**
 
 Use a two-column reference slide. Compare the exported columns with the preview and edit one heading to check text wrapping.
 

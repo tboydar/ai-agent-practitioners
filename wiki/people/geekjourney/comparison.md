@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# geekjourney · Preview a WeChat draft · 預覽微信文章草稿
+# geekjourney — Preview a WeChat draft · 預覽微信文章草稿
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [geekjourney](README.md) · [Jim Liu](../jim-liu/README.md)
 
@@ -15,7 +15,7 @@ geekjourney’s md2wechat puts a preview between a Markdown draft and the WeChat
 
 geekjourney 的 md2wechat 在 Markdown 稿件存入微信公眾號草稿箱前提供預覽，讓封面、內文插圖和文章排版能一起檢查。
 
-## Compared with Jim Liu · 與 Jim Liu 的作品比較
+## Compared with Jim Liu — 與 Jim Liu 的作品比較
 
 **JimLiu/baoyu-skills**
 
@@ -50,13 +50,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**geekjourney · Preview a WeChat draft · 預覽微信文章草稿**
+**geekjourney — Preview a WeChat draft · 預覽微信文章草稿**
 
 Preview a post with a numbered list and two figures. Check the numbering and captions on a narrow screen before saving the draft.
 
 預覽含有編號清單和兩張圖的文章，先在窄螢幕核對編號與圖說，再儲存草稿。
 
-**Jim Liu · Plan illustrations by passage · 依段落規劃插圖**
+**Jim Liu — Plan illustrations by passage · 依段落規劃插圖**
 
 Give it an article with one process and one comparison. Verify that each illustration clarifies the surrounding paragraph while both use the same palette.
 
@@ -69,4 +69,4 @@ Give it an article with one process and one comparison. Verify that each illustr
   The marketplace metadata names Jim Liu (Baoyu) as owner and describes the skills as his shared workflows.<br>
   外掛市集資訊將 Jim Liu（寶玉）列為擁有者，並說明這是他分享的工作流程。
 
-[Editorial exercises · 編輯設計的練習](../../topics/attribution.md) · [Next · 延伸閱讀　Jim Liu × Gimi（米未可）](../jim-liu/comparison.md)
+[Editorial exercises · 編輯設計的練習](../../topics/attribution.md) · [Next · 延伸閱讀　Jim Liu × Gimi (米未可)](../jim-liu/comparison.md)

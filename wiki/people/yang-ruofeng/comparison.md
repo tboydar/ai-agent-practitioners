@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Yang Ruofeng · Coordinate research and review · 協調研究與審查
+# Yang Ruofeng — Coordinate research and review · 協調研究與審查
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Yang Ruofeng](README.md) · [Bryce Wang](../bryce-wang/README.md)
 
@@ -15,7 +15,7 @@ Yang Ruofeng’s ARIS gives a coordinating agent responsibility for deliverables
 
 Yang Ruofeng 的 ARIS 由主代理追蹤交付項目，其他代理同步處理實驗與寫作，並透過專案檔案交換資訊。
 
-## Compared with Bryce Wang · 與 Bryce Wang 的作品比較
+## Compared with Bryce Wang — 與 Bryce Wang 的作品比較
 
 **brycewang-stanford/Auto-Empirical-Research-Skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Yang Ruofeng · Coordinate research and review · 協調研究與審查**
+**Yang Ruofeng — Coordinate research and review · 協調研究與審查**
 
 Update a result in a small benchmark study. Check whether the next draft and the independent review both use the revised figure and point to its source.
 
 更新一項小型效能評測的數據，確認下一版稿件和獨立審查都採用新數值，並標明來源。
 
-**Bryce Wang · Verify empirical results · 核實實證結果**
+**Bryce Wang — Verify empirical results · 核實實證結果**
 
 Use a synthetic survey with one missing response. Recalculate the mean by hand and verify that the report gives both the right value and the number of valid responses.
 

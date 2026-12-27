@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Rainman · Translate a structured ebook · 翻譯有章節的電子書
+# Rainman — Translate a structured ebook · 翻譯有章節的電子書
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Rainman](README.md) · [Virgilio Junior](../virgilio-junior/README.md)
 
@@ -15,7 +15,7 @@ Rainman splits book translation across agents, merges the sections and uses Pand
 
 Rainman 將書籍翻譯分派給多個代理，合併各節後透過 Pandoc 與 Calibre 重建目錄並輸出電子書。
 
-## Compared with Virgilio Junior · 與 Virgilio Junior 的作品比較
+## Compared with Virgilio Junior — 與 Virgilio Junior 的作品比較
 
 **virgiliojr94/book-to-skill**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Rainman · Translate a structured ebook · 翻譯有章節的電子書**
+**Rainman — Translate a structured ebook · 翻譯有章節的電子書**
 
 Translate a short EPUB you wrote with a footnote in each chapter. Open every contents link and verify that the notes remain with the right chapters.
 
 翻譯一本自寫且每章都有註腳的短篇 EPUB，逐一開啟目錄連結，確認註腳仍在正確章節。
 
-**Virgilio Junior · Consult rules by chapter · 依章節查詢準則**
+**Virgilio Junior — Consult rules by chapter · 依章節查詢準則**
 
 Use a handbook you wrote with an exception in chapter three. Ask when the exception applies and verify that the answer points to that chapter.
 

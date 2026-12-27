@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Nathan Brake · Resume parallel agent work · 接續平行代理任務
+# Nathan Brake — Resume parallel agent work · 接續平行代理任務
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Nathan Brake](README.md) · [Gaurav Gosain](../gaurav-gosain/README.md)
 
@@ -15,7 +15,7 @@ Nathan Brake’s Agent of Empires gives coding agents persistent sessions and ca
 
 Nathan Brake 的 Agent of Empires 為程式代理保留工作階段，也能讓各任務使用獨立分支，方便切換專案後接續工作。
 
-## Compared with Gaurav Gosain · 與 Gaurav Gosain 的作品比較
+## Compared with Gaurav Gosain — 與 Gaurav Gosain 的作品比較
 
 **Gaurav-Gosain/tuios**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Nathan Brake · Resume parallel agent work · 接續平行代理任務**
+**Nathan Brake — Resume parallel agent work · 接續平行代理任務**
 
 Use two sample branches for unrelated changes. Resume each session and confirm that its summary refers to the correct branch.
 
 把兩項無關的變更放到兩個測試分支，接續各自的工作階段，確認摘要指向正確分支。
 
-**Gaurav Gosain · Arrange terminal panes · 排列終端機窗格**
+**Gaurav Gosain — Arrange terminal panes · 排列終端機窗格**
 
 Put test output beside an editor. Switch workspaces and check that the output remains visible when you return.
 

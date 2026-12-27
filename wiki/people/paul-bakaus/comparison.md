@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Paul Bakaus · Audit an existing interface · 檢查既有介面
+# Paul Bakaus — Audit an existing interface · 檢查既有介面
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Paul Bakaus](README.md) · [Hassan El Mghari](../hassan-el-mghari/README.md)
 
@@ -17,7 +17,7 @@ Paul Bakaus 在 Impeccable 裡把易用性評析與技術檢查分開，方便�
 
 **Tools & skills · 工具與技能**　impeccable, critique, audit
 
-## Compared with Hassan El Mghari · 與 Hassan El Mghari 的作品比較
+## Compared with Hassan El Mghari — 與 Hassan El Mghari 的作品比較
 
 **Nutlope/hallmark**
 
@@ -46,13 +46,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Paul Bakaus · Audit an existing interface · 檢查既有介面**
+**Paul Bakaus — Audit an existing interface · 檢查既有介面**
 
 Review a sign-up form with faint labels. Darken the labels and repeat the audit to see which findings clear and which still need design work.
 
 檢視欄位標籤過淡的註冊表單。加深文字顏色再檢查一次，分辨哪些問題已排除、哪些仍需調整設計。
 
-**Hassan El Mghari · Test a visual theme · 測試視覺主題**
+**Hassan El Mghari — Test a visual theme · 測試視覺主題**
 
 Use a pricing page with three plans. Switch themes and confirm the selected plan, prices and primary action remain easy to distinguish on a phone.
 

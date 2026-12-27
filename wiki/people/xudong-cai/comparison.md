@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Xudong Cai · Align claims with experiments · 核對主張與實驗結果
+# Xudong Cai — Align claims with experiments · 核對主張與實驗結果
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Xudong Cai](README.md) · [Cheng-I Wu](../cheng-i-wu/README.md)
 
@@ -15,7 +15,7 @@ Xudong Cai adapted Peng Sida’s public study notes into section-specific writin
 
 Xudong Cai 將彭思達公開的學習筆記整理成分章節的論文寫作指南，並納入主張與證據是否相符的檢查。
 
-## Compared with Cheng-I Wu · 與 Cheng-I Wu 的作品比較
+## Compared with Cheng-I Wu — 與 Cheng-I Wu 的作品比較
 
 **Imbad0202/academic-research-skills**
 
@@ -50,13 +50,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Xudong Cai · Align claims with experiments · 核對主張與實驗結果**
+**Xudong Cai — Align claims with experiments · 核對主張與實驗結果**
 
 Provide an abstract that generalizes a result from one dataset. Check that the revision limits the claim to the tested data and cites the right experiment.
 
 提供一份把單一資料集結果推廣到所有情況的摘要，確認修訂稿將結論限定在測試資料範圍內，並指向正確實驗。
 
-**Cheng-I Wu · Check citation support · 核對引文佐證**
+**Cheng-I Wu — Check citation support · 核對引文佐證**
 
 Provide two claims that cite the same paper but only one supported passage. Verify that the review identifies the unsupported claim and points to the relevant text.
 

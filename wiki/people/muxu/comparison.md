@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# muxu · Trace supply constraints · 追查供應瓶頸
+# muxu — Trace supply constraints · 追查供應瓶頸
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [muxu](README.md) · [Alex Yang](../alex-yang/README.md)
 
@@ -15,7 +15,7 @@ muxu adapts Serenity’s public research approach into a supply-chain map that c
 
 muxu 將 Serenity 公開的研究方式整理成供應鏈分析流程，把產業需求、產能限制與公司公告連在一起。
 
-## Compared with Alex Yang · 與 Alex Yang 的作品比較
+## Compared with Alex Yang — 與 Alex Yang 的作品比較
 
 **himself65/finance-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**muxu · Trace supply constraints · 追查供應瓶頸**
+**muxu — Trace supply constraints · 追查供應瓶頸**
 
 Choose a fictional industry scenario and two public reports. Check that each proposed bottleneck has a cited source or an uncertainty label.
 
 設定一個假想的產業情境並提供兩份公開報告，核對每個可能的瓶頸是否附有出處，或註明仍待確認。
 
-**Alex Yang · Compare valuation assumptions · 比較估值假設**
+**Alex Yang — Compare valuation assumptions · 比較估值假設**
 
 Compare two hypothetical company reports and check that each estimate identifies the period, currency and assumptions it uses.
 

@@ -488,7 +488,7 @@
 | [docwriter-org/plain-writing-skill](../skills/plain-writing-skill/README.md) | [plain-writing-skill](../skills/plain-writing-skill/README.md) | Clarify a dense paragraph · 改寫難懂的段落 |
 | [MobiusQuant/OpenMobius-skill](../skills/openmobius-skill/README.md) | [OpenMobius-skill](../skills/openmobius-skill/README.md) | Compare chart interpretations · 比較不同的圖表解讀方式 |
 | [leenbj/novel-creator-skill](../skills/novel-creator-skill/README.md) | [novel-creator-skill](../skills/novel-creator-skill/README.md) | Track character continuity across chapters · 核對小說各章的人物設定 |
-| [GiMi-Xiaomi/gimi-illustration-skill](../people/gimi-米未可/README.md) | [Gimi（米未可）](../people/gimi-米未可/README.md) | Sketch an illustration for a narration · 替旁白構思插圖 |
+| [GiMi-Xiaomi/gimi-illustration-skill](../people/gimi-米未可/README.md) | [Gimi (米未可)](../people/gimi-米未可/README.md) | Sketch an illustration for a narration · 替旁白構思插圖 |
 | [TingxiYu/academic-figure-skill](../skills/academic-figure-skill/README.md) | [academic-figure-skill](../skills/academic-figure-skill/README.md) | Check chart legibility at print size · 按印刷尺寸檢查圖表可讀性 |
 | [88lin/computer-repair-skill](../people/88lin/README.md) | [88lin](../people/88lin/README.md) | Organize a computer maintenance checklist · 整理電腦保養清單 |
 | [daha1216/dsh-adult-tension](../skills/dsh-adult-tension/README.md) | [dsh-adult-tension](../skills/dsh-adult-tension/README.md) | Explore branching fictional dialogue · 設計互動小說的對話分支 |

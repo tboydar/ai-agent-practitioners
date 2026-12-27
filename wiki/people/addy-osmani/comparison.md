@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Addy Osmani · Check evidence against specifications · 依規格核對驗證結果
+# Addy Osmani — Check evidence against specifications · 依規格核對驗證結果
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Addy Osmani](README.md) · [Jesse Vincent](../jesse-vincent/README.md)
 
@@ -17,7 +17,7 @@ Addy Osmani 在工程技能中列出代理常見的省略步驟，並寫明遇�
 
 **Tools & skills · 工具與技能**　source-driven-development, code-review-and-quality
 
-## Compared with Jesse Vincent · 與 Jesse Vincent 的作品比較
+## Compared with Jesse Vincent — 與 Jesse Vincent 的作品比較
 
 **obra/superpowers**
 
@@ -52,13 +52,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Addy Osmani · Check evidence against specifications · 依規格核對驗證結果**
+**Addy Osmani — Check evidence against specifications · 依規格核對驗證結果**
 
 Ask for a small change under a tight deadline. Check that the review still ties each acceptance condition to a test result or an explicit gap.
 
 要求限時完成一項小修改，檢查審查結果是否仍為每項驗收條件附上測試結果，或明確指出未驗證之處。
 
-**Jesse Vincent · Plan testable changes · 規劃可驗證的修改**
+**Jesse Vincent — Plan testable changes · 規劃可驗證的修改**
 
 Give the agent an approved undo design. Look for a test that fails before the edit and passes after it.
 

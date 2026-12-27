@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Uday Sharma · Check evidence freshness · 確認證據時效
+# Uday Sharma — Check evidence freshness · 確認證據時效
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Uday Sharma](README.md) · [Ganyuan Ran](../ganyuan-ran/README.md)
 
@@ -15,7 +15,7 @@ Uday Sharma’s Gravitas records an agreed scope and acceptance criteria alongsi
 
 Uday Sharma 的 Gravitas 把約定範圍、驗收條件與驗證紀錄放在一起，方便追查完成判斷的依據。
 
-## Compared with Ganyuan Ran · 與 Ganyuan Ran 的作品比較
+## Compared with Ganyuan Ran — 與 Ganyuan Ran 的作品比較
 
 **GanyuanRan/Aegis**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Uday Sharma · Check evidence freshness · 確認證據時效**
+**Uday Sharma — Check evidence freshness · 確認證據時效**
 
 Change a test fixture after a successful run. Check that the earlier result no longer suffices until validation runs again.
 
 測試通過後再改動測試資料，確認舊結果無法直接作為完成依據，必須重新驗證。
 
-**Ganyuan Ran · Verify a change · 驗證修改成效**
+**Ganyuan Ran — Verify a change · 驗證修改成效**
 
 Start with one failing date test. Confirm the report shows the original failure and a new passing run of that same test.
 

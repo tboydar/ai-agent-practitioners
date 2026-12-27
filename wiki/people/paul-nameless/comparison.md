@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Paul Nameless · Read multilingual chats · 閱讀多語對話
+# Paul Nameless — Read multilingual chats · 閱讀多語對話
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Paul Nameless](README.md) · [Dmitrii Korotovskii](../dmitrii-korotovskii/README.md)
 
@@ -15,7 +15,7 @@ Paul Nameless’s tg brings Telegram to a Python terminal client with optional s
 
 Paul Nameless 的 tg 是以 Python 製作的 Telegram 終端機用戶端，可選用從右至左書寫的文字支援。
 
-## Compared with Dmitrii Korotovskii · 與 Dmitrii Korotovskii 的作品比較
+## Compared with Dmitrii Korotovskii — 與 Dmitrii Korotovskii 的作品比較
 
 **korotovsky/slack-mcp-server**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Paul Nameless · Read multilingual chats · 閱讀多語對話**
+**Paul Nameless — Read multilingual chats · 閱讀多語對話**
 
 Open a test chat with Arabic and English lines. Check the reading order and placement of numbers against the original messages.
 
 開啟一段阿拉伯文與英文混排的測試對話，對照原訊息檢查閱讀順序與數字位置。
 
-**Dmitrii Korotovskii · Recover a chat decision · 還原對話中的決策**
+**Dmitrii Korotovskii — Recover a chat decision · 還原對話中的決策**
 
 Use a test channel with an initial proposal and a later correction. Check whether a short summary cites the correction and its date.
 

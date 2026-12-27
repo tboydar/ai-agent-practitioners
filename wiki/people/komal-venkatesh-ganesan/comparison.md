@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Komal Venkatesh Ganesan · Verify home automations · 驗證居家自動化
+# Komal Venkatesh Ganesan — Verify home automations · 驗證居家自動化
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Komal Venkatesh Ganesan](README.md) · [Romuald Członkowski](../romuald-członkowski/README.md)
 
@@ -15,7 +15,7 @@ Komal Venkatesh Ganesan’s Home Assistant workflow checks automation traces and
 
 Komal Venkatesh Ganesan 的 Home Assistant 流程會把手動測試結果與自動化追蹤資料、執行紀錄交叉核對。
 
-## Compared with Romuald Członkowski · 與 Romuald Członkowski 的作品比較
+## Compared with Romuald Członkowski — 與 Romuald Członkowski 的作品比較
 
 **czlonkowski/n8n-mcp**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Komal Venkatesh Ganesan · Verify home automations · 驗證居家自動化**
+**Komal Venkatesh Ganesan — Verify home automations · 驗證居家自動化**
 
 Use a simulated lamp with a time condition. Compare an allowed and a blocked event and verify the logs explain both outcomes.
 
 替模擬燈具設定時間條件，比較一次允許和一次阻擋的事件，核對紀錄是否交代兩種結果的原因。
 
-**Romuald Członkowski · Explain an n8n failure · 釐清 n8n 失敗原因**
+**Romuald Członkowski — Explain an n8n failure · 釐清 n8n 失敗原因**
 
 Use a sample workflow whose input lacks a date. Ask for the first affected node and confirm that the proposed test covers the missing field.
 

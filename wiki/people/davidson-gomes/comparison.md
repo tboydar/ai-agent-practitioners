@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Davidson Gomes · Compare messaging records · 比較跨管道訊息紀錄
+# Davidson Gomes — Compare messaging records · 比較跨管道訊息紀錄
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Davidson Gomes](README.md) · [Dmitrii Korotovskii](../dmitrii-korotovskii/README.md)
 
@@ -15,7 +15,7 @@ Davidson Gomes is listed in Evolution API’s package metadata. The project give
 
 Evolution API 套件資料列出 Davidson Gomes。這個專案讓 WhatsApp 和其他訊息管道共用 REST 介面。
 
-## Compared with Dmitrii Korotovskii · 與 Dmitrii Korotovskii 的作品比較
+## Compared with Dmitrii Korotovskii — 與 Dmitrii Korotovskii 的作品比較
 
 **korotovsky/slack-mcp-server**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Davidson Gomes · Compare messaging records · 比較跨管道訊息紀錄**
+**Davidson Gomes — Compare messaging records · 比較跨管道訊息紀錄**
 
 Compare two fictional message records offline. Identify the channel, timestamp and text without including any real contacts.
 
 離線比對兩筆虛構訊息，指出管道、時間戳記與本文，不放入任何真實聯絡人。
 
-**Dmitrii Korotovskii · Recover a chat decision · 還原對話中的決策**
+**Dmitrii Korotovskii — Recover a chat decision · 還原對話中的決策**
 
 Use a test channel with an initial proposal and a later correction. Check whether a short summary cites the correction and its date.
 

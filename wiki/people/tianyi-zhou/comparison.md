@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Tianyi Zhou · Capture personal working preferences · 整理個人工作偏好
+# Tianyi Zhou — Capture personal working preferences · 整理個人工作偏好
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Tianyi Zhou](README.md) · [Notdog](../notdog/README.md)
 
@@ -15,7 +15,7 @@ Tianyi Zhou’s Distilly brings messages, documents and interviews into a reusab
 
 Tianyi Zhou 的 Distilly 將訊息、文件與訪談整理成可重複使用的個人設定檔，涵蓋決策方式和寫作語氣。
 
-## Compared with Notdog · 與 Notdog 的作品比較
+## Compared with Notdog — 與 Notdog 的作品比較
 
 **notdog1998/yourself-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Tianyi Zhou · Capture personal working preferences · 整理個人工作偏好**
+**Tianyi Zhou — Capture personal working preferences · 整理個人工作偏好**
 
 Provide your own meeting notes and a revised draft. Check whether the profile captures your rule for escalating a decision and points to an example.
 
 提供自己的會議筆記和修訂稿，確認設定檔能整理出何時需要交由主管決定，並指出相符的例子。
 
-**Notdog · Separate memories from voice · 區分記憶與語氣**
+**Notdog — Separate memories from voice · 區分記憶與語氣**
 
 Provide three fictional journal entries and a preferred tone. Verify that a reply follows the tone without inventing a fourth event.
 

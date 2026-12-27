@@ -3,9 +3,9 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Jim Liu · Plan illustrations by passage · 依段落規劃插圖
+# Jim Liu — Plan illustrations by passage · 依段落規劃插圖
 
-[All comparisons · 比較文章總覽](../../topics/creators.md) · [Jim Liu](README.md) · [Gimi（米未可）](../gimi-米未可/README.md)
+[All comparisons · 比較文章總覽](../../topics/creators.md) · [Jim Liu](README.md) · [Gimi (米未可)](../gimi-米未可/README.md)
 
 ## JimLiu/baoyu-skills
 
@@ -23,15 +23,15 @@ Jim Liu used his illustration skill on the tutorial explaining it, letting the a
 
 寶玉用自己的文章配圖技能為介紹這項技能的教學文章製作插圖，讓代理決定放置位置並補上圖片說明。
 
-## Compared with Gimi（米未可） · 與 Gimi（米未可） 的作品比較
+## Compared with Gimi (米未可) — 與 Gimi (米未可) 的作品比較
 
 **GiMi-Xiaomi/gimi-illustration-skill**
 
 [Skill #655](../../rankings/skills.md)
 
-Gimi（米未可） treats an illustration as an explanation of a relationship. The skill can carry the same narrator across a sequence of hand-drawn comparisons.
+Gimi (米未可) treats an illustration as an explanation of a relationship. The skill can carry the same narrator across a sequence of hand-drawn comparisons.
 
-Gimi（米未可）把插圖當成解釋關係的工具，讓同一個解說角色帶讀者看懂一連串手繪對照圖。
+Gimi (米未可)把插圖當成解釋關係的工具，讓同一個解說角色帶讀者看懂一連串手繪對照圖。
 
 ### How to choose · 怎麼選
 
@@ -45,18 +45,18 @@ flowchart TD
     Q --> A["Plan illustrations by passage<br/>依段落規劃插圖"]
     A --> A1["Jim Liu"]
     Q --> B["Show a contrast<br/>畫出兩種情況的差別"]
-    B --> B1["Gimi（米未可）"]
+    B --> B1["Gimi (米未可)"]
 ```
 
 ### Try it yourself · 對照練習
 
-**Jim Liu · Plan illustrations by passage · 依段落規劃插圖**
+**Jim Liu — Plan illustrations by passage · 依段落規劃插圖**
 
 Give it an article with one process and one comparison. Verify that each illustration clarifies the surrounding paragraph while both use the same palette.
 
 提供一篇含有流程與比較段落的文章，確認兩張插圖各自說明所在段落，且配色一致。
 
-**Gimi（米未可） · Show a contrast · 畫出兩種情況的差別**
+**Gimi (米未可) — Show a contrast · 畫出兩種情況的差別**
 
 Illustrate two routes through a returns policy. Cover the caption and see if a reader can identify which route requires a receipt.
 
@@ -67,6 +67,6 @@ Illustrate two routes through a returns policy. Cover the caption and see if a r
 - **Jim Liu** · [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills/blob/bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c/README.md) · [Source · 出處](https://github.com/JimLiu/baoyu-skills/blob/bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c/.claude-plugin/marketplace.json) · [JimLiu](https://github.com/JimLiu) · [First-person account · 作者自述](https://baoyu.io/blog/2026/01/15/agent-skills-illustrator-tutorial)<br>
   The marketplace metadata names Jim Liu (Baoyu) as owner and describes the skills as his shared workflows.<br>
   外掛市集資訊將 Jim Liu（寶玉）列為擁有者，並說明這是他分享的工作流程。
-- **Gimi（米未可）** · [GiMi-Xiaomi/gimi-illustration-skill](https://github.com/GiMi-Xiaomi/gimi-illustration-skill/blob/0f602eaf5c50c8b0c7a4619ce53095cfc9e30622/README.md)
+- **Gimi (米未可)** · [GiMi-Xiaomi/gimi-illustration-skill](https://github.com/GiMi-Xiaomi/gimi-illustration-skill/blob/0f602eaf5c50c8b0c7a4619ce53095cfc9e30622/README.md)
 
-[Editorial exercises · 編輯設計的練習](../../topics/attribution.md) · [Next · 延伸閱讀　Gimi（米未可） × Jim Liu](../gimi-米未可/comparison.md)
+[Editorial exercises · 編輯設計的練習](../../topics/attribution.md) · [Next · 延伸閱讀　Gimi (米未可) × Jim Liu](../gimi-米未可/comparison.md)

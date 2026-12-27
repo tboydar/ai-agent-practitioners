@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# June · Break down a recording · 拆解影片鏡頭
+# June — Break down a recording · 拆解影片鏡頭
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [June](README.md) · [废才 Feicai](../废才-feicai/README.md)
 
@@ -15,7 +15,7 @@ June’s rea-video breaks a recording into shots and uses VIDEO.md to describe e
 
 June 的 rea-video 把錄影拆成鏡頭，用 VIDEO.md 分層記錄畫面內容和對製作方式的判斷。
 
-## Compared with 废才 Feicai · 與 废才 Feicai 的作品比較
+## Compared with 废才 Feicai — 與 废才 Feicai 的作品比較
 
 **feicaiclub/video-spec-builder**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**June · Break down a recording · 拆解影片鏡頭**
+**June — Break down a recording · 拆解影片鏡頭**
 
 Use a clip you made with two cuts and a title overlay. Compare the breakdown with your edit timeline and check whether uncertain interpretations are labeled.
 
 用自己剪輯、含兩個剪接點和一層標題的短片試跑。對照原始時間軸，確認分鏡紀錄也標出無法確定的判斷。
 
-**废才 Feicai · Time a shot list · 安排鏡頭秒數**
+**废才 Feicai — Time a shot list · 安排鏡頭秒數**
 
 Plan a fifteen-second café tour. Add up the shot durations and check that each cut has a named destination.
 

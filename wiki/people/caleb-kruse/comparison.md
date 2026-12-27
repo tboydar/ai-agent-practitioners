@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Caleb Kruse · Coordinate ad formats · 統一廣告素材
+# Caleb Kruse — Coordinate ad formats · 統一廣告素材
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Caleb Kruse](README.md) · [feige](../feige/README.md)
 
@@ -15,7 +15,7 @@ Caleb Kruse pairs a library of static Meta ad layouts with Arcads video tools so
 
 Caleb Kruse 把 Meta 靜態廣告版型庫與 Arcads 影片工具放在一起，讓同一個廣告構想能延伸到不同媒材。
 
-## Compared with feige · 與 feige 的作品比較
+## Compared with feige — 與 feige 的作品比較
 
 **feichanggege/ecommerce-visual-copywriting-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Caleb Kruse · Coordinate ad formats · 統一廣告素材**
+**Caleb Kruse — Coordinate ad formats · 統一廣告素材**
 
 Give a coffee launch one approved slogan. Compare the still and video end card for matching wording and pack size.
 
 提供咖啡新品的定稿標語，比對靜態廣告與影片尾卡的文字和包裝容量是否一致。
 
-**feige · Ground product copy in evidence · 核實商品圖文賣點**
+**feige — Ground product copy in evidence · 核實商品圖文賣點**
 
 Prepare three product cards from a sample specification sheet. Match every numeric claim to the sheet and flag unsupported comparisons.
 

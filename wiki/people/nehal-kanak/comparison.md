@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Nehal Kanak · Compose a miniature scene · 構築微縮場景
+# Nehal Kanak — Compose a miniature scene · 構築微縮場景
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Nehal Kanak](README.md) · [Hailey](../hailey/README.md)
 
@@ -15,7 +15,7 @@ Nehal Kanak’s diorama workflow asks for a visual style and a choice between ex
 
 Nehal Kanak 的微縮場景流程會先確認視覺風格，以及要用現有模型或自建幾何物件，再開始搭建 Three.js 場景。
 
-## Compared with Hailey · 與 Hailey 的作品比較
+## Compared with Hailey — 與 Hailey 的作品比較
 
 **lhlGitHub/threejs-architecture-effects**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Nehal Kanak · Compose a miniature scene · 構築微縮場景**
+**Nehal Kanak — Compose a miniature scene · 構築微縮場景**
 
 Build a tabletop garden from simple shapes. Rotate the camera and check that the plants sit on the soil from every angle.
 
 用簡單幾何物件搭一座桌上花園，旋轉鏡頭，檢查從各個角度看植物是否都緊貼土面。
 
-**Hailey · Animate building assembly · 呈現建築組裝**
+**Hailey — Animate building assembly · 呈現建築組裝**
 
 Preview a small pavilion from two angles. Check that posts appear before the roof and each beam meets its support.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Notdog · Separate memories from voice · 區分記憶與語氣
+# Notdog — Separate memories from voice · 區分記憶與語氣
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Notdog](README.md) · [Tianyi Zhou](../tianyi-zhou/README.md)
 
@@ -15,7 +15,7 @@ Notdog’s yourself-skill keeps personal memories and patterns of expression in 
 
 Notdog 的 yourself-skill 將個人記憶和表達習慣分開整理，形成代理可參照的兩部分資料。
 
-## Compared with Tianyi Zhou · 與 Tianyi Zhou 的作品比較
+## Compared with Tianyi Zhou — 與 Tianyi Zhou 的作品比較
 
 **titanwings/distilly**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Notdog · Separate memories from voice · 區分記憶與語氣**
+**Notdog — Separate memories from voice · 區分記憶與語氣**
 
 Provide three fictional journal entries and a preferred tone. Verify that a reply follows the tone without inventing a fourth event.
 
 提供三篇虛構日記及偏好的語氣，確認回覆符合語氣設定，且沒有另編第四件事。
 
-**Tianyi Zhou · Capture personal working preferences · 整理個人工作偏好**
+**Tianyi Zhou — Capture personal working preferences · 整理個人工作偏好**
 
 Provide your own meeting notes and a revised draft. Check whether the profile captures your rule for escalating a decision and points to an example.
 

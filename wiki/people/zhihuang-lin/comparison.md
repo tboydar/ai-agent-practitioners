@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Zhihuang Lin · Compare three interface directions · 比較三種介面方向
+# Zhihuang Lin — Compare three interface directions · 比較三種介面方向
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Zhihuang Lin](README.md) · [Julio Barbosa](../julio-barbosa/README.md)
 
@@ -15,7 +15,7 @@ Zhihuang Lin gives oil-ui a three-way design comparison and a separate browser r
 
 Zhihuang Lin 的 oil-ui 可並列三種設計方向，透過獨立瀏覽器檢視畫面，再把決策記入 DESIGN.md。
 
-## Compared with Julio Barbosa · 與 Julio Barbosa 的作品比較
+## Compared with Julio Barbosa — 與 Julio Barbosa 的作品比較
 
 **juliobsz/skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Zhihuang Lin · Compare three interface directions · 比較三種介面方向**
+**Zhihuang Lin — Compare three interface directions · 比較三種介面方向**
 
 Use the same invoice data in three layouts. Check which one keeps the overdue total visible on a phone and record that choice.
 
 以相同發票資料製作三款版面，檢查哪一款在手機上仍能清楚顯示逾期總額，再記下選擇理由。
 
-**Julio Barbosa · Build a portfolio from a brief · 依簡介建立作品集**
+**Julio Barbosa — Build a portfolio from a brief · 依簡介建立作品集**
 
 Provide a one-sentence portfolio brief. Open the result on a phone and verify that the featured work and contact link are both easy to locate.
 

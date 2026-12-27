@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# 大賀 愛一郎 · Clarify Japanese conditions · 釐清日文條件句
+# 大賀 愛一郎 — Clarify Japanese conditions · 釐清日文條件句
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [大賀 愛一郎](README.md) · [Coji Mizoguchi](../coji-mizoguchi/README.md)
 
@@ -15,7 +15,7 @@
 
 大賀 愛一郎設計的 yomiyasu 會檢查日文改稿是否保留執行者、適用條件及例外範圍。
 
-## Compared with Coji Mizoguchi · 與 Coji Mizoguchi 的作品比較
+## Compared with Coji Mizoguchi — 與 Coji Mizoguchi 的作品比較
 
 **coji/natural-japanese**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**大賀 愛一郎 · Clarify Japanese conditions · 釐清日文條件句**
+**大賀 愛一郎 — Clarify Japanese conditions · 釐清日文條件句**
 
 Edit a maintenance notice that excludes one office. Ask a reader to identify the affected offices and time window from the revised version alone.
 
 改寫一則排除特定辦公室的維護通知，請讀者只看新版就指出受影響的辦公室和時段。
 
-**Coji Mizoguchi · Preserve uncertainty in Japanese · 保留日文原有語氣**
+**Coji Mizoguchi — Preserve uncertainty in Japanese · 保留日文原有語氣**
 
 Rewrite a Japanese status report that offers two tentative explanations. Ask a reader to distinguish both hypotheses from the verified facts.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Sanjeed · Scope Cursor rules · 界定 Cursor 規則範圍
+# Sanjeed — Scope Cursor rules · 界定 Cursor 規則範圍
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Sanjeed](README.md) · [WoJi](../woji/README.md)
 
@@ -15,7 +15,7 @@ Sanjeed’s community project generates Cursor rules in MDC files. The collectio
 
 Sanjeed 的社群專案以 MDC 檔產生 Cursor 規則，提供團隊整理編輯器專用指引的具體範例。
 
-## Compared with WoJi · 與 WoJi 的作品比較
+## Compared with WoJi — 與 WoJi 的作品比較
 
 **WoJiSama/skill-based-architecture**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Sanjeed · Scope Cursor rules · 界定 Cursor 規則範圍**
+**Sanjeed — Scope Cursor rules · 界定 Cursor 規則範圍**
 
 Pick a rule for a frontend framework and review it beside a backend file. Identify which instructions should apply only to the frontend.
 
 挑一條前端框架規則與後端檔案一起檢視，找出哪些指引應只適用於前端。
 
-**WoJi · Route project instructions · 依任務選取專案指引**
+**WoJi — Route project instructions · 依任務選取專案指引**
 
 Separate billing and layout rules. Give the agent a spacing change and check which guidance it loads and why.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Cat Hicks · Predict effects of a change · 預測修改的影響
+# Cat Hicks — Predict effects of a change · 預測修改的影響
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Cat Hicks](README.md) · [Eric Zou](../eric-zou/README.md)
 
@@ -15,7 +15,7 @@ Cat Hicks studies software teams. Her Learning Opportunities skill turns an arch
 
 Cat Hicks 研究軟體開發團隊。她的 Learning Opportunities 把架構修改轉成小練習，讓開發者預測程式行為。
 
-## Compared with Eric Zou · 與 Eric Zou 的作品比較
+## Compared with Eric Zou — 與 Eric Zou 的作品比較
 
 **EricJujianZou/rederive**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Cat Hicks · Predict effects of a change · 預測修改的影響**
+**Cat Hicks — Predict effects of a change · 預測修改的影響**
 
 After a schema change, predict which fixture will fail before running tests. Compare your reasoning with the observed failure.
 
 變更資料結構後，先預測哪一組測試資料會出錯，再執行測試，比對推理和實際結果。
 
-**Eric Zou · Reconstruct a design decision · 推導設計決策**
+**Eric Zou — Reconstruct a design decision · 推導設計決策**
 
 Choose a caching module and explain why it needs an expiration policy. Compare your prediction with the code and one passing test.
 

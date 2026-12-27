@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Yan Liu · Limit the accent ink · 控制點綴色範圍
+# Yan Liu — Limit the accent ink · 控制點綴色範圍
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Yan Liu](README.md) · [Adrian Punk](../adrian-punk/README.md)
 
@@ -15,7 +15,7 @@ Yan Liu treats a second ink as a limited accent in editorial illustrations, leav
 
 Yan Liu 在編輯插畫中以單一主色版構成大部分畫面，只讓第二種油墨點綴特定細節。
 
-## Compared with Adrian Punk · 與 Adrian Punk 的作品比較
+## Compared with Adrian Punk — 與 Adrian Punk 的作品比較
 
 **adrianpunk/Punk-Posters**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Yan Liu · Limit the accent ink · 控制點綴色範圍**
+**Yan Liu — Limit the accent ink · 控制點綴色範圍**
 
 Design a two-color library poster with a red bookmark. Check that the accent appears only on the bookmark and that the silhouette survives in monochrome.
 
 為圖書館設計一張帶紅色書籤的雙色海報，確認強調色只出現在書籤上，且單色版仍能辨識主體輪廓。
 
-**Adrian Punk · Derive a cover palette · 擷取封面配色**
+**Adrian Punk — Derive a cover palette · 擷取封面配色**
 
 Use your own portrait for a personal cover. Compare the palette with the original and inspect the cutout around the hair.
 

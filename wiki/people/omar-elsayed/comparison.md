@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Omar Elsayed · Check translucent SwiftUI controls · 檢視半透明控制項
+# Omar Elsayed — Check translucent SwiftUI controls · 檢視半透明控制項
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Omar Elsayed](README.md) · [Thomas Ricouard](../thomas-ricouard/README.md)
 
@@ -15,7 +15,7 @@ Omar Elsayed co-created a SwiftUI reference that covers adopting Liquid Glass al
 
 Omar Elsayed 共同編寫的 SwiftUI 技能涵蓋 Liquid Glass 導入方式、檢視組合與算繪效能。
 
-## Compared with Thomas Ricouard · 與 Thomas Ricouard 的作品比較
+## Compared with Thomas Ricouard — 與 Thomas Ricouard 的作品比較
 
 **Dimillian/Skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Omar Elsayed · Check translucent SwiftUI controls · 檢視半透明控制項**
+**Omar Elsayed — Check translucent SwiftUI controls · 檢視半透明控制項**
 
 Review a translucent toolbar above scrolling text. Compare light and dark previews and verify that every button stays readable.
 
 審查捲動文字上方的半透明工具列，比對淺色及深色預覽，確認每個按鈕都清楚可辨。
 
-**Thomas Ricouard · Sequence a shared refactor · 安排共用模組重構**
+**Thomas Ricouard — Sequence a shared refactor · 安排共用模組重構**
 
 Plan a shared store refactor for two SwiftUI screens. Check that the store contract is settled before either screen depends on it.
 

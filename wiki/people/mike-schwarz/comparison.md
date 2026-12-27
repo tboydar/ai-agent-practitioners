@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Mike Schwarz · Coordinate persistent agent roles · 協調跨階段代理角色
+# Mike Schwarz — Coordinate persistent agent roles · 協調跨階段代理角色
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Mike Schwarz](README.md) · [YeonGyu-Kim](../yeongyu-kim/README.md)
 
@@ -15,7 +15,7 @@ Mike Schwarz’s OpenRig describes an agent team in YAML and brings Claude Code 
 
 Mike Schwarz 的 OpenRig 用 YAML 描述代理團隊，讓 Claude Code 與 Codex 的工作階段能集中管理。
 
-## Compared with YeonGyu-Kim · 與 YeonGyu-Kim 的作品比較
+## Compared with YeonGyu-Kim — 與 YeonGyu-Kim 的作品比較
 
 **code-yeongyu/oh-my-openagent**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Mike Schwarz · Coordinate persistent agent roles · 協調跨階段代理角色**
+**Mike Schwarz — Coordinate persistent agent roles · 協調跨階段代理角色**
 
 Assign a documentation task and an independent review to two agents. Reopen the workspace and check whether the roles and pending handoff are still identifiable.
 
 將文件撰寫與獨立審查分配給兩個代理，重新開啟工作區，檢查能否辨認各自職責與待交接事項。
 
-**YeonGyu-Kim · Track parallel assignments · 追蹤平行任務**
+**YeonGyu-Kim — Track parallel assignments · 追蹤平行任務**
 
 Sketch a feature with separate code and documentation tasks. Check whether review waits for the changes it is supposed to inspect.
 

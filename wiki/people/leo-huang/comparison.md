@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Leo Huang · Match speech to frames · 比對語音與影格
+# Leo Huang — Match speech to frames · 比對語音與影格
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Leo Huang](README.md) · [Jordan Vasconcelos](../jordan-vasconcelos/README.md)
 
@@ -15,7 +15,7 @@ Leo Huang’s video tool pairs sampled frames with a timestamped transcript so a
 
 Leo Huang 的影片工具將擷取的影格與附時間戳記的逐字稿配對，方便讀者比對旁白與實際畫面。
 
-## Compared with Jordan Vasconcelos · 與 Jordan Vasconcelos 的作品比較
+## Compared with Jordan Vasconcelos — 與 Jordan Vasconcelos 的作品比較
 
 **jordanrendric/claude-video-vision**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Leo Huang · Match speech to frames · 比對語音與影格**
+**Leo Huang — Match speech to frames · 比對語音與影格**
 
 Find the moment a presenter names a chart. Follow the timestamp and confirm that the visible chart title matches the transcript.
 
 找出講者說出圖表名稱的時間點，依時間戳記回看，核對畫面上的標題與逐字稿。
 
-**Jordan Vasconcelos · Compare narration and frames · 比對旁白與影格**
+**Jordan Vasconcelos — Compare narration and frames · 比對旁白與影格**
 
 Review a narrated product demo. Find when the speaker mentions a setting and verify whether it is visible in the corresponding frame.
 

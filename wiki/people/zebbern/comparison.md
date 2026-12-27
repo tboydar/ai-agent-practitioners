@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# zebbern · Check a command reference · 核對指令參考資料
+# zebbern — Check a command reference · 核對指令參考資料
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [zebbern](README.md) · [Wesam Abousaid](../wesam-abousaid/README.md)
 
@@ -15,7 +15,7 @@ zebbern compiled a Claude Code guide that treats commands and provider mappings 
 
 zebbern 彙整的 Claude Code 指南提醒讀者，指令與模型服務對應會改變，並提供連結供讀者回查官方文件。
 
-## Compared with Wesam Abousaid · 與 Wesam Abousaid 的作品比較
+## Compared with Wesam Abousaid — 與 Wesam Abousaid 的作品比較
 
 **wesammustafa/Claude-Code-Quest**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**zebbern · Check a command reference · 核對指令參考資料**
+**zebbern — Check a command reference · 核對指令參考資料**
 
 Pick a command in an older note. Compare it with the linked reference and date any correction you make.
 
 挑一項舊筆記裡的指令，與指南所連結的參考資料比對，修訂時記下日期。
 
-**Wesam Abousaid · Learn through a project · 透過專案學習**
+**Wesam Abousaid — Learn through a project · 透過專案學習**
 
 Add a fictional pastry to the storefront. Ask the learner to show where the same item appears during ordering.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Elaya · Focus a landing page · 聚焦到達頁訴求
+# Elaya — Focus a landing page · 聚焦到達頁訴求
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Elaya](README.md) · [Corey Haines](../corey-haines/README.md)
 
@@ -15,7 +15,7 @@ Elaya’s landing page skill opens with intake questions and carries the answers
 
 Elaya 的到達頁技能先詢問需求，再把答案用在頁面結構、文案與視覺規劃上。
 
-## Compared with Corey Haines · 與 Corey Haines 的作品比較
+## Compared with Corey Haines — 與 Corey Haines 的作品比較
 
 **coreyhaines31/marketingskills**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Elaya · Focus a landing page · 聚焦到達頁訴求**
+**Elaya — Focus a landing page · 聚焦到達頁訴求**
 
 Give it a time-saving feature for independent designers. Check whether the headline, demonstration and signup button all support the same promise.
 
 提供一項能幫獨立設計師節省時間的功能，核對標題、功能示範和註冊按鈕是否都呼應同一項承諾。
 
-**Corey Haines · Test customer-led copy · 測試顧客需求導向文案**
+**Corey Haines — Test customer-led copy · 測試顧客需求導向文案**
 
 Use three interviews to draft two headlines. Trace each promise to a customer need and check that the experiment changes only the headline.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Tw93 · Align a card series · 統一系列圖卡排版
+# Tw93 — Align a card series · 統一系列圖卡排版
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Tw93](README.md) · [Jake Schincariol](../jake-schincariol/README.md)
 
@@ -21,7 +21,7 @@ Tw93 refined a talk on agent architecture in Claude Design and folded the result
 
 Tw93 用 Claude Design 反覆調整一場關於代理架構的演講簡報，再將圖表樣式、配色與投影片版面整理進 Kami。
 
-## Compared with Jake Schincariol · 與 Jake Schincariol 的作品比較
+## Compared with Jake Schincariol — 與 Jake Schincariol 的作品比較
 
 **Jakeschincariol/instagram-agent-skill**
 
@@ -54,13 +54,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Tw93 · Align a card series · 統一系列圖卡排版**
+**Tw93 — Align a card series · 統一系列圖卡排版**
 
 Prepare three cards with headings of different lengths. Compare margins and heading sizes, then check the longest title for clipping.
 
 製作三張標題長度不同的圖卡，比對邊界留白和標題字級，再檢查最長的標題有沒有被裁切。
 
-**Jake Schincariol · Plan an Instagram carousel · 規劃 IG 輪播貼文**
+**Jake Schincariol — Plan an Instagram carousel · 規劃 IG 輪播貼文**
 
 Try a four-card tutorial. Preview the cover and collapsed caption together to see whether they explain the topic and give readers a reason to swipe.
 

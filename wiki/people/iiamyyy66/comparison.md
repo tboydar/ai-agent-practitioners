@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# iiamyyy66 · Verify a published viewpoint · 核實公開觀點
+# iiamyyy66 — Verify a published viewpoint · 核實公開觀點
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [iiamyyy66](README.md) · [Alex Yang](../alex-yang/README.md)
 
@@ -15,7 +15,7 @@ iiamyyy66 links views attributed to fund manager Zheng Xi to dated fund reports,
 
 iiamyyy66 將基金經理人鄭希的觀點連回附日期的基金報告、訪談與公開手記，整理成可追查的資料集。
 
-## Compared with Alex Yang · 與 Alex Yang 的作品比較
+## Compared with Alex Yang — 與 Alex Yang 的作品比較
 
 **himself65/finance-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**iiamyyy66 · Verify a published viewpoint · 核實公開觀點**
+**iiamyyy66 — Verify a published viewpoint · 核實公開觀點**
 
 Select one attributed statement and check the cited report date and paragraph. Mark any interpretation that goes beyond the source.
 
 選取一則署名觀點，核對所引報告的日期與段落，標記超出原文範圍的解讀。
 
-**Alex Yang · Compare valuation assumptions · 比較估值假設**
+**Alex Yang — Compare valuation assumptions · 比較估值假設**
 
 Compare two hypothetical company reports and check that each estimate identifies the period, currency and assumptions it uses.
 

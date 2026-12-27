@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Sawyer Hood · Preserve browser state · 保留瀏覽器狀態
+# Sawyer Hood — Preserve browser state · 保留瀏覽器狀態
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Sawyer Hood](README.md) · [Petr Baudis](../petr-baudis/README.md)
 
@@ -15,7 +15,7 @@ Sawyer Hood’s dev-browser keeps named Chrome tabs alive between short scripts 
 
 Sawyer Hood 的 dev-browser 讓具名 Chrome 分頁在不同短程式之間保持開啟，方便代理回到剛才的操作狀態。
 
-## Compared with Petr Baudis · 與 Petr Baudis 的作品比較
+## Compared with Petr Baudis — 與 Petr Baudis 的作品比較
 
 **pasky/chrome-cdp-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Sawyer Hood · Preserve browser state · 保留瀏覽器狀態**
+**Sawyer Hood — Preserve browser state · 保留瀏覽器狀態**
 
 Fill a sample form in one step and inspect the same tab in the next. Check that the unsaved values remain in place without a second navigation.
 
 先填寫範例表單，下一步再檢視同一個分頁，確認無須重新導覽也能看到尚未儲存的值。
 
-**Petr Baudis · Inspect a live tab · 檢視現有分頁**
+**Petr Baudis — Inspect a live tab · 檢視現有分頁**
 
 Open a local demo and select a filter before inspection. Check that the agent reports the existing selection without reloading the page.
 

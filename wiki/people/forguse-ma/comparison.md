@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# forguse MA · Match a slide reference · 比對參考簡報
+# forguse MA — Match a slide reference · 比對參考簡報
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [forguse MA](README.md) · [bigfly sun](../bigfly-sun/README.md)
 
@@ -15,7 +15,7 @@ forguse MA uses a visual reference to prepare an HTML preview before exporting a
 
 forguse MA 依視覺參考稿先製作 HTML 預覽，再匯出可編輯的 PowerPoint 簡報並核對成果。
 
-## Compared with bigfly sun · 與 bigfly sun 的作品比較
+## Compared with bigfly sun — 與 bigfly sun 的作品比較
 
 **sunbigfly/ppt-agent-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**forguse MA · Match a slide reference · 比對參考簡報**
+**forguse MA — Match a slide reference · 比對參考簡報**
 
 Use a two-column reference slide. Compare the exported columns with the preview and edit one heading to check text wrapping.
 
 用一張雙欄投影片當參考稿，比對匯出檔與預覽的欄位位置，再改一個標題檢查換行。
 
-**bigfly sun · Control slide density · 控制簡報資訊密度**
+**bigfly sun — Control slide density · 控制簡報資訊密度**
 
 Provide a dense page of survey findings. Check the exported deck for overlapping labels and compare each slide with its planned content limit.
 

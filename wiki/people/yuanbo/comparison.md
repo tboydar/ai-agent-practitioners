@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# yuanbo · Interpret visible landscape clues · 判讀地景線索
+# yuanbo — Interpret visible landscape clues · 判讀地景線索
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [yuanbo](README.md) · [宋夏天Dazzle](../宋夏天dazzle/README.md)
 
@@ -15,7 +15,7 @@ yuanbo’s geo-sleuth asks for a visual explanation of a landscape interpretatio
 
 yuanbo 的 geo-sleuth 會交代判讀地景所依據的畫面線索，讓讀者能自行核對。
 
-## Compared with 宋夏天Dazzle · 與 宋夏天Dazzle 的作品比較
+## Compared with 宋夏天Dazzle — 與 宋夏天Dazzle 的作品比較
 
 **songsummer920-dazzle/three-scope-map-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**yuanbo · Interpret visible landscape clues · 判讀地景線索**
+**yuanbo — Interpret visible landscape clues · 判讀地景線索**
 
 Use your own photo of a public scenic overlook with no people in frame. Compare the description with the visible ridgeline and note which details remain uncertain.
 
 用自己在公開觀景台拍攝、沒有入鏡人物的風景照試看。比對文字描述與畫面上的山稜線，標出仍無法確定的細節。
 
-**宋夏天Dazzle · Compare map layers · 比對地圖圖層**
+**宋夏天Dazzle — Compare map layers · 比對地圖圖層**
 
 Plot three public landmarks in both views. Switch between them and compare each marker’s position relative to the river.
 

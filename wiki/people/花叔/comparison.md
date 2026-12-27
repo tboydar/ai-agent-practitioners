@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# 花叔 · Extract decision rules · 整理決策準則
+# 花叔 — Extract decision rules · 整理決策準則
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [花叔](README.md) · [Tianyi Zhou](../tianyi-zhou/README.md)
 
@@ -17,7 +17,7 @@
 
 **Tools & skills · 工具與技能**　nuwa-skill, SKILL.md, casebook.md, voice.md
 
-## Compared with Tianyi Zhou · 與 Tianyi Zhou 的作品比較
+## Compared with Tianyi Zhou — 與 Tianyi Zhou 的作品比較
 
 **titanwings/distilly**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**花叔 · Extract decision rules · 整理決策準則**
+**花叔 — Extract decision rules · 整理決策準則**
 
 Use two public interviews about the same design decision. Check that each proposed rule points to an example and that differences between the interviews remain visible.
 
 選兩篇談論同一項設計決策的公開訪談，確認每條歸納出的準則都有例子支持，也保留兩次說法的差異。
 
-**Tianyi Zhou · Capture personal working preferences · 整理個人工作偏好**
+**Tianyi Zhou — Capture personal working preferences · 整理個人工作偏好**
 
 Provide your own meeting notes and a revised draft. Check whether the profile captures your rule for escalating a decision and points to an example.
 

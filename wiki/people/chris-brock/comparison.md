@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Chris Brock · Assign departmental responsibilities · 分派部門責任
+# Chris Brock — Assign departmental responsibilities · 分派部門責任
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Chris Brock](README.md) · [Kye Gomez](../kye-gomez/README.md)
 
@@ -15,7 +15,7 @@ Chris Brock organizes Headcount as a company chart where a coordinator can selec
 
 Chris Brock 將 Headcount 設計成公司組織圖，讓協調者先挑部門，再查看該部門的各項技能。
 
-## Compared with Kye Gomez · 與 Kye Gomez 的作品比較
+## Compared with Kye Gomez — 與 Kye Gomez 的作品比較
 
 **kyegomez/swarms**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Chris Brock · Assign departmental responsibilities · 分派部門責任**
+**Chris Brock — Assign departmental responsibilities · 分派部門責任**
 
 Plan support for a product launch. Check that each task has one responsible department and that unresolved requests have a clear destination.
 
 規劃新品發表的支援工作，檢查每項任務是否有明確的負責部門，未解決的請求也有轉交對象。
 
-**Kye Gomez · Coordinate several reviewers · 協調多位審查者**
+**Kye Gomez — Coordinate several reviewers · 協調多位審查者**
 
 Assign two reviewers to a fictional product brief. Check that the final report preserves a disagreement and links to both reviews.
 

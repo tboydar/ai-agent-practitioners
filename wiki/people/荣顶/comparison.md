@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# 荣顶 · Check documented device scope · 核對設備適用範圍
+# 荣顶 — Check documented device scope · 核對設備適用範圍
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [荣顶](README.md) · [88lin](../88lin/README.md)
 
@@ -15,7 +15,7 @@
 
 荣顶 在小米電視首頁專案中記錄實測機型與韌體環境，並整理可還原範圍的說明。
 
-## Compared with 88lin · 與 88lin 的作品比較
+## Compared with 88lin — 與 88lin 的作品比較
 
 **88lin/computer-repair-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**荣顶 · Check documented device scope · 核對設備適用範圍**
+**荣顶 — Check documented device scope · 核對設備適用範圍**
 
 Compare a device inventory entry with the documented model and operating system. Leave unmatched configurations marked as unverified.
 
 將設備清冊與文件記載的機型和作業系統比對，把不相符的組合標為尚未驗證。
 
-**88lin · Plan a repair · 先診斷再擬維修計畫**
+**88lin — Plan a repair · 先診斷再擬維修計畫**
 
 Give the agent a fictional disk usage report. Ask for a read-only diagnosis and check that it names the largest category without deleting anything.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Yuyu Luo · Structure a paper introduction · 規劃論文前言
+# Yuyu Luo — Structure a paper introduction · 規劃論文前言
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Yuyu Luo](README.md) · [Xudong Cai](../xudong-cai/README.md)
 
@@ -15,7 +15,7 @@ Yuyu Luo’s Supervisor-Skills offers an introduction planner that turns researc
 
 Yuyu Luo 的 Supervisor-Skills 提供前言規劃工具，將研究動機發展成六段式架構，也可以單獨產出大綱。
 
-## Compared with Xudong Cai · 與 Xudong Cai 的作品比較
+## Compared with Xudong Cai — 與 Xudong Cai 的作品比較
 
 **Master-cai/Research-Paper-Writing-Skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Yuyu Luo · Structure a paper introduction · 規劃論文前言**
+**Yuyu Luo — Structure a paper introduction · 規劃論文前言**
 
 Provide a research question and two competing explanations. Read the outline to see where the gap is established and which paragraph states the contribution.
 
 提供一個研究問題與兩種不同解釋，閱讀大綱，找出交代研究缺口的位置以及點明貢獻的段落。
 
-**Xudong Cai · Align claims with experiments · 核對主張與實驗結果**
+**Xudong Cai — Align claims with experiments · 核對主張與實驗結果**
 
 Provide an abstract that generalizes a result from one dataset. Check that the revision limits the claim to the tested data and cites the right experiment.
 

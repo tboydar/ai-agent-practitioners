@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Damir Sokolovsky · Redesign a generic screen · 改造制式畫面
+# Damir Sokolovsky — Redesign a generic screen · 改造制式畫面
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Damir Sokolovsky](README.md) · [Leon Lin](../leon-lin/README.md)
 
@@ -17,7 +17,7 @@ Damir Sokolovsky 的 unslop 先評析既有畫面，提出呼應產品特色的�
 
 **Tools & skills · 工具與技能**　unslop, Claude Code, Codex, Antigravity
 
-## Compared with Leon Lin · 與 Leon Lin 的作品比較
+## Compared with Leon Lin — 與 Leon Lin 的作品比較
 
 **Leonxlnx/taste-skill**
 
@@ -46,13 +46,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Damir Sokolovsky · Redesign a generic screen · 改造制式畫面**
+**Damir Sokolovsky — Redesign a generic screen · 改造制式畫面**
 
 Show it a generic ticketing page. Before accepting a redesign, check that the proposal identifies the event’s defining detail and keeps seat selection easy to find.
 
 提供一張制式購票頁面，先確認提案抓到活動特色，也讓人找得到選位入口，再決定是否採用。
 
-**Leon Lin · Direct a photography-led website · 規劃攝影主導的網站**
+**Leon Lin — Direct a photography-led website · 規劃攝影主導的網站**
 
 Give it three licensed studio photos for a portfolio. At phone width, confirm the main subject remains visible and the title stays readable.
 

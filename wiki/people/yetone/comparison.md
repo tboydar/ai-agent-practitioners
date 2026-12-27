@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# yetone · Check desktop conventions · 核對桌面操作慣例
+# yetone — Check desktop conventions · 核對桌面操作慣例
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [yetone](README.md) · [Dave Ebbelaar](../dave-ebbelaar/README.md)
 
@@ -15,7 +15,7 @@ yetone’s native-feel skill examines how a cross-platform desktop application c
 
 yetone 的 native-feel 技能整理跨平台桌面應用程式如何因應 macOS 與 Windows 不同的視窗操作習慣。
 
-## Compared with Dave Ebbelaar · 與 Dave Ebbelaar 的作品比較
+## Compared with Dave Ebbelaar — 與 Dave Ebbelaar 的作品比較
 
 **daveebbelaar/bama**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**yetone · Check desktop conventions · 核對桌面操作慣例**
+**yetone — Check desktop conventions · 核對桌面操作慣例**
 
 Open and dismiss the same settings window on both platforms. Compare focus and keyboard behavior with a native application on each system.
 
 在兩個平台開啟並關閉相同的設定視窗，分別與系統原生應用程式比對焦點和鍵盤操作。
 
-**Dave Ebbelaar · Prototype a Mac utility · 製作 Mac 工具雛形**
+**Dave Ebbelaar — Prototype a Mac utility · 製作 Mac 工具雛形**
 
 Prototype an offline checklist. Add two tasks, quit and reopen the app, and confirm the completion states remain intact.
 

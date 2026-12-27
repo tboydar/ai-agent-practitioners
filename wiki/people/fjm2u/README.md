@@ -7,9 +7,9 @@
 
 [People · 人物](../README.md) · [Compare with James Zhang · 作品比較與圖解](comparison.md)
 
-fjm2u is the package credit for MCP Router. Its support notice separates the final desktop release from cloud features that have ceased operating.
+fjm2u is the package credit for MCP Router. The repository is archived; its support notice separates the final desktop release from cloud features that have ceased operating.
 
-MCP Router 的套件署名為 fjm2u。停止支援公告分別說明最後一版桌面軟體與已停止運作的雲端功能。
+MCP Router 的套件署名為 fjm2u。專案已封存；停止支援公告分別說明最後一版桌面軟體與已停止運作的雲端功能。
 
 ## [mcp-router/mcp-router](https://github.com/mcp-router/mcp-router/tree/7d6cd4e5e7e73ef54b938c29d14e0cab64850fae)
 

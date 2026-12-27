@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Cameron Cooke · Verify an Apple build · 核對 Apple 平台建置
+# Cameron Cooke — Verify an Apple build · 核對 Apple 平台建置
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Cameron Cooke](README.md) · [Conor Luddy](../conor-luddy/README.md)
 
@@ -15,7 +15,7 @@ Cameron Cooke is credited in MobileBuildMCP’s early history. The project gives
 
 MobileBuildMCP 的早期紀錄列有 Cameron Cooke。專案提供命令列與 MCP 服務兩種介面，讓代理處理 iOS 和 macOS 建置工作。
 
-## Compared with Conor Luddy · 與 Conor Luddy 的作品比較
+## Compared with Conor Luddy — 與 Conor Luddy 的作品比較
 
 **conorluddy/ios-simulator-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Cameron Cooke · Verify an Apple build · 核對 Apple 平台建置**
+**Cameron Cooke — Verify an Apple build · 核對 Apple 平台建置**
 
 Build a small sample with two targets. Verify that the report names the selected target and distinguishes build success from a passing test.
 
 用有兩個目標的範例建置，確認報告指出所選目標，並將建置成功和測試通過分開記錄。
 
-**Conor Luddy · Test simulator controls · 測試模擬器操作**
+**Conor Luddy — Test simulator controls · 測試模擬器操作**
 
 Repeat a save action at two text sizes. Verify the intended button receives the tap and the edited value persists.
 

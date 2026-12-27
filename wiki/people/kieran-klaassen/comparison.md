@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Kieran Klaassen · Keep acceptance hands-on · 親手驗收產品
+# Kieran Klaassen — Keep acceptance hands-on · 親手驗收產品
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Kieran Klaassen](README.md) · [Gordon Mickel](../gordon-mickel/README.md)
 
@@ -21,7 +21,7 @@ When building Cora, Kieran Klaassen uses the compound engineering workflow to de
 
 Kieran Klaassen 開發 Cora 時，透過複合工程流程把實作交給代理，自己決定要做哪些功能，並親自操作完成的介面驗收。
 
-## Compared with Gordon Mickel · 與 Gordon Mickel 的作品比較
+## Compared with Gordon Mickel — 與 Gordon Mickel 的作品比較
 
 **gmickel/flow-next**
 
@@ -48,13 +48,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Kieran Klaassen · Keep acceptance hands-on · 親手驗收產品**
+**Kieran Klaassen — Keep acceptance hands-on · 親手驗收產品**
 
 Delegate an empty state for a new inbox. Open the result as a first-time user and check whether the next action is obvious.
 
 交辦新收件匣的空白狀態設計，以初次使用者身分開啟成品，確認下一步是否一目了然。
 
-**Gordon Mickel · Verify a ticket’s fix · 驗證工單的修正結果**
+**Gordon Mickel — Verify a ticket’s fix · 驗證工單的修正結果**
 
 Use a slow search page as the ticket. Compare timings on the same query and check whether the pull request records the conditions.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# zLanqing · Prepare a research presentation · 準備研究簡報
+# zLanqing — Prepare a research presentation · 準備研究簡報
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [zLanqing](README.md) · [Gabberflast](../gabberflast/README.md)
 
@@ -15,7 +15,7 @@ zLanqing’s academic toolkit separates research writing, computation and Office
 
 zLanqing 的學術工具組分別處理研究寫作、計算與 Office 文件製作，方便將報告整理成研究會議簡報。
 
-## Compared with Gabberflast · 與 Gabberflast 的作品比較
+## Compared with Gabberflast — 與 Gabberflast 的作品比較
 
 **Gabberflast/academic-pptx-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**zLanqing · Prepare a research presentation · 準備研究簡報**
+**zLanqing — Prepare a research presentation · 準備研究簡報**
 
 Turn a report with two tables into a short presentation. Compare the slide labels, units and totals with the original tables before rehearsing.
 
 將含兩張表格的報告做成短簡報，排練前逐一核對投影片標題、單位與合計是否符合原表。
 
-**Gabberflast · Test the slide narrative · 檢查簡報論證脈絡**
+**Gabberflast — Test the slide narrative · 檢查簡報論證脈絡**
 
 Hide the figures in a five-slide presentation and read the titles aloud. Restore the figures and check that each supports its title.
 

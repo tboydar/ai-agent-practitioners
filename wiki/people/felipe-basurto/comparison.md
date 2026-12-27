@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Felipe Basurto · Remove redundant labels · 移除多餘標籤
+# Felipe Basurto — Remove redundant labels · 移除多餘標籤
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Felipe Basurto](README.md) · [Paul Bakaus](../paul-bakaus/README.md)
 
@@ -15,7 +15,7 @@ Felipe Basurto’s unslop-ui targets redundant interface labels and decorative s
 
 Felipe Basurto 的 unslop-ui 專門處理重複的介面標籤與純裝飾的狀態指示，並記下刪除了哪些內容。
 
-## Compared with Paul Bakaus · 與 Paul Bakaus 的作品比較
+## Compared with Paul Bakaus — 與 Paul Bakaus 的作品比較
 
 **pbakaus/impeccable**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Felipe Basurto · Remove redundant labels · 移除多餘標籤**
+**Felipe Basurto — Remove redundant labels · 移除多餘標籤**
 
 Try a dashboard with a decorative badge and a genuine outage warning. Confirm only the badge disappears and the change is documented.
 
 用一個同時有裝飾徽章與停機警示的儀表板試改，確認只移除徽章且有紀錄可查。
 
-**Paul Bakaus · Audit an existing interface · 檢查既有介面**
+**Paul Bakaus — Audit an existing interface · 檢查既有介面**
 
 Review a sign-up form with faint labels. Darken the labels and repeat the audit to see which findings clear and which still need design work.
 

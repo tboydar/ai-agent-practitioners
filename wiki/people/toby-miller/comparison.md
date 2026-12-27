@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Toby Miller · Check audit documentation · 核對稽核文件
+# Toby Miller — Check audit documentation · 核對稽核文件
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Toby Miller](README.md) · [Mahipal Jangra](../mahipal-jangra/README.md)
 
@@ -15,7 +15,7 @@ Toby Miller organizes infrastructure operations and compliance references by dom
 
 Toby Miller 依領域整理基礎設施維運與合規參考資料，方便區分發布文件和稽核材料。
 
-## Compared with Mahipal Jangra · 與 Mahipal Jangra 的作品比較
+## Compared with Mahipal Jangra — 與 Mahipal Jangra 的作品比較
 
 **mukul975/Anthropic-Cybersecurity-Skills**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Toby Miller · Check audit documentation · 核對稽核文件**
+**Toby Miller — Check audit documentation · 核對稽核文件**
 
 Review a sample release packet against its documentation index. Mark missing approvals and confirm each record has an owner.
 
 對照文件索引檢閱一份發布資料範本，標出缺少的核准紀錄並確認每份文件的負責人。
 
-**Mahipal Jangra · Compare compliance references · 比對合規文件依據**
+**Mahipal Jangra — Compare compliance references · 比對合規文件依據**
 
 Compare the index headings for two frameworks. Verify that each heading in your notes retains its original framework name and source reference.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# 向阳乔木 · Build a notebook quiz · 製作筆記本測驗
+# 向阳乔木 — Build a notebook quiz · 製作筆記本測驗
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [向阳乔木](README.md) · [Please Prompto!](../please-prompto/README.md)
 
@@ -15,7 +15,7 @@
 
 向阳乔木的 NotebookLM 流程能接收多種格式的來源資料，再將選定內容整理成心智圖或測驗。
 
-## Compared with Please Prompto! · 與 Please Prompto! 的作品比較
+## Compared with Please Prompto! — 與 Please Prompto! 的作品比較
 
 **PleasePrompto/notebooklm-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**向阳乔木 · Build a notebook quiz · 製作筆記本測驗**
+**向阳乔木 — Build a notebook quiz · 製作筆記本測驗**
 
 Use your own lecture notes and a public article to make a quiz. Check that both sources contribute questions and that every answer can be verified in the originals.
 
 用自己的講義和一篇公開文章出測驗，確認兩份資料都用於出題，每個答案也能回到原文核對。
 
-**Please Prompto! · Check archived notebook answers · 核對舊筆記本回答**
+**Please Prompto! — Check archived notebook answers · 核對舊筆記本回答**
 
 Use a saved answer with citations to two documents. Compare each cited passage with its claim and flag any statement the excerpts leave unresolved.
 

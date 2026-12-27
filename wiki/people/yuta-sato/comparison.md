@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Yuta Sato · Model a street network · 建立街道路網
+# Yuta Sato — Model a street network · 建立街道路網
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Yuta Sato](README.md) · [caru-ini](../caru-ini/README.md)
 
@@ -15,7 +15,7 @@ Yuta Sato’s City2Graph converts spatial data such as streets and transit stops
 
 Yuta Sato 的 City2Graph 將街道和大眾運輸站點等空間資料轉成圖形結構，串接地圖工具與網路分析。
 
-## Compared with caru-ini · 與 caru-ini 的作品比較
+## Compared with caru-ini — 與 caru-ini 的作品比較
 
 **caru-ini/stack-diagram**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Yuta Sato · Model a street network · 建立街道路網**
+**Yuta Sato — Model a street network · 建立街道路網**
 
 Convert a small street map with one cul-de-sac. Verify that the dead end has a single connection and that intersections match the map.
 
 將有一條死巷的小型街道圖轉成路網，確認巷底只有一條連線，各路口也與原圖一致。
 
-**caru-ini · Diagram a service stack · 繪製服務架構圖**
+**caru-ini — Diagram a service stack · 繪製服務架構圖**
 
 Describe a frontend, an API and a database that only the API can reach. Check that the diagram contains no direct browser-to-database link.
 

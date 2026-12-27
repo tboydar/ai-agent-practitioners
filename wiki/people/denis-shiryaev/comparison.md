@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Denis Shiryaev · Document uncertain family links · 記錄待證的親屬關係
+# Denis Shiryaev — Document uncertain family links · 記錄待證的親屬關係
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Denis Shiryaev](README.md) · [Jindřich Šaršon](../jindrich-sarson/README.md)
 
@@ -15,7 +15,7 @@ Denis Shiryaev’s genealogy skill distinguishes what a historical record states
 
 Denis Shiryaev 的家族史研究技能在閱讀未建索引的掃描檔時，會區分史料記載與推論出的親屬關係。
 
-## Compared with Jindřich Šaršon · 與 Jindřich Šaršon 的作品比較
+## Compared with Jindřich Šaršon — 與 Jindřich Šaršon 的作品比較
 
 **sarsonj/rodokmen-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Denis Shiryaev · Document uncertain family links · 記錄待證的親屬關係**
+**Denis Shiryaev — Document uncertain family links · 記錄待證的親屬關係**
 
 Compare two public historical entries with the same surname. Verify that each date has a reference and any proposed relationship is marked as tentative.
 
 比對兩筆同姓的公開歷史紀錄，確認每個日期都有來源，推測的親屬關係則標為待確認。
 
-**Jindřich Šaršon · Document family history · 記錄家族史**
+**Jindřich Šaršon — Document family history · 記錄家族史**
 
 Use a public historical entry. Verify the name and place on the chart against the transcription and the original image.
 

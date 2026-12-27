@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# 旬常 · Resume a manuscript plan · 接續論文規劃
+# 旬常 — Resume a manuscript plan · 接續論文規劃
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [旬常](README.md) · [Chaoyue Li](../chaoyue-li/README.md)
 
@@ -15,7 +15,7 @@
 
 旬常透過七輪問答釐清論文寫作需求，並記錄各階段決策，方便之後接續工作。
 
-## Compared with Chaoyue Li · 與 Chaoyue Li 的作品比較
+## Compared with Chaoyue Li — 與 Chaoyue Li 的作品比較
 
 **mikubaka88/CCFA-Skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**旬常 · Resume a manuscript plan · 接續論文規劃**
+**旬常 — Resume a manuscript plan · 接續論文規劃**
 
 Set a thesis topic and a required chapter order, then start a new session. Verify that both choices survive in the recovered outline.
 
 指定論文題目和章節順序後另開工作階段，確認恢復的大綱仍保留這兩項決定。
 
-**Chaoyue Li · Trace claims through revisions · 追蹤改稿後的論證**
+**Chaoyue Li — Trace claims through revisions · 追蹤改稿後的論證**
 
 Add a new experiment to a draft and check that its result supports a named claim or is explicitly marked as inconclusive.
 

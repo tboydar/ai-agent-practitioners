@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Nate Herk · Check mobile scroll transitions · 檢查手機捲動轉場
+# Nate Herk — Check mobile scroll transitions · 檢查手機捲動轉場
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Nate Herk](README.md) · [Anshu Chimala](../anshu-chimala/README.md)
 
@@ -15,7 +15,7 @@ Nate Herk’s scroll-craft treats phone layouts as a separate design task and ch
 
 Nate Herk 的 scroll-craft 會單獨規劃手機版面，並檢查讀者捲動頁面時實際看到的畫面。
 
-## Compared with Anshu Chimala · 與 Anshu Chimala 的作品比較
+## Compared with Anshu Chimala — 與 Anshu Chimala 的作品比較
 
 **achimala/dream-loop**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Nate Herk · Check mobile scroll transitions · 檢查手機捲動轉場**
+**Nate Herk — Check mobile scroll transitions · 檢查手機捲動轉場**
 
 Build a storytelling page with three stops. Pause halfway between each pair on a phone and verify that no headline covers the next section.
 
 製作一個分成三段的敘事網頁，在手機上捲動到各段交界處暫停，確認標題不會蓋住下一段內容。
 
-**Anshu Chimala · Iterate against a target image · 依目標圖反覆調整**
+**Anshu Chimala — Iterate against a target image · 依目標圖反覆調整**
 
 Set a target for a weather widget. Compare the first and last screenshots and verify that the critic’s original spacing concern is resolved.
 

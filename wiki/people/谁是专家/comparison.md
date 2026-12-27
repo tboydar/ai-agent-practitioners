@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# 谁是专家 · Format official documents · 套用公文格式
+# 谁是专家 — Format official documents · 套用公文格式
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [谁是专家](README.md) · [dualface](../dualface/README.md)
 
@@ -15,7 +15,7 @@
 
 谁是专家 把支援的 CEB 文件轉換流程與 Word 排版工具搭配，依中國 GB/T 9704 格式產出可編輯文件。
 
-## Compared with dualface · 與 dualface 的作品比較
+## Compared with dualface — 與 dualface 的作品比較
 
 **dualface/ste-zh**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**谁是专家 · Format official documents · 套用公文格式**
+**谁是专家 — Format official documents · 套用公文格式**
 
 Use a public sample notice with nested headings. Open the Word file and verify the heading levels, margins and editable body text.
 
 以含多層標題的公開通知為範例，打開 Word 檔核對標題層級、邊界與內文是否可編輯。
 
-**dualface · Report verified status · 回報已驗證狀態**
+**dualface — Report verified status · 回報已驗證狀態**
 
 Summarize a patch with passing tests and a pending deployment. Check that the update distinguishes both states without changing the code.
 

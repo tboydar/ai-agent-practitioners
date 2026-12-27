@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Ivan Murzak · Inspect a Unity scene · 檢視 Unity 場景
+# Ivan Murzak — Inspect a Unity scene · 檢視 Unity 場景
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Ivan Murzak](README.md) · [Betsy](../betsy/README.md)
 
@@ -15,7 +15,7 @@ Ivan Murzak connects coding agents to the Unity editor through Unity-MCP. The ed
 
 Ivan Murzak 用 Unity-MCP 串接程式代理與 Unity 編輯器，讓代理改完程式後還能檢視場景。
 
-## Compared with Betsy · 與 Betsy 的作品比較
+## Compared with Betsy — 與 Betsy 的作品比較
 
 **Besty0728/Unity-Skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Ivan Murzak · Inspect a Unity scene · 檢視 Unity 場景**
+**Ivan Murzak — Inspect a Unity scene · 檢視 Unity 場景**
 
 Move a virtual camera in a sample scene. Compare two views and check whether the subject stays inside the frame during play.
 
 在範例場景移動虛擬攝影機，比對兩個視角，確認執行時主體仍在畫面內。
 
-**Betsy · Repeat Unity scene edits · 批次編輯 Unity 場景**
+**Betsy — Repeat Unity scene edits · 批次編輯 Unity 場景**
 
 Arrange five cubes in a sample scene. Save and reopen it to verify the spacing and confirm that the camera has stayed in place.
 

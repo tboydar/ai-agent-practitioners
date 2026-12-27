@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Huy Tieu · Review vault cleanup · 審核筆記整理結果
+# Huy Tieu — Review vault cleanup · 審核筆記整理結果
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Huy Tieu](README.md) · [Eugeniu Ghelbur](../eugeniu-ghelbur/README.md)
 
@@ -15,7 +15,7 @@ Huy Tieu’s COG keeps knowledge in Markdown and records maintenance changes ind
 
 Huy Tieu 的 COG 用 Markdown 儲存知識，逐筆記錄整理結果，讓 Obsidian 使用者能單獨撤銷某次修改。
 
-## Compared with Eugeniu Ghelbur · 與 Eugeniu Ghelbur 的作品比較
+## Compared with Eugeniu Ghelbur — 與 Eugeniu Ghelbur 的作品比較
 
 **eugeniughelbur/obsidian-second-brain**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Huy Tieu · Review vault cleanup · 審核筆記整理結果**
+**Huy Tieu — Review vault cleanup · 審核筆記整理結果**
 
 Try it on a copy of a vault with two isolated notes. Undo one new backlink and check the other changes survive.
 
 在含有兩篇孤立筆記的知識庫副本上試用。撤銷其中一筆反向連結，確認其他修改仍保留。
 
-**Eugeniu Ghelbur · Preserve decisions in Obsidian · 保存決策筆記**
+**Eugeniu Ghelbur — Preserve decisions in Obsidian · 保存決策筆記**
 
 Record a naming decision and its rationale in one session. Open another session and check whether it retrieves the decision and points to the saved note.
 

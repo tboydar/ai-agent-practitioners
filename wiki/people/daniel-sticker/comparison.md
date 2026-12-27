@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Daniel Sticker · Check a job listing · 核對職缺內容
+# Daniel Sticker — Check a job listing · 核對職缺內容
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Daniel Sticker](README.md) · [Mads Lorentzen](../mads-lorentzen/README.md)
 
@@ -15,7 +15,7 @@ Daniel Sticker’s independent LinkedIn integration includes job and company inf
 
 Daniel Sticker 的獨立 LinkedIn 整合涵蓋職缺與公司資訊，可用職缺原文比對雇主說明和求職者自己的筆記。
 
-## Compared with Mads Lorentzen · 與 Mads Lorentzen 的作品比較
+## Compared with Mads Lorentzen — 與 Mads Lorentzen 的作品比較
 
 **ai-job-search-dev/ai-job-search**
 
@@ -48,13 +48,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Daniel Sticker · Check a job listing · 核對職缺內容**
+**Daniel Sticker — Check a job listing · 核對職缺內容**
 
 Use a public job description and a fictional summary. Flag any requirements in the summary that the posting never mentions.
 
 用公開職缺與虛構摘要練習，標出摘要裡出現、原文卻沒提到的條件。
 
-**Mads Lorentzen · Tailor application materials · 調整求職資料**
+**Mads Lorentzen — Tailor application materials · 調整求職資料**
 
 Use a fictional résumé and a role description. Trace every added claim in the cover letter to an item in the original résumé.
 

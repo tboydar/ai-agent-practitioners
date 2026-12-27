@@ -3,13 +3,13 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Gimi（米未可）
+# Gimi (米未可)
 
 [People · 人物](../README.md) · [Compare with Jim Liu · 作品比較與圖解](comparison.md)
 
-Gimi（米未可） treats an illustration as an explanation of a relationship. The skill can carry the same narrator across a sequence of hand-drawn comparisons.
+Gimi (米未可) treats an illustration as an explanation of a relationship. The skill can carry the same narrator across a sequence of hand-drawn comparisons.
 
-Gimi（米未可）把插圖當成解釋關係的工具，讓同一個解說角色帶讀者看懂一連串手繪對照圖。
+Gimi (米未可)把插圖當成解釋關係的工具，讓同一個解說角色帶讀者看懂一連串手繪對照圖。
 
 ## [GiMi-Xiaomi/gimi-illustration-skill](https://github.com/GiMi-Xiaomi/gimi-illustration-skill/tree/0f602eaf5c50c8b0c7a4619ce53095cfc9e30622)
 
@@ -25,6 +25,6 @@ Gimi（米未可）把插圖當成解釋關係的工具，讓同一個解說角�
 
 ### Attribution · 署名依據
 
-Project credits · 專案署名　Gimi（米未可）
+Project credits · 專案署名　Gimi (米未可)
 
 [README.md](https://github.com/GiMi-Xiaomi/gimi-illustration-skill/blob/0f602eaf5c50c8b0c7a4619ce53095cfc9e30622/README.md)

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Hassan El Mghari · Test a visual theme · 測試視覺主題
+# Hassan El Mghari — Test a visual theme · 測試視覺主題
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Hassan El Mghari](README.md) · [Paul Bakaus](../paul-bakaus/README.md)
 
@@ -17,7 +17,7 @@ Together AI 的 Hallmark 外掛署名 Hassan El Mghari。它依需求提供多�
 
 **Tools & skills · 工具與技能**　hallmark, sloplint, Chrome
 
-## Compared with Paul Bakaus · 與 Paul Bakaus 的作品比較
+## Compared with Paul Bakaus — 與 Paul Bakaus 的作品比較
 
 **pbakaus/impeccable**
 
@@ -46,13 +46,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Hassan El Mghari · Test a visual theme · 測試視覺主題**
+**Hassan El Mghari — Test a visual theme · 測試視覺主題**
 
 Use a pricing page with three plans. Switch themes and confirm the selected plan, prices and primary action remain easy to distinguish on a phone.
 
 拿有三種方案的定價頁切換主題，確認在手機上仍能看清已選方案、價格與主要操作按鈕。
 
-**Paul Bakaus · Audit an existing interface · 檢查既有介面**
+**Paul Bakaus — Audit an existing interface · 檢查既有介面**
 
 Review a sign-up form with faint labels. Darken the labels and repeat the audit to see which findings clear and which still need design work.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# JOJO · Reconcile software records · 核對軟體登記資料
+# JOJO — Reconcile software records · 核對軟體登記資料
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [JOJO](README.md) · [handsomestWei](../handsomestwei/README.md)
 
@@ -15,7 +15,7 @@ JOJO’s project prepares software registration materials locally and coordinate
 
 JOJO 的專案在本機整理軟體著作權登記資料，協助統一表單欄位、操作手冊與程式碼節錄中的產品名稱和版本。
 
-## Compared with handsomestWei · 與 handsomestWei 的作品比較
+## Compared with handsomestWei — 與 handsomestWei 的作品比較
 
 **handsomestWei/patent-disclosure-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**JOJO · Reconcile software records · 核對軟體登記資料**
+**JOJO — Reconcile software records · 核對軟體登記資料**
 
 Use a fictional app with one outdated version label in its manual. Compare the draft documents and verify that the inconsistency is visible before export.
 
 準備一個虛構應用程式，故意在手冊留下一處舊版本號。比對各份草稿，確認匯出前能找到這處不一致。
 
-**handsomestWei · Organize disclosure materials · 整理技術揭露資料**
+**handsomestWei — Organize disclosure materials · 整理技術揭露資料**
 
 Use a fictional product description and a corrected sketch. Confirm that the component labels agree across the drawing and draft and that the change is traceable.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Yusuf Karaaslan · Convert documentation to skills · 把文件整理成技能
+# Yusuf Karaaslan — Convert documentation to skills · 把文件整理成技能
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Yusuf Karaaslan](README.md) · [WoJi](../woji/README.md)
 
@@ -15,7 +15,7 @@ Yusuf Karaaslan’s Skill Seekers takes material from documentation sites, repos
 
 Yusuf Karaaslan 的 Skill Seekers 從文件網站、專案和 PDF 整理代理需要的資料。保留來源界線，讀者才容易追查技能指引的原文。
 
-## Compared with WoJi · 與 WoJi 的作品比較
+## Compared with WoJi — 與 WoJi 的作品比較
 
 **WoJiSama/skill-based-architecture**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Yusuf Karaaslan · Convert documentation to skills · 把文件整理成技能**
+**Yusuf Karaaslan — Convert documentation to skills · 把文件整理成技能**
 
 Use a short manual with two versions of one option. Verify that the generated skill associates the option with the intended version.
 
 準備一份記載同一選項兩個版本的短手冊，確認產生的技能能正確對應指定版本。
 
-**WoJi · Route project instructions · 依任務選取專案指引**
+**WoJi — Route project instructions · 依任務選取專案指引**
 
 Separate billing and layout rules. Give the agent a spacing change and check which guidance it loads and why.
 

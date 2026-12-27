@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# 宋夏天Dazzle · Compare map layers · 比對地圖圖層
+# 宋夏天Dazzle — Compare map layers · 比對地圖圖層
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [宋夏天Dazzle](README.md) · [Yuta Sato](../yuta-sato/README.md)
 
@@ -15,7 +15,7 @@
 
 宋夏天Dazzle 讓 Vue 與 React 專案共用地理資料和視覺主題，結合平面地圖與 Three.js 立體視圖。
 
-## Compared with Yuta Sato · 與 Yuta Sato 的作品比較
+## Compared with Yuta Sato — 與 Yuta Sato 的作品比較
 
 **c2g-dev/city2graph**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**宋夏天Dazzle · Compare map layers · 比對地圖圖層**
+**宋夏天Dazzle — Compare map layers · 比對地圖圖層**
 
 Plot three public landmarks in both views. Switch between them and compare each marker’s position relative to the river.
 
 在兩種視圖中標出三個公共地標，切換視圖比對各標記與河流的相對位置。
 
-**Yuta Sato · Model a street network · 建立街道路網**
+**Yuta Sato — Model a street network · 建立街道路網**
 
 Convert a small street map with one cul-de-sac. Verify that the dead end has a single connection and that intersections match the map.
 

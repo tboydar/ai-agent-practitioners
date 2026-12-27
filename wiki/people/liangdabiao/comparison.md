@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# liangdabiao · Compare marketplace listings · 比較電商商品頁
+# liangdabiao — Compare marketplace listings · 比較電商商品頁
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [liangdabiao](README.md) · [feige](../feige/README.md)
 
@@ -15,7 +15,7 @@ liangdabiao’s Amazon research kit separates analysis of a single listing, a pr
 
 liangdabiao 把 Amazon 研究拆成單一商品頁、商品類別與顧客評論等不同層次。
 
-## Compared with feige · 與 feige 的作品比較
+## Compared with feige — 與 feige 的作品比較
 
 **feichanggege/ecommerce-visual-copywriting-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**liangdabiao · Compare marketplace listings · 比較電商商品頁**
+**liangdabiao — Compare marketplace listings · 比較電商商品頁**
 
 Compare two travel mugs in one marketplace. Check whether each complaint about leaks points to a specific listing or the wider category.
 
 比較同一站點的兩款隨行杯，確認每條漏水抱怨都能分辨是個別商品問題，還是整個品類的現象。
 
-**feige · Ground product copy in evidence · 核實商品圖文賣點**
+**feige — Ground product copy in evidence · 核實商品圖文賣點**
 
 Prepare three product cards from a sample specification sheet. Match every numeric claim to the sheet and flag unsupported comparisons.
 

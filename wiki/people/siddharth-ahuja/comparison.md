@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Siddharth Ahuja · Edit a Blender scene · 調整 Blender 場景
+# Siddharth Ahuja — Edit a Blender scene · 調整 Blender 場景
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Siddharth Ahuja](README.md) · [Nyxera](../nyxera/README.md)
 
@@ -15,7 +15,7 @@ Siddharth Ahuja’s MCP for Blender lets a user describe changes to a 3D scene i
 
 Siddharth Ahuja 的 MCP for Blender 讓使用者以對話描述 3D 場景的變更，再回到 Blender 檢視各個物件。
 
-## Compared with Nyxera · 與 Nyxera 的作品比較
+## Compared with Nyxera — 與 Nyxera 的作品比較
 
 **Nyxera0x/cutaway**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Siddharth Ahuja · Edit a Blender scene · 調整 Blender 場景**
+**Siddharth Ahuja — Edit a Blender scene · 調整 Blender 場景**
 
 Place a lamp beside a model desk. Move the lamp and check the object list and camera view to confirm that the desk stayed in place.
 
 在書桌模型旁放一盞燈，移動燈具後核對物件清單和相機視角，確認書桌留在原位。
 
-**Nyxera · Show an exploded view · 展示立體分解圖**
+**Nyxera — Show an exploded view · 展示立體分解圖**
 
 Use a drawing of a toy clock. Compare its closed silhouette with the drawing and label any imagined interior parts.
 

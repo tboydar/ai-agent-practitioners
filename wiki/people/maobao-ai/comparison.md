@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# maobao_ai · Animate depth layers · 製作分層視差
+# maobao_ai — Animate depth layers · 製作分層視差
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [maobao_ai](README.md) · [Ross](../ross/README.md)
 
@@ -15,7 +15,7 @@ maobao_ai splits a still image into transparent layers according to scene depth 
 
 maobao_ai 先依景深把靜態影像拆成透明圖層，再以不同速度移動各層來產生視差。
 
-## Compared with Ross · 與 Ross 的作品比較
+## Compared with Ross — 與 Ross 的作品比較
 
 **rossark0/rossark-motion-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**maobao_ai · Animate depth layers · 製作分層視差**
+**maobao_ai — Animate depth layers · 製作分層視差**
 
 Try an original landscape with a tree in front. Watch the camera move and check for exposed gaps along the branches.
 
 用一張前景有樹的原創風景圖試做，跟著鏡頭移動檢查樹枝邊緣有沒有露出空隙。
 
-**Ross · Animate subtle movement · 設計細微動作**
+**Ross — Animate subtle movement · 設計細微動作**
 
 Animate an original character waiting for a bus. Replay the loop and look for sudden jumps in the shoulders or eyes.
 

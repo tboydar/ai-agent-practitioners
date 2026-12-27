@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Raphael Simon · Generate APIs from a contract · 從契約產生 API
+# Raphael Simon — Generate APIs from a contract · 從契約產生 API
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Raphael Simon](README.md) · [Timothy Jaeryang Baek](../timothy-jaeryang-baek/README.md)
 
@@ -15,7 +15,7 @@ Raphael Simon’s Goa starts with a service contract in Go. The same operation a
 
 Raphael Simon 的 Goa 從 Go 撰寫的服務契約出發，以同一組操作與驗證規則產生 HTTP、gRPC 等介面。
 
-## Compared with Timothy Jaeryang Baek · 與 Timothy Jaeryang Baek 的作品比較
+## Compared with Timothy Jaeryang Baek — 與 Timothy Jaeryang Baek 的作品比較
 
 **open-webui/mcpo**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Raphael Simon · Generate APIs from a contract · 從契約產生 API**
+**Raphael Simon — Generate APIs from a contract · 從契約產生 API**
 
 Define a catalog search with a required term. Check that both generated interfaces keep the requirement.
 
 設計搜尋詞必填的目錄查詢，確認生成的兩種介面都保留必填限制。
 
-**Timothy Jaeryang Baek · Present tools through OpenAPI · 用 OpenAPI 呈現工具**
+**Timothy Jaeryang Baek — Present tools through OpenAPI · 用 OpenAPI 呈現工具**
 
 Compare a sample unit converter with its generated description. Check that both required units and the numeric input are present.
 

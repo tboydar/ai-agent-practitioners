@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# dualface · Report verified status · 回報已驗證狀態
+# dualface — Report verified status · 回報已驗證狀態
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [dualface](README.md) · [LIUwenhao](../liuwenhao/README.md)
 
@@ -15,7 +15,7 @@ dualface adapts controlled language principles to Simplified Chinese progress up
 
 dualface 把受控語言原則用在簡體中文進度回報，以固定的狀態用語搭配具體驗證紀錄。
 
-## Compared with LIUwenhao · 與 LIUwenhao 的作品比較
+## Compared with LIUwenhao — 與 LIUwenhao 的作品比較
 
 **LB623/no-negative-echo**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**dualface · Report verified status · 回報已驗證狀態**
+**dualface — Report verified status · 回報已驗證狀態**
 
 Summarize a patch with passing tests and a pending deployment. Check that the update distinguishes both states without changing the code.
 
 摘要一筆已通過測試、尚待部署的修正，確認回報分清兩種狀態，也沒有修改程式碼。
 
-**LIUwenhao · Summarize accepted changes · 摘要定案變更**
+**LIUwenhao — Summarize accepted changes · 摘要定案變更**
 
 Give it a diff and two discarded proposals. Verify the title and summary describe only what the diff actually delivers.
 

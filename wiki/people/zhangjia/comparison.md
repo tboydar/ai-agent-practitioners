@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# ZhangJia · Lay out social cards · 排版社群圖卡
+# ZhangJia — Lay out social cards · 排版社群圖卡
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [ZhangJia](README.md) · [子圭时安](../子圭时安/README.md)
 
@@ -15,7 +15,7 @@ ZhangJia’s Xiaohongshu collection separates writing a post, rendering themed c
 
 ZhangJia 的小紅書技能集將撰稿、套用主題製作圖卡和決定是否發布分成不同步驟。
 
-## Compared with 子圭时安 · 與 子圭时安 的作品比較
+## Compared with 子圭时安 — 與 子圭时安 的作品比較
 
 **ziguishian/xhs-visual-director-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**ZhangJia · Lay out social cards · 排版社群圖卡**
+**ZhangJia — Lay out social cards · 排版社群圖卡**
 
 Format a recipe as a set of draft cards. Check that the ingredient quantities remain intact and each step fits on its card before publication.
 
 把食譜製成一組圖卡草稿，發布前核對食材份量是否完整，每個步驟能否在卡片內顯示。
 
-**子圭时安 · Approve a sample card · 確認輪播樣圖**
+**子圭时安 — Approve a sample card · 確認輪播樣圖**
 
 Ask for a café guide and change the sample headline. Check every later card follows the approved typography.
 

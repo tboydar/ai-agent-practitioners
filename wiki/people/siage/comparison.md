@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Siage · Map task dependencies · 整理任務相依關係
+# Siage — Map task dependencies · 整理任務相依關係
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Siage](README.md) · [Ran Aroussi](../ran-aroussi/README.md)
 
@@ -15,7 +15,7 @@ Siage’s Shrimp Task Manager keeps task dependencies visible while a coding age
 
 Siage 的 Shrimp Task Manager 在程式代理拆解大型功能時保留任務相依關係，方便解釋後續工作必須等待的原因。
 
-## Compared with Ran Aroussi · 與 Ran Aroussi 的作品比較
+## Compared with Ran Aroussi — 與 Ran Aroussi 的作品比較
 
 **automazeio/ccpm**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Siage · Map task dependencies · 整理任務相依關係**
+**Siage — Map task dependencies · 整理任務相依關係**
 
 Plan a chart fed by a new API. Identify work that can start with sample data and the check that needs the live response.
 
 規劃串接新 API 的圖表，分清楚哪些工作能用範例資料先做，哪個檢查必須等實際回應。
 
-**Ran Aroussi · Coordinate through issues · 透過議題分工**
+**Ran Aroussi — Coordinate through issues · 透過議題分工**
 
 Split a report feature into data and display work. Check whether each issue names its dependency and a visible completion condition.
 

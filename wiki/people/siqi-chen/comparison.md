@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Siqi Chen · Edit from a voice sample · 依語氣樣本改稿
+# Siqi Chen — Edit from a voice sample · 依語氣樣本改稿
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Siqi Chen](README.md) · [Conor Bronsdon](../conor-bronsdon/README.md)
 
@@ -17,7 +17,7 @@ Siqi Chen 的 Humanizer 列出常見的寫作慣性，也能參考作者提供�
 
 **Tools & skills · 工具與技能**　humanizer, Claude Code
 
-## Compared with Conor Bronsdon · 與 Conor Bronsdon 的作品比較
+## Compared with Conor Bronsdon — 與 Conor Bronsdon 的作品比較
 
 **conorbronsdon/avoid-ai-writing**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Siqi Chen · Edit from a voice sample · 依語氣樣本改稿**
+**Siqi Chen — Edit from a voice sample · 依語氣樣本改稿**
 
 Supply an announcement and a past newsletter. Compare how the opening reads, then confirm that the launch date and quoted customer comment remain intact.
 
 提供一篇公告和一封舊電子報，比較改寫後的開場語氣，再核對發布日期和顧客引言是否完整保留。
 
-**Conor Bronsdon · Review wording before editing · 修改前先檢視用字**
+**Conor Bronsdon — Review wording before editing · 修改前先檢視用字**
 
 Run the review on a newsletter you wrote and keep the initial draft. Compare the flagged phrases with the final changes and check that distinctive expressions remain.
 

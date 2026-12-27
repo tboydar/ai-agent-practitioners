@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Clayton Kim · Review edits for voice · 審閱語氣修改
+# Clayton Kim — Review edits for voice · 審閱語氣修改
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Clayton Kim](README.md) · [橘子 (Orange)](../橘子-orange/README.md)
 
@@ -15,7 +15,7 @@ Clayton Kim’s unslop can learn a voice from writing samples and offer edits fo
 
 Clayton Kim 的 unslop 可以從文章範例學習筆調，修改草稿前先列出建議供作者審閱。
 
-## Compared with 橘子 (Orange) · 與 橘子 (Orange) 的作品比較
+## Compared with 橘子 (Orange) — 與 橘子 (Orange) 的作品比較
 
 **orange2ai/renwei-writing**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Clayton Kim · Review edits for voice · 審閱語氣修改**
+**Clayton Kim — Review edits for voice · 審閱語氣修改**
 
 Give it two of your essays and a draft with clichés. Check the suggestions flag the clichés while preserving a deliberate recurring phrase.
 
 提供兩篇自己的文章和一份帶有套話的草稿，確認建議標出套話，也保留刻意重複的慣用語。
 
-**橘子 (Orange) · Preserve lived details · 保留親身細節**
+**橘子 (Orange) — Preserve lived details · 保留親身細節**
 
 Shorten a personal account of missing a train. Check that the lost time and the writer’s choice remain explicit.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Ross · Animate subtle movement · 設計細微動作
+# Ross — Animate subtle movement · 設計細微動作
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Ross](README.md) · [Dhruv Jaradi](../dhruv-jaradi/README.md)
 
@@ -15,7 +15,7 @@ Ross uses small changes in gaze, breathing and weight distribution to keep illus
 
 Ross 透過視線、呼吸與重心的細微變化，讓插畫人物在大動作之間仍有自然的動態。
 
-## Compared with Dhruv Jaradi · 與 Dhruv Jaradi 的作品比較
+## Compared with Dhruv Jaradi — 與 Dhruv Jaradi 的作品比較
 
 **JDhruv14/line-art-animation**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Ross · Animate subtle movement · 設計細微動作**
+**Ross — Animate subtle movement · 設計細微動作**
 
 Animate an original character waiting for a bus. Replay the loop and look for sudden jumps in the shoulders or eyes.
 
 讓自己設計的人物等公車，重複播放動畫，檢查肩膀或眼睛有沒有突然跳動。
 
-**Dhruv Jaradi · Animate SVG figures · 製作 SVG 人物動畫**
+**Dhruv Jaradi — Animate SVG figures · 製作 SVG 人物動畫**
 
 Animate a walker at two display sizes. Look for crisp outlines and check the planted foot stays still during each step.
 

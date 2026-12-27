@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Louise de Sadeleer · Pick interview highlights · 挑選訪談精華
+# Louise de Sadeleer — Pick interview highlights · 挑選訪談精華
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Louise de Sadeleer](README.md) · [Shogo Kajiyama](../shogo-kajiyama/README.md)
 
@@ -15,7 +15,7 @@ Louise de Sadeleer uses the transcript as an editing guide in Clipify. Whisper p
 
 Louise de Sadeleer 的 Clipify 先用 Whisper 產生逐字稿，再從對話轉折挑選適合剪成直式短片的片段。
 
-## Compared with Shogo Kajiyama · 與 Shogo Kajiyama 的作品比較
+## Compared with Shogo Kajiyama — 與 Shogo Kajiyama 的作品比較
 
 **kajisho5/ffmpeg-skill**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Louise de Sadeleer · Pick interview highlights · 挑選訪談精華**
+**Louise de Sadeleer — Pick interview highlights · 挑選訪談精華**
 
 Start with a three-minute interview. Watch the selected clip on mute and check that the captions preserve both question and answer.
 
 拿三分鐘訪談試剪，靜音觀看精華片段，檢查字幕能否完整交代問答。
 
-**Shogo Kajiyama · Verify a local video cut · 檢查本機剪輯成品**
+**Shogo Kajiyama — Verify a local video cut · 檢查本機剪輯成品**
 
 Trim a ten-second sample to six seconds. Check the duration, first frame and audio at the cut.
 

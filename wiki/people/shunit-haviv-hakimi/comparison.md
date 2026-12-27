@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Shunit Haviv Hakimi · Package a launch video · 準備發表影片與貼文
+# Shunit Haviv Hakimi — Package a launch video · 準備發表影片與貼文
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Shunit Haviv Hakimi](README.md) · [Wei Yihao](../wei-yihao/README.md)
 
@@ -15,7 +15,7 @@ Shunit Haviv Hakimi’s brag builds a short launch video with HyperFrames and pr
 
 Shunit Haviv Hakimi 的 brag 透過 HyperFrames 製作發表短片，同時準備配樂和社群貼文文案。
 
-## Compared with Wei Yihao · 與 Wei Yihao 的作品比較
+## Compared with Wei Yihao — 與 Wei Yihao 的作品比較
 
 **Vincentwei1021/video-shotcraft**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Shunit Haviv Hakimi · Package a launch video · 準備發表影片與貼文**
+**Shunit Haviv Hakimi — Package a launch video · 準備發表影片與貼文**
 
 Use a demo of a new export feature. Watch the cut without sound and check that the text and accompanying post both describe the format shown.
 
 拿新匯出功能的示範製作短片。靜音播放，核對畫面文字與配套貼文是否都正確描述影片中的檔案格式。
 
-**Wei Yihao · Edit a launch sequence · 剪輯發表短片**
+**Wei Yihao — Edit a launch sequence · 剪輯發表短片**
 
 Use three screens from your own app. Slow down the feature reveal in the editor and check that the final title still appears at the intended moment.
 

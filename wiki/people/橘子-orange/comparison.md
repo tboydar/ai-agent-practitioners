@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# 橘子 (Orange) · Preserve lived details · 保留親身細節
+# 橘子 (Orange) — Preserve lived details · 保留親身細節
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [橘子 (Orange)](README.md) · [Clayton Kim](../clayton-kim/README.md)
 
@@ -15,7 +15,7 @@
 
 橘子 (Orange) 共同整理的改稿方法會追問，這段話是誰的親身經歷，當事人付出了什麼代價。
 
-## Compared with Clayton Kim · 與 Clayton Kim 的作品比較
+## Compared with Clayton Kim — 與 Clayton Kim 的作品比較
 
 **theclaymethod/unslop**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**橘子 (Orange) · Preserve lived details · 保留親身細節**
+**橘子 (Orange) — Preserve lived details · 保留親身細節**
 
 Shorten a personal account of missing a train. Check that the lost time and the writer’s choice remain explicit.
 
 縮短一段錯過火車的親身經歷，確認耽誤的時間與當下做的選擇仍交代清楚。
 
-**Clayton Kim · Review edits for voice · 審閱語氣修改**
+**Clayton Kim — Review edits for voice · 審閱語氣修改**
 
 Give it two of your essays and a draft with clichés. Check the suggestions flag the clichés while preserving a deliberate recurring phrase.
 

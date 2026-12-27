@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Ahmad Othman Ammar Adi · Resume from project files · 從專案檔案接續工作
+# Ahmad Othman Ammar Adi — Resume from project files · 從專案檔案接續工作
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Ahmad Othman Ammar Adi](README.md) · [Alex Newman](../alex-newman/README.md)
 
@@ -17,7 +17,7 @@ Ahmad Othman Ammar Adi 把計畫、發現與進度分別存進三份 Markdown �
 
 **Tools & skills · 工具與技能**　planning-with-files, task_plan.md, findings.md, progress.md
 
-## Compared with Alex Newman · 與 Alex Newman 的作品比較
+## Compared with Alex Newman — 與 Alex Newman 的作品比較
 
 **thedotmack/claude-mem**
 
@@ -46,13 +46,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Ahmad Othman Ammar Adi · Resume from project files · 從專案檔案接續工作**
+**Ahmad Othman Ammar Adi — Resume from project files · 從專案檔案接續工作**
 
 Stop after a test fails and reopen the project in a new session. Check that the agent identifies the failed test and resumes the correct phase.
 
 在測試失敗後暫停，開啟新的工作階段。確認代理找出失敗的測試，並從正確的階段繼續。
 
-**Alex Newman · Recall yesterday’s decision · 找回昨天的決策**
+**Alex Newman — Recall yesterday’s decision · 找回昨天的決策**
 
 Record why a test uses a fixed date. Start a new session and compare the reason it recalls with the original note.
 

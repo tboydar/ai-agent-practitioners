@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Shaun Smith · Compare agent configurations · 比較代理設定
+# Shaun Smith — Compare agent configurations · 比較代理設定
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Shaun Smith](README.md) · [Kenny Vaneetvelde](../kenny-vaneetvelde/README.md)
 
@@ -15,7 +15,7 @@ Shaun Smith’s fast-agent connects model providers and tools in an environment 
 
 Shaun Smith 的 fast-agent 整合模型服務與工具，供開發者建立和評估代理。固定一個小任務就能觀察不同設定的差異。
 
-## Compared with Kenny Vaneetvelde · 與 Kenny Vaneetvelde 的作品比較
+## Compared with Kenny Vaneetvelde — 與 Kenny Vaneetvelde 的作品比較
 
 **Eigenwise/atomic-agents**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Shaun Smith · Compare agent configurations · 比較代理設定**
+**Shaun Smith — Compare agent configurations · 比較代理設定**
 
 Ask two configurations to classify the same five notes. Record which labels changed and whether both runs returned five answers.
 
 讓兩組設定為相同五則筆記分類，記錄標籤的差異，並確認兩次都回傳五筆結果。
 
-**Kenny Vaneetvelde · Swap one pipeline component · 替換流程中的元件**
+**Kenny Vaneetvelde — Swap one pipeline component · 替換流程中的元件**
 
 Replace the summarizer in a two-stage reading assistant. Check whether the same downstream component can still consume its output.
 

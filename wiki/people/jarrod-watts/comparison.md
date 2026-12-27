@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Jarrod Watts · Read live session indicators · 讀取即時工作指標
+# Jarrod Watts — Read live session indicators · 讀取即時工作指標
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Jarrod Watts](README.md) · [Aleksei Volodin](../aleksei-volodin/README.md)
 
@@ -15,7 +15,7 @@ Jarrod Watts places Claude HUD beneath the input line. It keeps context usage, a
 
 Jarrod Watts 把 Claude HUD 放在輸入列下方，使用者撰寫下一則提示時，仍能看到上下文用量、使用中的工具和任務進度。
 
-## Compared with Aleksei Volodin · 與 Aleksei Volodin 的作品比較
+## Compared with Aleksei Volodin — 與 Aleksei Volodin 的作品比較
 
 **alexeyw/lot-map**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Jarrod Watts · Read live session indicators · 讀取即時工作指標**
+**Jarrod Watts — Read live session indicators · 讀取即時工作指標**
 
 Observe a short editing session. Note which indicator changes when a tool starts and which reflects the remaining context.
 
 觀察一次短暫的編輯工作，分辨工具啟動時變動的指標與反映剩餘上下文的指標。
 
-**Aleksei Volodin · See events on a map · 從地圖看工具事件**
+**Aleksei Volodin — See events on a map · 從地圖看工具事件**
 
 Watch a short editing task with a known tool call. Match one visible pulse to its event in the session record.
 

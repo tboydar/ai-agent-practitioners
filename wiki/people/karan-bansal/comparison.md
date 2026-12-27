@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Karan Bansal · Read a sample tax report · 閱讀報稅範例
+# Karan Bansal — Read a sample tax report · 閱讀報稅範例
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Karan Bansal](README.md) · [Romain Simon](../romain-simon/README.md)
 
@@ -15,7 +15,7 @@ Karan Bansal’s Indian tax preparation project separates conversational input f
 
 Karan Bansal 的印度報稅準備工具把對話輸入與程式計算分開，並提供虛構資料的完整範例。
 
-## Compared with Romain Simon · 與 Romain Simon 的作品比較
+## Compared with Romain Simon — 與 Romain Simon 的作品比較
 
 **romainsimon/paperasse**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Karan Bansal · Read a sample tax report · 閱讀報稅範例**
+**Karan Bansal — Read a sample tax report · 閱讀報稅範例**
 
 Review only the sample report. Match each amount to a labeled section and note which year the example covers.
 
 僅檢視範例報告，逐筆核對金額所屬欄位，記下範例適用的年度。
 
-**Romain Simon · Classify French administrative documents · 分類法國行政文件**
+**Romain Simon — Classify French administrative documents · 分類法國行政文件**
 
 Sort sample invoice and tax document titles by the catalog’s headings. Check that each entry points to the correct French source category.
 

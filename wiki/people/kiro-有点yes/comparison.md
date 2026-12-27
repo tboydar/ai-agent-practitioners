@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Kiro 有点Yes · Link articles to concepts · 串連文章與概念
+# Kiro 有点Yes — Link articles to concepts · 串連文章與概念
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Kiro 有点Yes](README.md) · [Ethan Joffe](../ethan-joffe/README.md)
 
@@ -15,7 +15,7 @@ Kiro 有点Yes adapts the LLM Wiki pattern to local Markdown files that multiple
 
 Kiro 有点Yes 將 LLM Wiki 架構落實在本機 Markdown 檔案中，讓不同代理能更新內容，讀者也能透過關聯圖探索筆記。
 
-## Compared with Ethan Joffe · 與 Ethan Joffe 的作品比較
+## Compared with Ethan Joffe — 與 Ethan Joffe 的作品比較
 
 **atomicstrata/llm-wiki-compiler**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Kiro 有点Yes · Link articles to concepts · 串連文章與概念**
+**Kiro 有点Yes — Link articles to concepts · 串連文章與概念**
 
 Add two essays on the same term. Follow links from the shared concept page and verify that each definition leads to its own source.
 
 加入兩篇討論相同術語的文章，從共用概念頁沿連結回查，確認各個定義都能找到自己的來源。
 
-**Ethan Joffe · Retrieve cited source lines · 找回引文行號**
+**Ethan Joffe — Retrieve cited source lines · 找回引文行號**
 
 Compile two reports with different dates. Ask about the later figure and follow the citation to its exact line in the newer report.
 

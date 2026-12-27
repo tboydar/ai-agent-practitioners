@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Conal Mullan · Narrate a screen recording · 替操作錄影配音
+# Conal Mullan — Narrate a screen recording · 替操作錄影配音
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Conal Mullan](README.md) · [Bart](../bart/README.md)
 
@@ -15,7 +15,7 @@ Conal Mullan’s Agent Video Toolkit combines recorded demonstrations or supplie
 
 Conal Mullan 的 Agent Video Toolkit 能整合操作錄影或現成片段、旁白與字幕，並檢查輸出的影片。
 
-## Compared with Bart · 與 Bart 的作品比較
+## Compared with Bart — 與 Bart 的作品比較
 
 **Barty-Bart/motion-graphics**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Conal Mullan · Narrate a screen recording · 替操作錄影配音**
+**Conal Mullan — Narrate a screen recording · 替操作錄影配音**
 
 Pair a screen recording with a script that explains three clicks. Watch the final MP4 and verify that each instruction precedes the relevant click.
 
 替螢幕錄影加上說明三次點擊的旁白稿，播放成片，確認每句指示都出現在對應的點擊之前。
 
-**Bart · Time graphics to narration · 依旁白安排圖像**
+**Bart — Time graphics to narration · 依旁白安排圖像**
 
 Use a recorded walkthrough that mentions three milestones. Check that the graphic for each milestone appears during its corresponding phrase.
 

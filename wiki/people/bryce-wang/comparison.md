@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Bryce Wang · Verify empirical results · 核實實證結果
+# Bryce Wang — Verify empirical results · 核實實證結果
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Bryce Wang](README.md) · [Yang Ruofeng](../yang-ruofeng/README.md)
 
@@ -15,7 +15,7 @@ Bryce Wang’s work with the AERS team includes numerical benchmarks that recalc
 
 Bryce Wang 參與的 AERS 團隊專案收錄數值評測，每次執行都會從原始資料重新計算預期結果。
 
-## Compared with Yang Ruofeng · 與 Yang Ruofeng 的作品比較
+## Compared with Yang Ruofeng — 與 Yang Ruofeng 的作品比較
 
 **wanshuiyin/Auto-claude-code-research-in-sleep**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Bryce Wang · Verify empirical results · 核實實證結果**
+**Bryce Wang — Verify empirical results · 核實實證結果**
 
 Use a synthetic survey with one missing response. Recalculate the mean by hand and verify that the report gives both the right value and the number of valid responses.
 
 用一份缺了一筆回答的模擬問卷試做，手算平均值，核對報告中的數值和有效回答數。
 
-**Yang Ruofeng · Coordinate research and review · 協調研究與審查**
+**Yang Ruofeng — Coordinate research and review · 協調研究與審查**
 
 Update a result in a small benchmark study. Check whether the next draft and the independent review both use the revised figure and point to its source.
 

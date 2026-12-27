@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Pietro · Build an MCP app view · 製作 MCP 應用畫面
+# Pietro — Build an MCP app view · 製作 MCP 應用畫面
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Pietro](README.md) · [Timothy Jaeryang Baek](../timothy-jaeryang-baek/README.md)
 
@@ -15,7 +15,7 @@ Pietro shares credit for mcp-use with Luigi, Enrico and the community. Its TypeS
 
 Pietro 與 Luigi、Enrico 和社群共同署名 mcp-use。這套 TypeScript 框架讓應用程式描述 MCP 工具及呈現結果的畫面。
 
-## Compared with Timothy Jaeryang Baek · 與 Timothy Jaeryang Baek 的作品比較
+## Compared with Timothy Jaeryang Baek — 與 Timothy Jaeryang Baek 的作品比較
 
 **open-webui/mcpo**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Pietro · Build an MCP app view · 製作 MCP 應用畫面**
+**Pietro — Build an MCP app view · 製作 MCP 應用畫面**
 
 Sketch a weather card using fictional data. Check that every displayed value maps to a field returned by the tool.
 
 用虛構資料設計天氣卡，確認畫面上的每個數值都能對回工具回傳的欄位。
 
-**Timothy Jaeryang Baek · Present tools through OpenAPI · 用 OpenAPI 呈現工具**
+**Timothy Jaeryang Baek — Present tools through OpenAPI · 用 OpenAPI 呈現工具**
 
 Compare a sample unit converter with its generated description. Check that both required units and the numeric input are present.
 

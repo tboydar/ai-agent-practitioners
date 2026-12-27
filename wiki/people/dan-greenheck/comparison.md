@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Dan Greenheck · Build WebGPU materials · 製作 WebGPU 材質
+# Dan Greenheck — Build WebGPU materials · 製作 WebGPU 材質
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Dan Greenheck](README.md) · [Gökay Aydoğan](../gokay-aydogan/README.md)
 
@@ -15,7 +15,7 @@ Dan Greenheck’s Three.js skill connects WebGPU rendering to node materials and
 
 Dan Greenheck 的 Three.js 技能把 WebGPU 繪製流程和以 TSL 撰寫的節點材質、計算著色器串在一起。
 
-## Compared with Gökay Aydoğan · 與 Gökay Aydoğan 的作品比較
+## Compared with Gökay Aydoğan — 與 Gökay Aydoğan 的作品比較
 
 **gokayfem/shader-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Dan Greenheck · Build WebGPU materials · 製作 WebGPU 材質**
+**Dan Greenheck — Build WebGPU materials · 製作 WebGPU 材質**
 
 Try a material whose color depends on height. Move the test mesh vertically and check that the color changes at the chosen threshold.
 
 試做一個依高度變色的材質。上下移動測試模型，確認顏色在指定高度切換。
 
-**Gökay Aydoğan · Test a GLSL scene · 測試 GLSL 場景**
+**Gökay Aydoğan — Test a GLSL scene · 測試 GLSL 場景**
 
 Change the light direction in a sample landscape. Check the bundled shader renders with the same highlights as the editable version.
 

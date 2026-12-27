@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Pratham Grover · Track implementation assumptions · 追蹤實作假設
+# Pratham Grover — Track implementation assumptions · 追蹤實作假設
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Pratham Grover](README.md) · [HJ Ding](../hj-ding/README.md)
 
@@ -15,7 +15,7 @@ Pratham Grover’s paper2code pairs a Python implementation with notes about cho
 
 Pratham Grover 的 paper2code 除了產生 Python 實作，也會記錄論文未交代、實作時必須自行決定的細節。
 
-## Compared with HJ Ding · 與 HJ Ding 的作品比較
+## Compared with HJ Ding — 與 HJ Ding 的作品比較
 
 **917Dhj/DeepPaperNote**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Pratham Grover · Track implementation assumptions · 追蹤實作假設**
+**Pratham Grover — Track implementation assumptions · 追蹤實作假設**
 
 Choose a sorting paper that leaves tie handling unspecified. Check the notes identify the tie rule as an implementation choice.
 
 選一篇未說明同值排序方式的論文，確認重現筆記把同值處理規則列為實作端的選擇。
 
-**HJ Ding · Annotate paper figures · 整理論文圖說**
+**HJ Ding — Annotate paper figures · 整理論文圖說**
 
 Import a paper with adjacent charts. Open the note and verify each caption, image and quoted value against the PDF.
 

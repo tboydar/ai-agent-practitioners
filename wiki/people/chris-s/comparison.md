@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Chris S · Compare model judgments · 比較模型判斷
+# Chris S — Compare model judgments · 比較模型判斷
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Chris S](README.md) · [Kye Gomez](../kye-gomez/README.md)
 
@@ -15,7 +15,7 @@ Chris S brings several model providers into one Claude Octopus workflow. Their i
 
 Chris S 透過 Claude Octopus 讓多家模型服務參與同一流程，對照各自的解讀，找出對提案意見分歧的地方。
 
-## Compared with Kye Gomez · 與 Kye Gomez 的作品比較
+## Compared with Kye Gomez — 與 Kye Gomez 的作品比較
 
 **kyegomez/swarms**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Chris S · Compare model judgments · 比較模型判斷**
+**Chris S — Compare model judgments · 比較模型判斷**
 
 Give two models a migration plan with an unspecified rollback window. Check which answers notice the omission and which assume a deadline.
 
 給兩個模型一份沒寫回復期限的移轉計畫，檢查哪些回答發現遺漏，哪些自行假定期限。
 
-**Kye Gomez · Coordinate several reviewers · 協調多位審查者**
+**Kye Gomez — Coordinate several reviewers · 協調多位審查者**
 
 Assign two reviewers to a fictional product brief. Check that the final report preserves a disagreement and links to both reviews.
 

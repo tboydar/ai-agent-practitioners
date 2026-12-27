@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Dean Peters · Frame discovery interviews · 規劃需求探索訪談
+# Dean Peters — Frame discovery interviews · 規劃需求探索訪談
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Dean Peters](README.md) · [Paweł Huryn](../paweł-huryn/README.md)
 
@@ -15,7 +15,7 @@ Dean Peters organizes product management skills around common starting situation
 
 Dean Peters 依產品經理常遇到的情境編排技能，將問題定義畫布與需求探索訪談的準備工作串起來。
 
-## Compared with Paweł Huryn · 與 Paweł Huryn 的作品比較
+## Compared with Paweł Huryn — 與 Paweł Huryn 的作品比較
 
 **phuryn/pm-skills**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Dean Peters · Frame discovery interviews · 規劃需求探索訪談**
+**Dean Peters — Frame discovery interviews · 規劃需求探索訪談**
 
 Start with two conflicting feature requests. Verify that the interview guide asks what each customer is trying to achieve before asking them to rank features.
 
 從兩項互相衝突的功能要求開始，確認訪談大綱先問顧客想達成什麼，再請他們排列功能的優先順序。
 
-**Paweł Huryn · Map opportunities to experiments · 從機會推導實驗**
+**Paweł Huryn — Map opportunities to experiments · 從機會推導實驗**
 
 Start with users abandoning their first project. Pick one proposed experiment and trace it back through the tree to a specific obstacle from an interview.
 

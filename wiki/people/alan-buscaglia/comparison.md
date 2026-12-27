@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Alan Buscaglia · Trace scope to evidence · 核對範圍與驗證紀錄
+# Alan Buscaglia — Trace scope to evidence · 核對範圍與驗證紀錄
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Alan Buscaglia](README.md) · [Theo Browne](../theo-browne/README.md)
 
@@ -15,7 +15,7 @@ Alan Buscaglia builds gentle-shell around Pi, keeping the agreed scope, task lis
 
 Alan Buscaglia 以 Pi 為基礎開發 gentle-shell，將約定範圍、任務清單和審查證據保留在同一個開發工作區。
 
-## Compared with Theo Browne · 與 Theo Browne 的作品比較
+## Compared with Theo Browne — 與 Theo Browne 的作品比較
 
 **t3dotgg/tstack**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Alan Buscaglia · Trace scope to evidence · 核對範圍與驗證紀錄**
+**Alan Buscaglia — Trace scope to evidence · 核對範圍與驗證紀錄**
 
 Scope a fix to one search filter. Compare the final diff and test evidence with that scope and flag changes to other filters.
 
 將修正範圍限定在一個搜尋篩選器，逐項比對最終差異和測試證據，標出其他篩選器的變動。
 
-**Theo Browne · Stop before merging · 保留人工合併**
+**Theo Browne — Stop before merging · 保留人工合併**
 
 Try full-stop on a sample change. Confirm that review findings are addressed and the PR remains open for its owner.
 

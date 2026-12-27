@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Aleksei Volodin · See events on a map · 從地圖看工具事件
+# Aleksei Volodin — See events on a map · 從地圖看工具事件
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Aleksei Volodin](README.md) · [Jarrod Watts](../jarrod-watts/README.md)
 
@@ -15,7 +15,7 @@ Aleksei Volodin’s Lot Map gives Claude Code activity a spatial layout. Tool ca
 
 Aleksei Volodin 的 Lot Map 把 Claude Code 活動畫成地圖，用中心與各站點之間的動態連線呈現工具呼叫、模型步驟和掛鉤。
 
-## Compared with Jarrod Watts · 與 Jarrod Watts 的作品比較
+## Compared with Jarrod Watts — 與 Jarrod Watts 的作品比較
 
 **jarrodwatts/claude-hud**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Aleksei Volodin · See events on a map · 從地圖看工具事件**
+**Aleksei Volodin — See events on a map · 從地圖看工具事件**
 
 Watch a short editing task with a known tool call. Match one visible pulse to its event in the session record.
 
 觀察一項含有已知工具呼叫的短任務，將一次畫面脈動對回工作紀錄中的事件。
 
-**Jarrod Watts · Read live session indicators · 讀取即時工作指標**
+**Jarrod Watts — Read live session indicators · 讀取即時工作指標**
 
 Observe a short editing session. Note which indicator changes when a tool starts and which reflects the remaining context.
 

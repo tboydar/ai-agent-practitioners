@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Ilias Ism · Match titles to openings · 核對標題與導言
+# Ilias Ism — Match titles to openings · 核對標題與導言
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Ilias Ism](README.md) · [Aaron He Zhu](../aaron-he-zhu/README.md)
 
@@ -15,7 +15,7 @@ Ilias Ism’s SEO skills turn search result comparisons into proposed edits to p
 
 Ilias Ism 的 SEO 技能將搜尋結果比對轉成對專案中頁面標題、主標與開頭段落的修改建議。
 
-## Compared with Aaron He Zhu · 與 Aaron He Zhu 的作品比較
+## Compared with Aaron He Zhu — 與 Aaron He Zhu 的作品比較
 
 **aaron-he-zhu/aaron-marketing-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Ilias Ism · Match titles to openings · 核對標題與導言**
+**Ilias Ism — Match titles to openings · 核對標題與導言**
 
 Start with an article whose title promises a comparison. Check that the revised opening names both options and that the displayed title still fits.
 
 用一篇標題承諾比較兩種選項的文章測試，確認修改後的開頭點出兩者，顯示的標題也沒有截斷。
 
-**Aaron He Zhu · Align ads with content · 整合廣告與內容**
+**Aaron He Zhu — Align ads with content · 整合廣告與內容**
 
 Use one campaign brief and a sample ad report. Check that the landing page and ad make the same promise and use compatible success measures.
 

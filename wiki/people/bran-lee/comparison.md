@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Bran Lee · Reorder without rewriting · 只重排不改寫
+# Bran Lee — Reorder without rewriting · 只重排不改寫
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Bran Lee](README.md) · [Clayton Kim](../clayton-kim/README.md)
 
@@ -15,7 +15,7 @@ Bran Lee’s paperthin gives reordering and rewriting separate skills, including
 
 Bran Lee 的 paperthin 把重排和改寫分成不同技能，其中一種模式只改變順序，保留原有文字。
 
-## Compared with Clayton Kim · 與 Clayton Kim 的作品比較
+## Compared with Clayton Kim — 與 Clayton Kim 的作品比較
 
 **theclaymethod/unslop**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Bran Lee · Reorder without rewriting · 只重排不改寫**
+**Bran Lee — Reorder without rewriting · 只重排不改寫**
 
 Give it a scrambled release checklist and a dependency rule. Compare every line before and after to ensure only the order changed.
 
 提供順序打亂的發布清單與一條相依規則，逐行比對前後版本，確認只有順序改變。
 
-**Clayton Kim · Review edits for voice · 審閱語氣修改**
+**Clayton Kim — Review edits for voice · 審閱語氣修改**
 
 Give it two of your essays and a draft with clichés. Check the suggestions flag the clichés while preserving a deliberate recurring phrase.
 

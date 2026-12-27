@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Timothy Jaeryang Baek · Present tools through OpenAPI · 用 OpenAPI 呈現工具
+# Timothy Jaeryang Baek — Present tools through OpenAPI · 用 OpenAPI 呈現工具
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Timothy Jaeryang Baek](README.md) · [Sergey Parfenyuk](../sergey-parfenyuk/README.md)
 
@@ -15,7 +15,7 @@ Timothy Jaeryang Baek’s mcpo exposes MCP tools as OpenAPI operations with inte
 
 Timothy Jaeryang Baek 的 mcpo 將 MCP 工具呈現為 OpenAPI 操作並提供互動文件，讓能讀取 HTTP 介面說明的用戶端查閱輸入條件。
 
-## Compared with Sergey Parfenyuk · 與 Sergey Parfenyuk 的作品比較
+## Compared with Sergey Parfenyuk — 與 Sergey Parfenyuk 的作品比較
 
 **sparfenyuk/mcp-proxy**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Timothy Jaeryang Baek · Present tools through OpenAPI · 用 OpenAPI 呈現工具**
+**Timothy Jaeryang Baek — Present tools through OpenAPI · 用 OpenAPI 呈現工具**
 
 Compare a sample unit converter with its generated description. Check that both required units and the numeric input are present.
 
 比對範例單位轉換工具與產生的說明，確認來源單位、目標單位和輸入數值都列在其中。
 
-**Sergey Parfenyuk · Bridge MCP transports · 串接 MCP 傳輸方式**
+**Sergey Parfenyuk — Bridge MCP transports · 串接 MCP 傳輸方式**
 
 Compare the inventory of a demonstration server on both sides of the bridge. Match tool names and required arguments.
 

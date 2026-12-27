@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Eoghan Henn · Learn from repeated corrections · 從重複修正整理規則
+# Eoghan Henn — Learn from repeated corrections · 從重複修正整理規則
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Eoghan Henn](README.md) · [Kulaxyz](../kulaxyz/README.md)
 
@@ -21,7 +21,7 @@ Eoghan Henn checks the skill’s observations before archiving each session and 
 
 Eoghan Henn 每次封存工作階段前都會確認技能記下的觀察結果，並在每週一、三、五早上集中檢視。
 
-## Compared with Kulaxyz · 與 Kulaxyz 的作品比較
+## Compared with Kulaxyz — 與 Kulaxyz 的作品比較
 
 **Kulaxyz/self-learning-skills**
 
@@ -48,13 +48,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Eoghan Henn · Learn from repeated corrections · 從重複修正整理規則**
+**Eoghan Henn — Learn from repeated corrections · 從重複修正整理規則**
 
 Correct the same formatting mistake in two sessions. Review whether the proposed rule addresses both corrections without changing unrelated formatting.
 
 在兩次工作階段修正同一種排版錯誤，檢查建議規則能否涵蓋兩次修正，又不影響其他格式。
 
-**Kulaxyz · Select reusable lessons · 篩選可重用經驗**
+**Kulaxyz — Select reusable lessons · 篩選可重用經驗**
 
 Offer a repeatable test procedure and a temporary room change. Check that only the procedure becomes a reusable skill.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Shuyi Wang · Place article images · 定位文章圖片
+# Shuyi Wang — Place article images · 定位文章圖片
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Shuyi Wang](README.md) · [geekjourney](../geekjourney/README.md)
 
@@ -15,7 +15,7 @@ Shuyi Wang positions images by block number when moving Markdown into an X artic
 
 Shuyi Wang 把 Markdown 轉為 X 長文草稿時，依區塊編號放置圖片，減少重複文字造成的定位錯誤。
 
-## Compared with geekjourney · 與 geekjourney 的作品比較
+## Compared with geekjourney — 與 geekjourney 的作品比較
 
 **geekjourneyx/md2wechat-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Shuyi Wang · Place article images · 定位文章圖片**
+**Shuyi Wang — Place article images · 定位文章圖片**
 
 Place different images after two identical headings. Check each image stays under its intended heading and the article remains a draft.
 
 在兩個同名標題後各放不同圖片，核對圖片是否留在正確段落，文章也要維持草稿狀態。
 
-**geekjourney · Preview a WeChat draft · 預覽微信文章草稿**
+**geekjourney — Preview a WeChat draft · 預覽微信文章草稿**
 
 Preview a post with a numbered list and two figures. Check the numbering and captions on a narrow screen before saving the draft.
 

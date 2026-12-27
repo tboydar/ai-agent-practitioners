@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Gaurav Gosain · Arrange terminal panes · 排列終端機窗格
+# Gaurav Gosain — Arrange terminal panes · 排列終端機窗格
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Gaurav Gosain](README.md) · [Nathan Brake](../nathan-brake/README.md)
 
@@ -15,7 +15,7 @@ Gaurav Gosain’s TUIOS gives terminal users tiled panes, workspaces and keyboar
 
 Gaurav Gosain 的 TUIOS 提供終端機窗格並排、工作區與鍵盤導覽，切換任務時仍能看見執行中的程序。
 
-## Compared with Nathan Brake · 與 Nathan Brake 的作品比較
+## Compared with Nathan Brake — 與 Nathan Brake 的作品比較
 
 **agent-of-empires/agent-of-empires**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Gaurav Gosain · Arrange terminal panes · 排列終端機窗格**
+**Gaurav Gosain — Arrange terminal panes · 排列終端機窗格**
 
 Put test output beside an editor. Switch workspaces and check that the output remains visible when you return.
 
 把測試輸出放在編輯器旁，切換工作區後再回來，確認紀錄仍在原來的窗格。
 
-**Nathan Brake · Resume parallel agent work · 接續平行代理任務**
+**Nathan Brake — Resume parallel agent work · 接續平行代理任務**
 
 Use two sample branches for unrelated changes. Resume each session and confirm that its summary refers to the correct branch.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# ConardLi · Search local design references · 搜尋本機設計參考
+# ConardLi — Search local design references · 搜尋本機設計參考
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [ConardLi](README.md) · [FengZhenfei](../fengzhenfei/README.md)
 
@@ -15,7 +15,7 @@ ConardLi’s Garden Skills includes a local retriever that follows a hierarchy o
 
 ConardLi 的 Garden Skills 收錄本機檢索工具，會先沿著分層索引縮小範圍，再讀取文件中可能相關的段落。
 
-## Compared with FengZhenfei · 與 FengZhenfei 的作品比較
+## Compared with FengZhenfei — 與 FengZhenfei 的作品比較
 
 **FengZhenfei/carrel**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**ConardLi · Search local design references · 搜尋本機設計參考**
+**ConardLi — Search local design references · 搜尋本機設計參考**
 
 Index your animation notes and ask which example uses a slow camera pan. Verify that the returned passage points to the right file and describes the movement.
 
 將自己的動畫筆記編入索引，詢問哪個範例採用緩慢橫移鏡頭。核對引用段落是否來自正確檔案並說明該動作。
 
-**FengZhenfei · Retrieve local evidence · 從本機查找佐證**
+**FengZhenfei — Retrieve local evidence · 從本機查找佐證**
 
 Index two versions of a handbook. Ask for a changed policy and verify that the cited passage comes from the requested edition.
 

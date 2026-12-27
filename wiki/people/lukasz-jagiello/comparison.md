@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Lukasz Jagiello · Catalog competition references · 整理競賽參考資料
+# Lukasz Jagiello — Catalog competition references · 整理競賽參考資料
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Lukasz Jagiello](README.md) · [Alex Gao](../alex-gao/README.md)
 
@@ -15,7 +15,7 @@ Lukasz Jagiello organizes a competition reference by capture-the-flag discipline
 
 Lukasz Jagiello 依資安奪旗競賽的題型整理參考目錄，另撰文章說明專案背景。
 
-## Compared with Alex Gao · 與 Alex Gao 的作品比較
+## Compared with Alex Gao — 與 Alex Gao 的作品比較
 
 **alexgaoth/awesome-reverse-engineered**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Lukasz Jagiello · Catalog competition references · 整理競賽參考資料**
+**Lukasz Jagiello — Catalog competition references · 整理競賽參考資料**
 
 For a library record, compare the project title and authorship against the linked article and note the stated competition scope.
 
 編製館藏紀錄時，對照專案名稱與文章署名，並記下文件所述的競賽範圍。
 
-**Alex Gao · Review software catalog metadata · 核對軟體目錄資料**
+**Alex Gao — Review software catalog metadata · 核對軟體目錄資料**
 
 For a catalog of file format documentation, compare an entry’s title, project link and license with its original publication.
 

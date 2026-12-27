@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Thomas van Dongen · Search by a behavior · 依行為搜尋程式碼
+# Thomas van Dongen — Search by a behavior · 依行為搜尋程式碼
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Thomas van Dongen](README.md) · [J. Gravelle](../j-gravelle/README.md)
 
@@ -15,7 +15,7 @@ Thomas van Dongen is a coauthor of Semble with Stéphan Tulkens. The library ret
 
 Thomas van Dongen 與 Stéphan Tulkens 共同署名 Semble。這套函式庫取回聚焦的程式片段，讓代理查問題時能縮小閱讀範圍。
 
-## Compared with J. Gravelle · 與 J. Gravelle 的作品比較
+## Compared with J. Gravelle — 與 J. Gravelle 的作品比較
 
 **jgravelle/jcodemunch-mcp**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Thomas van Dongen · Search by a behavior · 依行為搜尋程式碼**
+**Thomas van Dongen — Search by a behavior · 依行為搜尋程式碼**
 
 Describe an invoice rounding issue without naming a function. Check whether the retrieved passage contains the actual rounding rule.
 
 描述發票金額的四捨五入問題，先不提供函式名，確認取回的片段是否含有實際取捨規則。
 
-**J. Gravelle · Locate a named symbol · 定位具名符號**
+**J. Gravelle — Locate a named symbol · 定位具名符號**
 
 Look up a method whose name appears in two classes. Verify the enclosing class and compare the returned body with the definition.
 

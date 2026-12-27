@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Udit Goenka · Measure iterative improvements · 量測逐次改善成效
+# Udit Goenka — Measure iterative improvements · 量測逐次改善成效
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Udit Goenka](README.md) · [Lakshya A Agrawal](../lakshya-a-agrawal/README.md)
 
@@ -15,7 +15,7 @@ Udit Goenka’s Autoresearch links a defined scope to a measurable goal and keep
 
 Udit Goenka 的 Autoresearch 將修改範圍與可量測的目標連在一起，依實測結果保留或還原每次嘗試。
 
-## Compared with Lakshya A Agrawal · 與 Lakshya A Agrawal 的作品比較
+## Compared with Lakshya A Agrawal — 與 Lakshya A Agrawal 的作品比較
 
 **gepa-ai/gepa**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Udit Goenka · Measure iterative improvements · 量測逐次改善成效**
+**Udit Goenka — Measure iterative improvements · 量測逐次改善成效**
 
 Use a fixed set of sample pages and a target for build time. Repeat the best run and confirm that every expected page is still produced.
 
 固定一組範例網頁並設定建置時間目標，重做表現最好的一輪，確認所有預期頁面仍完整產生。
 
-**Lakshya A Agrawal · Compare prompt trade-offs · 比較提示詞取捨**
+**Lakshya A Agrawal — Compare prompt trade-offs · 比較提示詞取捨**
 
 Compare prompts for classifying short and long support tickets. Inspect results for both groups and retest the selected prompt on unseen tickets.
 

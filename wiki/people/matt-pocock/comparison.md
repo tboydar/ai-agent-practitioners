@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Matt Pocock · Clarify ambiguous requirements · 釐清需求歧義
+# Matt Pocock — Clarify ambiguous requirements · 釐清需求歧義
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Matt Pocock](README.md) · [Jesse Vincent](../jesse-vincent/README.md)
 
@@ -23,7 +23,7 @@ Matt Pocock uses his skills daily to address recurring problems with Claude Code
 
 Matt Pocock 每天都用這套技能處理 Claude Code 和 Codex 反覆遇到的問題，例如誤解專案術語。
 
-## Compared with Jesse Vincent · 與 Jesse Vincent 的作品比較
+## Compared with Jesse Vincent — 與 Jesse Vincent 的作品比較
 
 **obra/superpowers**
 
@@ -58,13 +58,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Matt Pocock · Clarify ambiguous requirements · 釐清需求歧義**
+**Matt Pocock — Clarify ambiguous requirements · 釐清需求歧義**
 
 Try a request to archive orders. Check whether the agent asks what happens to refunds and records the agreed meaning of archive.
 
 請代理加入訂單封存功能。看它有沒有先問退款怎麼辦，並記下雙方同意的封存定義。
 
-**Jesse Vincent · Plan testable changes · 規劃可驗證的修改**
+**Jesse Vincent — Plan testable changes · 規劃可驗證的修改**
 
 Give the agent an approved undo design. Look for a test that fails before the edit and passes after it.
 

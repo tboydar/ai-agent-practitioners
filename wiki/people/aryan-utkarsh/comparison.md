@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Aryan Utkarsh · Explore animated diagrams · 探索互動圖解
+# Aryan Utkarsh — Explore animated diagrams · 探索互動圖解
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Aryan Utkarsh](README.md) · [tt-a1i](../tt-a1i/README.md)
 
@@ -15,7 +15,7 @@ Aryan Utkarsh’s SeeCode turns a short system description into a single HTML di
 
 Aryan Utkarsh 的 SeeCode 把簡短的系統說明做成單一 HTML 圖解，讀者可以互動探索，也能匯出靜態圖或動畫。
 
-## Compared with tt-a1i · 與 tt-a1i 的作品比較
+## Compared with tt-a1i — 與 tt-a1i 的作品比較
 
 **tt-a1i/archify**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Aryan Utkarsh · Explore animated diagrams · 探索互動圖解**
+**Aryan Utkarsh — Explore animated diagrams · 探索互動圖解**
 
 Diagram a request that passes through a queue. Follow the route interactively and confirm the exported image retains the same arrow directions.
 
 畫出請求經過佇列的路徑，先在互動畫面追蹤，再確認匯出的圖片保留相同箭頭方向。
 
-**tt-a1i · Explore a change path · 探索變更路徑**
+**tt-a1i — Explore a change path · 探索變更路徑**
 
 Diagram a change that routes email through a queue. Follow the new route and verify that the producer, queue and consumer appear in order.
 

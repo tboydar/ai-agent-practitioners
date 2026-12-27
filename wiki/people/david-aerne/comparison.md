@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# David Aerne · Check color contrast · 檢查配色對比
+# David Aerne — Check color contrast · 檢查配色對比
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [David Aerne](README.md) · [Yan Liu](../yan-liu/README.md)
 
@@ -15,7 +15,7 @@ David Aerne built a color reference from materials he regularly consulted. The c
 
 David Aerne 把自己常查閱的資料整理成色彩知識庫，將配色選擇連結到色彩科學與可讀性。
 
-## Compared with Yan Liu · 與 Yan Liu 的作品比較
+## Compared with Yan Liu — 與 Yan Liu 的作品比較
 
 **yanliudesign/mono-color-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**David Aerne · Check color contrast · 檢查配色對比**
+**David Aerne — Check color contrast · 檢查配色對比**
 
 Test the same accent color on white and charcoal backgrounds. Record both contrast values before assigning it to small text.
 
 把同一個強調色放上白色和炭灰色背景，記錄兩組對比值，再判斷是否適合小字。
 
-**Yan Liu · Limit the accent ink · 控制點綴色範圍**
+**Yan Liu — Limit the accent ink · 控制點綴色範圍**
 
 Design a two-color library poster with a red bookmark. Check that the accent appears only on the bookmark and that the silhouette survives in monochrome.
 

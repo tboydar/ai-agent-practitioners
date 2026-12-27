@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Teknium · Refine a reusable routine · 修訂可重用的工作流程
+# Teknium — Refine a reusable routine · 修訂可重用的工作流程
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Teknium](README.md) · [Kulaxyz](../kulaxyz/README.md)
 
@@ -17,7 +17,7 @@ Teknium 是 Nous Research 的 Hermes Agent 初期創作者。代理可將執行�
 
 **Tools & skills · 工具與技能**　Hermes Agent, youtube-content
 
-## Compared with Kulaxyz · 與 Kulaxyz 的作品比較
+## Compared with Kulaxyz — 與 Kulaxyz 的作品比較
 
 **Kulaxyz/self-learning-skills**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Teknium · Refine a reusable routine · 修訂可重用的工作流程**
+**Teknium — Refine a reusable routine · 修訂可重用的工作流程**
 
 Repeat a weekly reading roundup with different articles. Inspect the saved procedure for stale headlines that belong only to the first week.
 
 用不同文章連做兩週閱讀摘要，檢查儲存的流程是否誤留了第一週才適用的標題。
 
-**Kulaxyz · Select reusable lessons · 篩選可重用經驗**
+**Kulaxyz — Select reusable lessons · 篩選可重用經驗**
 
 Offer a repeatable test procedure and a temporary room change. Check that only the procedure becomes a reusable skill.
 

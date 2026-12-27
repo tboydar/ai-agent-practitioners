@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# mikas · Check board edits · 核對電路板修改
+# mikas — Check board edits · 核對電路板修改
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [mikas](README.md) · [Andrew Klofas](../andrew-klofas/README.md)
 
@@ -15,7 +15,7 @@ mikas connects agents to EasyEDA Pro project data and checks component identitie
 
 mikas 讓代理直接讀取 EasyEDA Pro 專案資料，在調整版面前後檢查元件身分與接腳連線。
 
-## Compared with Andrew Klofas · 與 Andrew Klofas 的作品比較
+## Compared with Andrew Klofas — 與 Andrew Klofas 的作品比較
 
 **aklofas/kicad-happy**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**mikas · Check board edits · 核對電路板修改**
+**mikas — Check board edits · 核對電路板修改**
 
 Move a silkscreen label on a sample board. Confirm that the label clears nearby text and all connections remain unchanged.
 
 移動範例電路板上的一個絲印標籤，確認文字不再重疊且所有連線都維持原狀。
 
-**Andrew Klofas · Check KiCad fabrication drawings · 核對電路板製作圖**
+**Andrew Klofas — Check KiCad fabrication drawings · 核對電路板製作圖**
 
 Compare a sample desk clock board with its exported drawings. Verify that the mounting holes and outline agree across both versions.
 

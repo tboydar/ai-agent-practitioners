@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# HJ Ding · Annotate paper figures · 整理論文圖說
+# HJ Ding — Annotate paper figures · 整理論文圖說
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [HJ Ding](README.md) · [Albus White](../albus-white/README.md)
 
@@ -15,7 +15,7 @@ HJ Ding’s DeepPaperNote places figures cropped from a paper beside the relevan
 
 HJ Ding 的 DeepPaperNote 把論文原圖裁切後放在對應的解說旁，並在 Obsidian 保留原始圖號。
 
-## Compared with Albus White · 與 Albus White 的作品比較
+## Compared with Albus White — 與 Albus White 的作品比較
 
 **Spark-To-Paper-Skills/spark-to-paper-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**HJ Ding · Annotate paper figures · 整理論文圖說**
+**HJ Ding — Annotate paper figures · 整理論文圖說**
 
 Import a paper with adjacent charts. Open the note and verify each caption, image and quoted value against the PDF.
 
 匯入一篇圖表相鄰的論文，打開筆記，逐項對照 PDF 中的圖說、圖片與引用數值。
 
-**Albus White · Trace reported numbers · 追溯報告數值**
+**Albus White — Trace reported numbers · 追溯報告數值**
 
 Use a small results table to draft a figure and caption. Trace a plotted value back to its row and compare its unit in all three places.
 

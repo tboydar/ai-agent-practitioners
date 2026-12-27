@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Dominik Martin · Design monochrome controls · 設計單色控制項
+# Dominik Martin — Design monochrome controls · 設計單色控制項
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Dominik Martin](README.md) · [Yan Liu](../yan-liu/README.md)
 
@@ -15,7 +15,7 @@ Dominik Martin encodes a monochrome design system in which dot patterns, segment
 
 Dominik Martin 以點陣圖樣、分段指示條和字體設計區別控制項狀態，整理成單色設計系統。
 
-## Compared with Yan Liu · 與 Yan Liu 的作品比較
+## Compared with Yan Liu — 與 Yan Liu 的作品比較
 
 **yanliudesign/mono-color-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Dominik Martin · Design monochrome controls · 設計單色控制項**
+**Dominik Martin — Design monochrome controls · 設計單色控制項**
 
 Design a monochrome timer in idle, running and paused states. Check whether a reader can identify all three without color cues.
 
 製作待機、計時及暫停三種狀態的單色計時器，確認讀者不靠顏色也能辨別三者。
 
-**Yan Liu · Limit the accent ink · 控制點綴色範圍**
+**Yan Liu — Limit the accent ink · 控制點綴色範圍**
 
 Design a two-color library poster with a red bookmark. Check that the accent appears only on the bookmark and that the silhouette survives in monochrome.
 

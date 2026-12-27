@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Axton Liu · Visualize Obsidian notes · 圖解筆記內容
+# Axton Liu — Visualize Obsidian notes · 圖解筆記內容
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Axton Liu](README.md) · [Steph Ango](../steph-ango/README.md)
 
@@ -15,7 +15,7 @@ Axton Liu offers three visual treatments for notes in Obsidian, including a canv
 
 Axton Liu 為 Obsidian 筆記提供三種視覺呈現方式，包括卡片畫布、Excalidraw 圖稿及 Mermaid 圖表。
 
-## Compared with Steph Ango · 與 Steph Ango 的作品比較
+## Compared with Steph Ango — 與 Steph Ango 的作品比較
 
 **obsidianmd/obsidian-skills**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Axton Liu · Visualize Obsidian notes · 圖解筆記內容**
+**Axton Liu — Visualize Obsidian notes · 圖解筆記內容**
 
 Turn a five-step approval process into a canvas and a flowchart. Verify that both preserve the branch for rejected applications.
 
 把五步驟簽核流程製成畫布和流程圖，確認兩者都保留退件分支。
 
-**Steph Ango · Link notes on a canvas · 在白板串連筆記**
+**Steph Ango — Link notes on a canvas · 在白板串連筆記**
 
 Place three project notes on a canvas and group two of them. Reopen the board in Obsidian to check the grouping and open each linked note.
 

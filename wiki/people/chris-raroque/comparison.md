@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Chris Raroque · Assign review responsibilities · 分配審查責任
+# Chris Raroque — Assign review responsibilities · 分配審查責任
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Chris Raroque](README.md) · [Utku Sen](../utku-sen/README.md)
 
@@ -15,7 +15,7 @@ Chris Raroque developed Vibe Security with colleagues at Aloa to document review
 
 Chris Raroque 與 Aloa 同事共同開發 Vibe Security，整理使用程式開發助手製作應用程式時的安全審查事項。
 
-## Compared with Utku Sen · 與 Utku Sen 的作品比較
+## Compared with Utku Sen — 與 Utku Sen 的作品比較
 
 **utkusen/sast-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Chris Raroque · Assign review responsibilities · 分配審查責任**
+**Chris Raroque — Assign review responsibilities · 分配審查責任**
 
 Compare the project overview with a release checklist. Confirm that each responsibility has a named reviewer and review date.
 
 將專案概述與發布清單比對，確認每項責任都有指定審查者與審查日期。
 
-**Utku Sen · Compare review policies · 比對審查規範**
+**Utku Sen — Compare review policies · 比對審查規範**
 
 Compare the published scope with a team’s review policy. Mark which reporting obligations still need human sign-off.
 

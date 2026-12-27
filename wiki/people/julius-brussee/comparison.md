@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Julius Brussee · Condense review findings · 精簡審查意見
+# Julius Brussee — Condense review findings · 精簡審查意見
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Julius Brussee](README.md) · [Ayoub Ghriss](../ayoub-ghriss/README.md)
 
@@ -17,7 +17,7 @@ Julius Brussee 替 Caveman 設計專用的審查格式，每個問題濃縮為�
 
 **Tools & skills · 工具與技能**　caveman-review, caveman-commit
 
-## Compared with Ayoub Ghriss · 與 Ayoub Ghriss 的作品比較
+## Compared with Ayoub Ghriss — 與 Ayoub Ghriss 的作品比較
 
 **ayghri/i-have-adhd**
 
@@ -46,13 +46,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Julius Brussee · Condense review findings · 精簡審查意見**
+**Julius Brussee — Condense review findings · 精簡審查意見**
 
 Pass in three verbose review comments. See whether each still identifies the exact line and a distinct correction after shortening.
 
 提供三則冗長的審查意見，確認精簡後每則仍能指出確切行號與各自的修正方式。
 
-**Ayoub Ghriss · Identify the next action · 指出下一步行動**
+**Ayoub Ghriss — Identify the next action · 指出下一步行動**
 
 Give the agent a failed build log and then one new test result. The second reply should acknowledge that result and end with one clear next step.
 

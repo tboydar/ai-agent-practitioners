@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Antoine van der Lee · Review SwiftUI state ownership · 檢查狀態歸屬
+# Antoine van der Lee — Review SwiftUI state ownership · 檢查狀態歸屬
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Antoine van der Lee](README.md) · [Paul Hudson](../paul-hudson/README.md)
 
@@ -15,7 +15,7 @@ Antoine van der Lee co-created SwiftUI Expert Skill, which connects state owners
 
 Antoine van der Lee 共同開發的 SwiftUI Expert Skill 將狀態歸屬與畫面拆分方式一起納入審查。
 
-## Compared with Paul Hudson · 與 Paul Hudson 的作品比較
+## Compared with Paul Hudson — 與 Paul Hudson 的作品比較
 
 **twostraws/SwiftUI-Agent-Skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Antoine van der Lee · Review SwiftUI state ownership · 檢查狀態歸屬**
+**Antoine van der Lee — Review SwiftUI state ownership · 檢查狀態歸屬**
 
 Review a form whose parent and child both store the selected date. After editing either control, verify that both display the same date.
 
 審查父子檢視都儲存所選日期的表單，修改任一控制項後，確認兩處顯示相同日期。
 
-**Paul Hudson · Verify VoiceOver behavior · 確認旁白朗讀效果**
+**Paul Hudson — Verify VoiceOver behavior · 確認旁白朗讀效果**
 
 Try a settings screen containing two unlabeled switches. After the review, navigate with VoiceOver to confirm each switch announces its purpose and current state.
 

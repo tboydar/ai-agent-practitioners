@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Nooc · Check release readiness · 檢查上線準備
+# Nooc — Check release readiness · 檢查上線準備
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Nooc](README.md) · [Duy Nguyen](../duy-nguyen/README.md)
 
@@ -15,7 +15,7 @@ Nooc packages precommit and launch checks as a portable Codex skill covering rep
 
 Nooc 把提交前與上線前的檢查整理成可攜式 Codex 技能，涵蓋專案整潔度與部署準備。
 
-## Compared with Duy Nguyen · 與 Duy Nguyen 的作品比較
+## Compared with Duy Nguyen — 與 Duy Nguyen 的作品比較
 
 **truongduy2611/app-store-preflight-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Nooc · Check release readiness · 檢查上線準備**
+**Nooc — Check release readiness · 檢查上線準備**
 
 Try a sample project whose setup notes omit a required setting. Check that the release review points out the documentation gap.
 
 試用一個設定說明漏列必要項目的範例專案，確認發布審查指出文件缺口。
 
-**Duy Nguyen · Verify App Store settings · 核對 App Store 送審設定**
+**Duy Nguyen — Verify App Store settings · 核對 App Store 送審設定**
 
 Use a sample subscription app missing a description. Verify the report identifies the affected metadata and the relevant rule.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Corey Haines · Test customer-led copy · 測試顧客需求導向文案
+# Corey Haines — Test customer-led copy · 測試顧客需求導向文案
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Corey Haines](README.md) · [Elaya](../elaya/README.md)
 
@@ -17,7 +17,7 @@ Corey Haines 在 Marketing Skills 串起顧客研究、文案撰寫與實驗規�
 
 **Tools & skills · 工具與技能**　customer-research, copywriting, ab-testing
 
-## Compared with Elaya · 與 Elaya 的作品比較
+## Compared with Elaya — 與 Elaya 的作品比較
 
 **elayadesign/ai-design-skills**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Corey Haines · Test customer-led copy · 測試顧客需求導向文案**
+**Corey Haines — Test customer-led copy · 測試顧客需求導向文案**
 
 Use three interviews to draft two headlines. Trace each promise to a customer need and check that the experiment changes only the headline.
 
 根據三份訪談擬出兩版標題，逐一核對文案承諾是否對應顧客需求，並確認實驗只更動標題。
 
-**Elaya · Focus a landing page · 聚焦到達頁訴求**
+**Elaya — Focus a landing page · 聚焦到達頁訴求**
 
 Give it a time-saving feature for independent designers. Check whether the headline, demonstration and signup button all support the same promise.
 

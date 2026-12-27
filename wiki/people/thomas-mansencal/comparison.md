@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Thomas Mansencal · Edit an Unreal level · 編輯 Unreal 關卡
+# Thomas Mansencal — Edit an Unreal level · 編輯 Unreal 關卡
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Thomas Mansencal](README.md) · [Betsy](../betsy/README.md)
 
@@ -15,7 +15,7 @@ Thomas Mansencal connects Claude Code to Unreal Editor through MCP, giving one w
 
 Thomas Mansencal 透過 MCP 串接 Claude Code 與 Unreal Editor，讓場景物件、材質及過場動畫能在同一流程內調整。
 
-## Compared with Betsy · 與 Betsy 的作品比較
+## Compared with Betsy — 與 Betsy 的作品比較
 
 **Besty0728/Unity-Skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Thomas Mansencal · Edit an Unreal level · 編輯 Unreal 關卡**
+**Thomas Mansencal — Edit an Unreal level · 編輯 Unreal 關卡**
 
 Place three original props in a sample level and change one material. Reopen the level and confirm that only the requested prop changed.
 
 在範例關卡放入三個自製道具並修改其中一種材質，重新開啟關卡，確認只有指定道具發生變化。
 
-**Betsy · Repeat Unity scene edits · 批次編輯 Unity 場景**
+**Betsy — Repeat Unity scene edits · 批次編輯 Unity 場景**
 
 Arrange five cubes in a sample scene. Save and reopen it to verify the spacing and confirm that the camera has stayed in place.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# FloatFu-true · Compare company disclosures · 比較公司公開資料
+# FloatFu-true — Compare company disclosures · 比較公司公開資料
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [FloatFu-true](README.md) · [Alex Yang](../alex-yang/README.md)
 
@@ -15,7 +15,7 @@ FloatFu-true’s UZI-Skill combines quantitative summaries with several interpre
 
 FloatFu-true 的 UZI-Skill 將量化摘要與多種分析觀點整理到同一份上市公司 HTML 報告。
 
-## Compared with Alex Yang · 與 Alex Yang 的作品比較
+## Compared with Alex Yang — 與 Alex Yang 的作品比較
 
 **himself65/finance-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**FloatFu-true · Compare company disclosures · 比較公司公開資料**
+**FloatFu-true — Compare company disclosures · 比較公司公開資料**
 
 Use two historical annual reports for a retrospective comparison. Confirm the tables identify the period and currency and keep commentary separate from reported figures.
 
 用兩份歷年年報回顧比較，確認表格標明期間與幣別，並將分析意見和年報列出的數字分開。
 
-**Alex Yang · Compare valuation assumptions · 比較估值假設**
+**Alex Yang — Compare valuation assumptions · 比較估值假設**
 
 Compare two hypothetical company reports and check that each estimate identifies the period, currency and assumptions it uses.
 

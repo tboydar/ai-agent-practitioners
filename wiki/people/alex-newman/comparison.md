@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Alex Newman · Recall yesterday’s decision · 找回昨天的決策
+# Alex Newman — Recall yesterday’s decision · 找回昨天的決策
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Alex Newman](README.md) · [Mert Köseoğlu](../mert-koseoglu/README.md)
 
@@ -17,7 +17,7 @@ Alex Newman 的 Claude-Mem 保留跨工作階段的開發紀錄，讓昨天已�
 
 **Tools & skills · 工具與技能**　claude-mem, MCP
 
-## Compared with Mert Köseoğlu · 與 Mert Köseoğlu 的作品比較
+## Compared with Mert Köseoğlu — 與 Mert Köseoğlu 的作品比較
 
 **mksglu/context-mode**
 
@@ -52,13 +52,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Alex Newman · Recall yesterday’s decision · 找回昨天的決策**
+**Alex Newman — Recall yesterday’s decision · 找回昨天的決策**
 
 Record why a test uses a fixed date. Start a new session and compare the reason it recalls with the original note.
 
 記下測試為何要固定日期，另開對話詢問原因，再與原本的紀錄比對。
 
-**Mert Köseoğlu · Find one line in a log · 從長紀錄查出關鍵一行**
+**Mert Köseoğlu — Find one line in a log · 從長紀錄查出關鍵一行**
 
 Use a synthetic build log with one known failure. Ask for the failed step and check the returned line against the full log.
 

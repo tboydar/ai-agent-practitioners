@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# feige · Ground product copy in evidence · 核實商品圖文賣點
+# feige — Ground product copy in evidence · 核實商品圖文賣點
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [feige](README.md) · [Adam Lyttle](../adam-lyttle/README.md)
 
@@ -15,7 +15,7 @@ feige builds a record of product evidence before assigning each image its own se
 
 feige 先彙整商品證據，再依一致的視覺風格為每張圖安排賣點、版面和文案。
 
-## Compared with Adam Lyttle · 與 Adam Lyttle 的作品比較
+## Compared with Adam Lyttle — 與 Adam Lyttle 的作品比較
 
 **adamlyttleapps/claude-skill-aso-appstore-screenshots**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**feige · Ground product copy in evidence · 核實商品圖文賣點**
+**feige — Ground product copy in evidence · 核實商品圖文賣點**
 
 Prepare three product cards from a sample specification sheet. Match every numeric claim to the sheet and flag unsupported comparisons.
 
 依商品規格表示例製作三張商品圖卡，逐項核對數字宣稱，標記缺乏依據的比較。
 
-**Adam Lyttle · Pair benefits with screenshots · 配對賣點與截圖**
+**Adam Lyttle — Pair benefits with screenshots · 配對賣點與截圖**
 
 Provide screenshots from a calendar app. Check that the image paired with recurring events actually shows the repeat setting.
 

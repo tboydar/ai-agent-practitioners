@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Shang Zhu · Time translated subtitles · 對齊翻譯字幕
+# Shang Zhu — Time translated subtitles · 對齊翻譯字幕
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Shang Zhu](README.md) · [Shogo Kajiyama](../shogo-kajiyama/README.md)
 
@@ -15,7 +15,7 @@ Shang Zhu coauthored Violin, which groups word timestamps into sentences for tra
 
 Shang Zhu 共同開發的 Violin 把逐字時間碼整理成句子，供翻譯與匯出 SRT 字幕使用。
 
-## Compared with Shogo Kajiyama · 與 Shogo Kajiyama 的作品比較
+## Compared with Shogo Kajiyama — 與 Shogo Kajiyama 的作品比較
 
 **kajisho5/ffmpeg-skill**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Shang Zhu · Time translated subtitles · 對齊翻譯字幕**
+**Shang Zhu — Time translated subtitles · 對齊翻譯字幕**
 
 Translate a short recording with a pause between sentences. Check both subtitle entries against the spoken boundaries.
 
 翻譯一段句子間有停頓的錄音，比對兩段字幕的起訖時間與實際說話位置。
 
-**Shogo Kajiyama · Verify a local video cut · 檢查本機剪輯成品**
+**Shogo Kajiyama — Verify a local video cut · 檢查本機剪輯成品**
 
 Trim a ten-second sample to six seconds. Check the duration, first frame and audio at the cut.
 

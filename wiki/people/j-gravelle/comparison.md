@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# J. Gravelle · Locate a named symbol · 定位具名符號
+# J. Gravelle — Locate a named symbol · 定位具名符號
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [J. Gravelle](README.md) · [Thomas van Dongen](../thomas-van-dongen/README.md)
 
@@ -15,7 +15,7 @@ J. Gravelle’s jcodemunch-mcp uses syntax trees to retrieve code at the level o
 
 J. Gravelle 的 jcodemunch-mcp 用語法樹按符號擷取程式碼，方便開發者在長檔案裡查閱特定定義。
 
-## Compared with Thomas van Dongen · 與 Thomas van Dongen 的作品比較
+## Compared with Thomas van Dongen — 與 Thomas van Dongen 的作品比較
 
 **MinishLab/semble**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**J. Gravelle · Locate a named symbol · 定位具名符號**
+**J. Gravelle — Locate a named symbol · 定位具名符號**
 
 Look up a method whose name appears in two classes. Verify the enclosing class and compare the returned body with the definition.
 
 查找兩個類別中同名的方法，核對所屬類別，並將取回的內容與原定義比對。
 
-**Thomas van Dongen · Search by a behavior · 依行為搜尋程式碼**
+**Thomas van Dongen — Search by a behavior · 依行為搜尋程式碼**
 
 Describe an invoice rounding issue without naming a function. Check whether the retrieved passage contains the actual rounding rule.
 
