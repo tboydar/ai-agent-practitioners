@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# s13k · Standardize spacing · 統一介面間距
+# s13k — Standardize spacing · 統一介面間距
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [s13k](README.md) · [Edison Li](../edison-li/README.md)
 
@@ -15,7 +15,7 @@ s13k translated principles from Refactoring UI into constraints on spacing, type
 
 s13k 將《Refactoring UI》的原則轉成間距、字級與陰影的尺度規則，連一個標籤的字重都能具體討論。
 
-## Compared with Edison Li · 與 Edison Li 的作品比較
+## Compared with Edison Li — 與 Edison Li 的作品比較
 
 **edisonmbli/refactoring-ui-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**s13k · Standardize spacing · 統一介面間距**
+**s13k — Standardize spacing · 統一介面間距**
 
 Review a settings panel with five different gaps. Reduce them to a small scale and check whether related controls still form groups.
 
 檢查用了五種間距的設定面板，整併成少數幾個級距，再確認相關控制項看起來仍屬於同一組。
 
-**Edison Li · Diagnose competing actions · 診斷按鈕主次不明**
+**Edison Li — Diagnose competing actions · 診斷按鈕主次不明**
 
 Review a form with equally prominent Save and Cancel buttons. Ask a reader to identify the primary action before and after revision.
 

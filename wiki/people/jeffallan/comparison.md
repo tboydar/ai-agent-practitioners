@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# jeffallan · Connect tickets to tests · 串連工單與測試
+# jeffallan — Connect tickets to tests · 串連工單與測試
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [jeffallan](README.md) · [Addy Osmani](../addy-osmani/README.md)
 
@@ -15,7 +15,7 @@ jeffallan’s development workflow groups tracker tickets into Markdown specific
 
 jeffallan 的開發流程將追蹤系統裡的工單彙整成專案內的 Markdown 規格，實作每張工單前先寫出會失敗的測試。
 
-## Compared with Addy Osmani · 與 Addy Osmani 的作品比較
+## Compared with Addy Osmani — 與 Addy Osmani 的作品比較
 
 **addyosmani/agent-skills**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**jeffallan · Connect tickets to tests · 串連工單與測試**
+**jeffallan — Connect tickets to tests · 串連工單與測試**
 
 Pair a new API field with a form change. Verify that both tickets appear in the spec and each test fails when its part of the implementation is removed.
 
 把新的 API 欄位與表單修改排在一起。確認兩張工單都列入規格，移除任一部分的實作時，對應測試應該失敗。
 
-**Addy Osmani · Check evidence against specifications · 依規格核對驗證結果**
+**Addy Osmani — Check evidence against specifications · 依規格核對驗證結果**
 
 Ask for a small change under a tight deadline. Check that the review still ties each acceptance condition to a test result or an explicit gap.
 

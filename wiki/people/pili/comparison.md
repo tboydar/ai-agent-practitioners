@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# pili · Simplify English instructions · 簡化英文指引
+# pili — Simplify English instructions · 簡化英文指引
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [pili](README.md) · [Dustin Yuchen Teng](../dustin-yuchen-teng/README.md)
 
@@ -15,7 +15,7 @@ pili’s editing skill draws on ASD-STE100 vocabulary and writing rules and demo
 
 pili 的編修技能依據 ASD-STE100 的詞彙與寫作規則，並在專案文件中示範受控英文的寫法。
 
-## Compared with Dustin Yuchen Teng · 與 Dustin Yuchen Teng 的作品比較
+## Compared with Dustin Yuchen Teng — 與 Dustin Yuchen Teng 的作品比較
 
 **danyuchn/asd-ste100-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**pili · Simplify English instructions · 簡化英文指引**
+**pili — Simplify English instructions · 簡化英文指引**
 
 Rewrite a long printer setup instruction. Check that each step has one clear action and retains the original sequence.
 
 改寫一段冗長的印表機設定說明，確認每個步驟都只有一項明確動作，操作順序也和原文相同。
 
-**Dustin Yuchen Teng · Simplify procedural English · 簡化英文操作步驟**
+**Dustin Yuchen Teng — Simplify procedural English · 簡化英文操作步驟**
 
 Rewrite a paragraph about exporting a report. Ask a colleague to follow it and confirm each step names one action and makes clear who performs it.
 

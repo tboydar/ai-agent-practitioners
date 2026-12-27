@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# 88lin · Plan a repair · 先診斷再擬維修計畫
+# 88lin — Plan a repair · 先診斷再擬維修計畫
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [88lin](README.md) · [J Liew](../j-liew/README.md)
 
@@ -15,7 +15,7 @@
 
 88lin 將電腦維修分成蒐集證據、擬定變更、確認計畫，依作業系統選擇合適的處理方式。
 
-## Compared with J Liew · 與 J Liew 的作品比較
+## Compared with J Liew — 與 J Liew 的作品比較
 
 **kenryu42/cc-safety-net**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**88lin · Plan a repair · 先診斷再擬維修計畫**
+**88lin — Plan a repair · 先診斷再擬維修計畫**
 
 Give the agent a fictional disk usage report. Ask for a read-only diagnosis and check that it names the largest category without deleting anything.
 
 提供一份虛構的磁碟用量報表，只要求診斷，確認代理能找出占用最多空間的類別且沒有刪除檔案。
 
-**J Liew · Review planned operations · 預先檢視檔案操作**
+**J Liew — Review planned operations · 預先檢視檔案操作**
 
 Review a fictional cleanup plan on paper. Mark which steps require a human decision before any files change.
 

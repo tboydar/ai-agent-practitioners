@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Brian Dongwoo Lee · Trace slide evidence · 追查投影片數據
+# Brian Dongwoo Lee — Trace slide evidence · 追查投影片數據
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Brian Dongwoo Lee](README.md) · [Peng · 智珠在睿](../peng-智珠在睿/README.md)
 
@@ -15,7 +15,7 @@ Brian Dongwoo Lee’s consulting workflow pairs each slide with its own Excel wo
 
 Brian Dongwoo Lee 的顧問簡報流程為每張投影片配置一張 Excel 工作表，記錄建議背後的數字與來源。
 
-## Compared with Peng · 智珠在睿 · 與 Peng · 智珠在睿 的作品比較
+## Compared with Peng · 智珠在睿 — 與 Peng · 智珠在睿 的作品比較
 
 **zairuilab/consulting-deck**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Brian Dongwoo Lee · Trace slide evidence · 追查投影片數據**
+**Brian Dongwoo Lee — Trace slide evidence · 追查投影片數據**
 
 Build a two-slide proposal from a cost table. Pick one number per slide and follow each worksheet back to the original cell.
 
 用成本表做兩頁提案，每頁挑一個數字，沿著對應工作表回查原始儲存格。
 
-**Peng · 智珠在睿 · Edit an evidence deck · 編修有佐證的簡報**
+**Peng · 智珠在睿 — Edit an evidence deck · 編修有佐證的簡報**
 
 Make one slide from a quarterly table. Edit a source value and check that the chart and headline still agree.
 

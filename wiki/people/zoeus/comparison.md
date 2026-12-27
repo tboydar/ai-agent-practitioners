@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Zoeus · Trim a Chinese update · 精簡中文進度報告
+# Zoeus — Trim a Chinese update · 精簡中文進度報告
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Zoeus](README.md) · [Raymond Hou](../raymond-hou/README.md)
 
@@ -15,7 +15,7 @@ Zoeus’s Chinese editing rules target stock phrases and repeated introductions 
 
 Zoeus 的中文編修規則著重刪除套話和重複鋪陳，同時保留數字、條件及作者原有的承諾。
 
-## Compared with Raymond Hou · 與 Raymond Hou 的作品比較
+## Compared with Raymond Hou — 與 Raymond Hou 的作品比較
 
 **Raymondhou0917/speak-human-tw**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Zoeus · Trim a Chinese update · 精簡中文進度報告**
+**Zoeus — Trim a Chinese update · 精簡中文進度報告**
 
 Edit a weekly update with a conditional deadline. Confirm the shorter version retains both the date and the condition that could delay it.
 
 精簡一份附有前提條件的週報，檢查新版是否同時保留期限與可能造成延期的條件。
 
-**Raymond Hou · Localize Traditional Chinese · 調整台灣繁中用語**
+**Raymond Hou — Localize Traditional Chinese · 調整台灣繁中用語**
 
 Revise a customer email with mixed regional terms. Check that the vocabulary reads naturally in Taiwan while dates and prices stay unchanged.
 

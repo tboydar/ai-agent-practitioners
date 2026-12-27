@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Dietrich Gebert · Reuse existing components · 優先沿用元件
+# Dietrich Gebert — Reuse existing components · 優先沿用元件
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Dietrich Gebert](README.md) · [Jiayuan Zhang](../jiayuan-zhang/README.md)
 
@@ -17,7 +17,7 @@ Dietrich Gebert 在 Ponytail 裡要求代理先找平台內建功能或既有元
 
 **Tools & skills · 工具與技能**　ponytail, ponytail-review
 
-## Compared with Jiayuan Zhang · 與 Jiayuan Zhang 的作品比較
+## Compared with Jiayuan Zhang — 與 Jiayuan Zhang 的作品比較
 
 **multica-ai/andrej-karpathy-skills**
 
@@ -46,13 +46,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Dietrich Gebert · Reuse existing components · 優先沿用元件**
+**Dietrich Gebert — Reuse existing components · 優先沿用元件**
 
 Ask for a date picker in a project that already has one. Check whether the proposed change reuses it and handles an empty value.
 
 在已有日期選擇器的專案提出相同需求，確認修改方案沿用既有元件，也能處理空值。
 
-**Jiayuan Zhang · Keep changes focused · 限定修改範圍**
+**Jiayuan Zhang — Keep changes focused · 限定修改範圍**
 
 Request a fix for dates that sort incorrectly. Each changed line should address the sort order or test it, leaving date formatting intact.
 

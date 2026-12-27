@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Ramiro Salas · Verify Synalinks examples · 驗證框架範例
+# Ramiro Salas — Verify Synalinks examples · 驗證框架範例
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Ramiro Salas](README.md) · [Kenny Vaneetvelde](../kenny-vaneetvelde/README.md)
 
@@ -15,7 +15,7 @@ Ramiro Salas pairs each section of the Synalinks framework guide with a runnable
 
 Ramiro Salas 在 Synalinks 框架指南的各個單元搭配可執行範例與實際執行紀錄。
 
-## Compared with Kenny Vaneetvelde · 與 Kenny Vaneetvelde 的作品比較
+## Compared with Kenny Vaneetvelde — 與 Kenny Vaneetvelde 的作品比較
 
 **Eigenwise/atomic-agents**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Ramiro Salas · Verify Synalinks examples · 驗證框架範例**
+**Ramiro Salas — Verify Synalinks examples · 驗證框架範例**
 
 Try a two-input program from the guide. Compare the reported input and output structure with the recorded run before adapting it.
 
 試用指南中的雙輸入程式，先核對輸入與輸出結構是否和範例紀錄一致，再進行改寫。
 
-**Kenny Vaneetvelde · Swap one pipeline component · 替換流程中的元件**
+**Kenny Vaneetvelde — Swap one pipeline component · 替換流程中的元件**
 
 Replace the summarizer in a two-stage reading assistant. Check whether the same downstream component can still consume its output.
 

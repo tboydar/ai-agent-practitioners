@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# 0xfunky · Animate a game sprite · 製作遊戲角色動畫
+# 0xfunky — Animate a game sprite · 製作遊戲角色動畫
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [0xfunky](README.md) · [Daniel White](../daniel-white/README.md)
 
@@ -15,7 +15,7 @@
 
 0xfunky 的 Agent Sprite Forge 以確認過的角色靜態圖為基準，替不同遊戲動作製作有時間設定的循環動畫。
 
-## Compared with Daniel White · 與 Daniel White 的作品比較
+## Compared with Daniel White — 與 Daniel White 的作品比較
 
 **danielwh2/sprite-stacking**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**0xfunky · Animate a game sprite · 製作遊戲角色動畫**
+**0xfunky — Animate a game sprite · 製作遊戲角色動畫**
 
 Start with your own robot sketch and request idle and walk cycles. Compare the frame where each loop restarts to check for jumps in size or position.
 
 提供自己畫的機器人草圖，製作待機和行走兩組循環動畫。比對每次循環銜接的影格，檢查尺寸或位置有沒有突然跳動。
 
-**Daniel White · Rotate layered pixel art · 旋轉分層像素圖**
+**Daniel White — Rotate layered pixel art · 旋轉分層像素圖**
 
 Use four drawings of an original toy bus. Rotate the sprite through a full turn and check that its wheels and windows stay aligned.
 

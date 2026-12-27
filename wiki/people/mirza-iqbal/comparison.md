@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Mirza Iqbal · Review two app stores · 檢查雙平台上架資料
+# Mirza Iqbal — Review two app stores · 檢查雙平台上架資料
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Mirza Iqbal](README.md) · [Duy Nguyen](../duy-nguyen/README.md)
 
@@ -15,7 +15,7 @@ Mirza Iqbal’s App Store Compliance Playbook distinguishes what an automated re
 
 Mirza Iqbal 的上架檢查手冊針對 Apple 與 Google 商店，分別列出自動檢查能確認的項目，以及仍需人工判斷的問題。
 
-## Compared with Duy Nguyen · 與 Duy Nguyen 的作品比較
+## Compared with Duy Nguyen — 與 Duy Nguyen 的作品比較
 
 **truongduy2611/app-store-preflight-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Mirza Iqbal · Review two app stores · 檢查雙平台上架資料**
+**Mirza Iqbal — Review two app stores · 檢查雙平台上架資料**
 
 Review a sample app with incomplete store information. Check that the report identifies missing material and leaves unresolved policy questions for a reviewer.
 
 檢查一個商店資料不齊的範例應用程式，確認報告列出缺件，並保留尚待人工確認的政策問題。
 
-**Duy Nguyen · Verify App Store settings · 核對 App Store 送審設定**
+**Duy Nguyen — Verify App Store settings · 核對 App Store 送審設定**
 
 Use a sample subscription app missing a description. Verify the report identifies the affected metadata and the relevant rule.
 

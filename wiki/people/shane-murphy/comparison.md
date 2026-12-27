@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Shane Murphy · Render a React animation · 算繪 React 動畫
+# Shane Murphy — Render a React animation · 算繪 React 動畫
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Shane Murphy](README.md) · [James Russo](../james-russo/README.md)
 
@@ -15,7 +15,7 @@ Shane Murphy’s raea describes animation in React and TypeScript and uses the l
 
 Shane Murphy 的 raea 使用 React 與 TypeScript 描述動畫，再透過本機圖形處理器算繪成品。
 
-## Compared with James Russo · 與 James Russo 的作品比較
+## Compared with James Russo — 與 James Russo 的作品比較
 
 **heygen-com/hyperframes**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Shane Murphy · Render a React animation · 算繪 React 動畫**
+**Shane Murphy — Render a React animation · 算繪 React 動畫**
 
 Animate a progress indicator from zero to full in three seconds. Inspect the first, middle and final frames to check the timing and final value.
 
 製作一個三秒內由零跑到滿的進度指示器，檢視首格、中段與末格，核對時間和最終數值。
 
-**James Russo · Time scenes in HTML · 用 HTML 安排場景時間**
+**James Russo — Time scenes in HTML · 用 HTML 安排場景時間**
 
 Place two captions over a short product clip and move only the second one later. Check that the first caption and the video still start on their original frames.
 

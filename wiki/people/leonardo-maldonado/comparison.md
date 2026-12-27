@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Leonardo Maldonado · Review Rust error handling · 檢查 Rust 錯誤處理
+# Leonardo Maldonado — Review Rust error handling · 檢查 Rust 錯誤處理
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Leonardo Maldonado](README.md) · [Morgan Linton](../morgan-linton/README.md)
 
@@ -15,7 +15,7 @@ Leonardo Maldonado’s Rust rules highlight ownership choices such as unnecessar
 
 Leonardo Maldonado 整理的 Rust 規則涵蓋不必要的複製、所有權選擇，以及未處理錯誤時的替代寫法。
 
-## Compared with Morgan Linton · 與 Morgan Linton 的作品比較
+## Compared with Morgan Linton — 與 Morgan Linton 的作品比較
 
 **morganlinton/BeautifulRust**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Leonardo Maldonado · Review Rust error handling · 檢查 Rust 錯誤處理**
+**Leonardo Maldonado — Review Rust error handling · 檢查 Rust 錯誤處理**
 
 Review a parser that panics on blank input. Verify the revision returns a useful error and preserves results for valid lines.
 
 檢查一個遇到空白輸入就中止的剖析器，確認修改後能回傳有用的錯誤訊息，正常資料的結果仍相同。
 
-**Morgan Linton · Prioritize Rust review findings · 排序 Rust 審查意見**
+**Morgan Linton — Prioritize Rust review findings · 排序 Rust 審查意見**
 
 Review a small file parser with duplicated error handling. Check that each proposed change cites a rule and preserves the original error cases.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Mads Lorentzen · Tailor application materials · 調整求職資料
+# Mads Lorentzen — Tailor application materials · 調整求職資料
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Mads Lorentzen](README.md) · [Santiago Fernández de Valderrama Aparicio](../santiago-fernandez-de-valderrama-aparicio/README.md)
 
@@ -21,7 +21,7 @@ Mads Lorentzen used the framework weekly to find vacancies, tailor applications 
 
 Mads Lorentzen 從地球物理轉職 AI 工程時，每週都用這套工具找職缺、調整應徵資料並準備面試。
 
-## Compared with Santiago Fernández de Valderrama Aparicio · 與 Santiago Fernández de Valderrama Aparicio 的作品比較
+## Compared with Santiago Fernández de Valderrama Aparicio — 與 Santiago Fernández de Valderrama Aparicio 的作品比較
 
 **career-ops-hq/career-ops**
 
@@ -56,13 +56,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Mads Lorentzen · Tailor application materials · 調整求職資料**
+**Mads Lorentzen — Tailor application materials · 調整求職資料**
 
 Use a fictional résumé and a role description. Trace every added claim in the cover letter to an item in the original résumé.
 
 用虛構履歷和職缺說明試做，將求職信中新增的每一項說法都對回原履歷。
 
-**Santiago Fernández de Valderrama Aparicio · Weigh job requirements · 衡量職缺條件**
+**Santiago Fernández de Valderrama Aparicio — Weigh job requirements · 衡量職缺條件**
 
 Compare a redacted résumé with a listing that separates required and preferred skills. Check that the report flags missing evidence for a requirement even when every preference matches.
 

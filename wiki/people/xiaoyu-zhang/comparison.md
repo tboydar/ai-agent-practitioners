@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Xiaoyu Zhang · Benchmark serving engines · 評測推論引擎
+# Xiaoyu Zhang — Benchmark serving engines · 評測推論引擎
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Xiaoyu Zhang](README.md) · [Albert Najjar](../albert-najjar/README.md)
 
@@ -15,7 +15,7 @@ Xiaoyu Zhang’s benchmark workflow compares model serving engines while holding
 
 Xiaoyu Zhang 的評測流程固定硬體與請求負載，用同樣條件比較模型推論服務引擎。
 
-## Compared with Albert Najjar · 與 Albert Najjar 的作品比較
+## Compared with Albert Najjar — 與 Albert Najjar 的作品比較
 
 **TheGreenCedar/codex-autoresearch**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Xiaoyu Zhang · Benchmark serving engines · 評測推論引擎**
+**Xiaoyu Zhang — Benchmark serving engines · 評測推論引擎**
 
 Compare two engines on a fixed prompt set. Check that the report records identical workloads before interpreting latency differences.
 
 以固定的一組提示詞比較兩個引擎，先核對報告中的負載條件相同，再解讀延遲差異。
 
-**Albert Najjar · Test performance patches · 測試效能修正**
+**Albert Najjar — Test performance patches · 測試效能修正**
 
 Benchmark a slow text formatter on a fixed document. Reject any faster patch that changes expected spacing and check the rejection is recorded.
 

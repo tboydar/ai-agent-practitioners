@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Franz Enzenhofer · Point to desktop controls · 標示桌面控制項
+# Franz Enzenhofer — Point to desktop controls · 標示桌面控制項
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Franz Enzenhofer](README.md) · [yetone](../yetone/README.md)
 
@@ -15,7 +15,7 @@ Franz Enzenhofer’s macOS guide overlays a temporary arrow that leaves keyboard
 
 Franz Enzenhofer 的 macOS 引導工具會暫時顯示箭頭，保留鍵盤焦點，也讓點擊直接落在下方的應用程式。
 
-## Compared with yetone · 與 yetone 的作品比較
+## Compared with yetone — 與 yetone 的作品比較
 
 **yetone/native-feel-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Franz Enzenhofer · Point to desktop controls · 標示桌面控制項**
+**Franz Enzenhofer — Point to desktop controls · 標示桌面控制項**
 
 Point out a Keynote toolbar control. Check that the user can click through the arrow and that it disappears afterward.
 
 用箭頭指示 Keynote 工具列上的按鈕，確認使用者可以直接點選，而且箭頭會自行消失。
 
-**yetone · Check desktop conventions · 核對桌面操作慣例**
+**yetone — Check desktop conventions · 核對桌面操作慣例**
 
 Open and dismiss the same settings window on both platforms. Compare focus and keyboard behavior with a native application on each system.
 

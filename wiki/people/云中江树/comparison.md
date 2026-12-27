@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# 云中江树 · Learn MCP terminology · 認識 MCP 術語
+# 云中江树 — Learn MCP terminology · 認識 MCP 術語
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [云中江树](README.md) · [Wenyu Chiou](../wenyu-chiou/README.md)
 
@@ -15,7 +15,7 @@
 
 云中江树 整理中文 MCP 入門資源，把用戶端、伺服器與社群資料放在基礎概念旁，方便讀者對照名詞與實例。
 
-## Compared with Wenyu Chiou · 與 Wenyu Chiou 的作品比較
+## Compared with Wenyu Chiou — 與 Wenyu Chiou 的作品比較
 
 **WenyuChiou/awesome-agentic-ai-zh**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**云中江树 · Learn MCP terminology · 認識 MCP 術語**
+**云中江树 — Learn MCP terminology · 認識 MCP 術語**
 
 Pick one example of a client and a server. Explain which side asks for a tool and which side describes it.
 
 各挑一個用戶端與伺服器範例，說明哪一方要求使用工具、哪一方提供工具描述。
 
-**Wenyu Chiou · Choose a learning route · 挑選學習路線**
+**Wenyu Chiou — Choose a learning route · 挑選學習路線**
 
 Give a designer and a developer the same starting lesson. Ask each to choose the next exercise and explain what skill it builds.
 

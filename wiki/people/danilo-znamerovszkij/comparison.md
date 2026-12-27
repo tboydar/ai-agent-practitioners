@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Danilo Znamerovszkij · Digitize handwritten letters · 製作手寫字型
+# Danilo Znamerovszkij — Digitize handwritten letters · 製作手寫字型
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Danilo Znamerovszkij](README.md) · [Kubai087](../kubai087/README.md)
 
@@ -15,7 +15,7 @@ Danilo Znamerovszkij’s local workflow turns a photograph of handwritten letter
 
 Danilo Znamerovszkij 的工具在本機把手寫字母照片轉成可安裝字型或網頁字型。
 
-## Compared with Kubai087 · 與 Kubai087 的作品比較
+## Compared with Kubai087 — 與 Kubai087 的作品比較
 
 **kubai087/kubai-icons**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Danilo Znamerovszkij · Digitize handwritten letters · 製作手寫字型**
+**Danilo Znamerovszkij — Digitize handwritten letters · 製作手寫字型**
 
 Photograph a sheet of your alphabet and typeset a short line. Compare easily confused letters and inspect the spacing between them.
 
 拍下自己手寫的字母表，再用產出的字型排一句話。比對容易混淆的字母，並檢查字距。
 
-**Kubai087 · Compare animated icon sets · 比對動態圖示組**
+**Kubai087 — Compare animated icon sets · 比對動態圖示組**
 
 Render the same three navigation icons in React and Vue. Compare stroke thickness, alignment and the final frame of each animation.
 

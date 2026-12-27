@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Iven Xu · Share design systems · 共用設計系統
+# Iven Xu — Share design systems · 共用設計系統
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Iven Xu](README.md) · [Jack Roberts](../jack-roberts/README.md)
 
@@ -15,7 +15,7 @@ Iven Xu brings Open Design systems and remixable examples into coding assistants
 
 Iven Xu 透過 Feima Design 把 Open Design 設計系統和可改編範例帶進程式開發助手，讓設計工作能在原本的對話中完成。
 
-## Compared with Jack Roberts · 與 Jack Roberts 的作品比較
+## Compared with Jack Roberts — 與 Jack Roberts 的作品比較
 
 **ItsssssJack/power-design**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Iven Xu · Share design systems · 共用設計系統**
+**Iven Xu — Share design systems · 共用設計系統**
 
 Apply one visual system to a dashboard and its pitch slide. Compare heading scale, accent colors and button styles.
 
 讓儀表板與提案投影片共用一套設計系統，比對標題層級、強調色與按鈕樣式。
 
-**Jack Roberts · Coordinate slides and sites · 統整簡報與網站**
+**Jack Roberts — Coordinate slides and sites · 統整簡報與網站**
 
 Create a title slide and mobile homepage for one brand. Check that the visual identity matches and the headline fits both screens.
 

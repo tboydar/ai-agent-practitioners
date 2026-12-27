@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Mario Zechner · Find technical documentation · 查找技術文件
+# Mario Zechner — Find technical documentation · 查找技術文件
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Mario Zechner](README.md) · [一泽 Eze](../一泽-eze/README.md)
 
@@ -15,7 +15,7 @@ Mario Zechner bundles web search and page extraction in a Brave Search skill tha
 
 Mario Zechner 在 pi-skills 中把網頁搜尋與內容擷取整合成一項可獨立載入的 Brave Search 技能。
 
-## Compared with 一泽 Eze · 與 一泽 Eze 的作品比較
+## Compared with 一泽 Eze — 與 一泽 Eze 的作品比較
 
 **eze-is/web-access**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Mario Zechner · Find technical documentation · 查找技術文件**
+**Mario Zechner — Find technical documentation · 查找技術文件**
 
 Look up a documented command option. Follow the result to its official reference and compare the option name and example with the extracted text.
 
 查詢一項命令列選項，沿搜尋結果開啟官方文件，比對選項名稱與範例是否符合擷取內容。
 
-**一泽 Eze · Compare public webpages · 比對公開網頁**
+**一泽 Eze — Compare public webpages · 比對公開網頁**
 
 Compare a public announcement with its follow-up FAQ. Ask for links next to each date and check that the later clarification stays distinct from the original announcement.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Nguyễn Đức Tuấn Minh · Spot Kotlin pitfalls · 找出 Kotlin 陷阱
+# Nguyễn Đức Tuấn Minh — Spot Kotlin pitfalls · 找出 Kotlin 陷阱
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Nguyễn Đức Tuấn Minh](README.md) · [Adit Lal](../adit-lal/README.md)
 
@@ -15,7 +15,7 @@ Nguyễn Đức Tuấn Minh drew Kotlin and Compose Multiplatform pitfalls from 
 
 Nguyễn Đức Tuấn Minh 從 SimpMusic 專案整理 Kotlin 與 Compose Multiplatform 常見陷阱，並附上檢查程式變更的掃描工具。
 
-## Compared with Adit Lal · 與 Adit Lal 的作品比較
+## Compared with Adit Lal — 與 Adit Lal 的作品比較
 
 **aldefy/compose-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Nguyễn Đức Tuấn Minh · Spot Kotlin pitfalls · 找出 Kotlin 陷阱**
+**Nguyễn Đức Tuấn Minh — Spot Kotlin pitfalls · 找出 Kotlin 陷阱**
 
 Compare a sample change with a documented pitfall. Confirm that the report points to the affected code and the warning disappears after correction.
 
 用含有已知錯誤的範例變更測試，確認報告指向出錯位置，修正後警告便消失。
 
-**Adit Lal · Share a Compose screen · 跨平台共用 Compose 畫面**
+**Adit Lal — Share a Compose screen · 跨平台共用 Compose 畫面**
 
 Try the same counter on a phone and a desktop. Verify the count after repeated input and identify which code handles platform differences.
 

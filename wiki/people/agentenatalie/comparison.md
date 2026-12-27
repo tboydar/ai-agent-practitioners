@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# agentenatalie · Rehearse interview rounds · 分輪練習面試
+# agentenatalie — Rehearse interview rounds · 分輪練習面試
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [agentenatalie](README.md) · [Noam Segal](../noam-segal/README.md)
 
@@ -15,7 +15,7 @@ agentenatalie builds interview preparation around the target role and the applic
 
 agentenatalie 以目標職缺與應徵者的真實經歷為基礎，按面試輪次準備不同材料。
 
-## Compared with Noam Segal · 與 Noam Segal 的作品比較
+## Compared with Noam Segal — 與 Noam Segal 的作品比較
 
 **noamseg/interview-coach-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**agentenatalie · Rehearse interview rounds · 分輪練習面試**
+**agentenatalie — Rehearse interview rounds · 分輪練習面試**
 
 Use a career changer’s résumé and a sample job post. Check that each practice answer cites real experience and flags gaps for follow-up.
 
 提供轉職者的履歷與職缺範例，檢查模擬回答是否根據真實經驗，並標出還需追問的地方。
 
-**Noam Segal · Practice interview answers · 練習面試回答**
+**Noam Segal — Practice interview answers · 練習面試回答**
 
 Answer a question about handling delays twice. Check whether the second version addresses the weakest dimension with a concrete action and result.
 

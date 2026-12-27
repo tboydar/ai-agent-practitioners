@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Mahan · Organize local business listings · 整理在地商家名錄
+# Mahan — Organize local business listings · 整理在地商家名錄
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Mahan](README.md) · [Francesco Mistero](../francesco-mistero/README.md)
 
@@ -15,7 +15,7 @@ Mahan’s local directory tool organizes public Google Maps listings by city and
 
 Mahan 的在地名錄工具依城市和商家類型整理 Google 地圖公開資訊，將類別與評論數等欄位匯出為 CSV。
 
-## Compared with Francesco Mistero · 與 Francesco Mistero 的作品比較
+## Compared with Francesco Mistero — 與 Francesco Mistero 的作品比較
 
 **Kappaemme-git/codex-first-customer-finder-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Mahan · Organize local business listings · 整理在地商家名錄**
+**Mahan — Organize local business listings · 整理在地商家名錄**
 
 Review a sample list of bookstores. Compare the addresses with the public listings and mark duplicate branches before counting stores.
 
 檢視一份書店清單範例，比對公開地址，先標記重複列出的分店再統計店數。
 
-**Francesco Mistero · Find early customers · 尋找首批客戶**
+**Francesco Mistero — Find early customers · 尋找首批客戶**
 
 Describe an invoicing app for freelancers. Reject a poor match and check the next report cites relevant needs from independent workers.
 

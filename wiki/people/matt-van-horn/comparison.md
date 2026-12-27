@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Matt Van Horn · Compare recent public reactions · 比較近期公開反應
+# Matt Van Horn — Compare recent public reactions · 比較近期公開反應
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Matt Van Horn](README.md) · [Jesse](../jesse/README.md)
 
@@ -23,7 +23,7 @@ Matt Van Horn uses last30days before meetings to catch up on recent social posts
 
 Matt Van Horn 在開會前會用 last30days 查閱與會者近期的社群貼文和 Podcast 逐字稿。
 
-## Compared with Jesse · 與 Jesse 的作品比較
+## Compared with Jesse — 與 Jesse 的作品比較
 
 **Jesseovo/last30days-skill-cn**
 
@@ -50,13 +50,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Matt Van Horn · Compare recent public reactions · 比較近期公開反應**
+**Matt Van Horn — Compare recent public reactions · 比較近期公開反應**
 
 Choose a recent app release and compare two recurring complaints. Open the dated sources to check that both concern the new version.
 
 挑一款近期改版的應用程式，比較兩項常見抱怨。打開標有日期的原文，核對兩者是否都在談新版。
 
-**Jesse · Compare Chinese community discussions · 比較中文社群討論**
+**Jesse — Compare Chinese community discussions · 比較中文社群討論**
 
 Compare reactions to one launch on two platforms. Open a source for each viewpoint and check that its date falls inside the requested month.
 

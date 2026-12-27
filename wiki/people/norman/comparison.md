@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Norman · Rebuild paper figures · 重製論文插圖
+# Norman — Rebuild paper figures · 重製論文插圖
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Norman](README.md) · [yjz211](../yjz211/README.md)
 
@@ -15,7 +15,7 @@ Norman’s figure workflow converts a paper illustration into PowerPoint shapes 
 
 Norman 的圖表流程會把論文插圖轉成 PowerPoint 圖形，讓標籤和圖形結構可以分開修改。
 
-## Compared with yjz211 · 與 yjz211 的作品比較
+## Compared with yjz211 — 與 yjz211 的作品比較
 
 **yjz211/vivid-illustration-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Norman · Rebuild paper figures · 重製論文插圖**
+**Norman — Rebuild paper figures · 重製論文插圖**
 
 Convert a labeled diagram you own. Change one label in PowerPoint and check the nearby shapes retain their alignment.
 
 轉換一張自己的示意圖，在 PowerPoint 修改其中一個標籤，確認旁邊的圖形仍然對齊。
 
-**yjz211 · Export editable diagrams · 匯出可編輯圖解**
+**yjz211 — Export editable diagrams · 匯出可編輯圖解**
 
 Recreate a three-stage pipeline in a slide. Move the middle block and edit its label without redrawing the other two.
 

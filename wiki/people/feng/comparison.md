@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Feng · Foreground the main finding · 凸顯主要發現
+# Feng — Foreground the main finding · 凸顯主要發現
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Feng](README.md) · [Lorena A. Barba](../lorena-a-barba/README.md)
 
@@ -15,7 +15,7 @@ Feng’s academic writing rules organize a paper around its main contribution an
 
 Feng 的學術寫作規則以主要研究貢獻安排論文結構，並為每個實驗指定要支持的論點。
 
-## Compared with Lorena A. Barba · 與 Lorena A. Barba 的作品比較
+## Compared with Lorena A. Barba — 與 Lorena A. Barba 的作品比較
 
 **labarba/sciwrite**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Feng · Foreground the main finding · 凸顯主要發現**
+**Feng — Foreground the main finding · 凸顯主要發現**
 
 Revise an abstract that spends its opening on caveats. Confirm the result appears early and the revision preserves the sample size and material limitations.
 
 改寫一篇開頭花大量篇幅交代限制的摘要，確認研究結果提早出現，樣本數與重要限制也完整保留。
 
-**Lorena A. Barba · Clarify scientific prose · 釐清科學文稿**
+**Lorena A. Barba — Clarify scientific prose · 釐清科學文稿**
 
 Give it a paragraph that obscures who measured a result. Check the revision identifies the actor without strengthening the conclusion.
 

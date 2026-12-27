@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Lemomo · Adapt a film style · 調整影片風格
+# Lemomo — Adapt a film style · 調整影片風格
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Lemomo](README.md) · [Mr omi](../mr-omi/README.md)
 
@@ -23,7 +23,7 @@ Lemomo tuned the collection’s visual styles with Claude Opus 5.5 and made the 
 
 Lemomo 用 Claude Opus 5.5 調整這套視覺風格並製作展示影片，其中兩款風格由其他創作者貢獻。
 
-## Compared with Mr omi · 與 Mr omi 的作品比較
+## Compared with Mr omi — 與 Mr omi 的作品比較
 
 **mromidev/claude-animated-shorts**
 
@@ -50,13 +50,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Lemomo · Adapt a film style · 調整影片風格**
+**Lemomo — Adapt a film style · 調整影片風格**
 
 Use an original story about a paper boat and two brand colors. Compare three shots to see whether the boat and palette stay consistent as the camera moves.
 
 以紙船為主角寫一則原創故事，指定兩種品牌色。比對三個鏡頭，確認運鏡時紙船外觀與配色保持一致。
 
-**Mr omi · Stage a vertical story · 製作直式故事短片**
+**Mr omi — Stage a vertical story · 製作直式故事短片**
 
 Use an original story about a courier crossing a plaza. Play it vertically and check that the character remains visible during the camera move and the narration is audible over the music.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Please Prompto! · Check archived notebook answers · 核對舊筆記本回答
+# Please Prompto! — Check archived notebook answers · 核對舊筆記本回答
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Please Prompto!](README.md) · [向阳乔木](../向阳乔木/README.md)
 
@@ -15,7 +15,7 @@ Please Prompto! documented a local Claude Code workflow for consulting NotebookL
 
 Please Prompto! 記錄了在本機透過 Claude Code 查詢 NotebookLM 來源的流程。專案已封存，範例反映當時的整合方式。
 
-## Compared with 向阳乔木 · 與 向阳乔木 的作品比較
+## Compared with 向阳乔木 — 與 向阳乔木 的作品比較
 
 **joeseesun/qiaomu-anything-to-notebooklm**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Please Prompto! · Check archived notebook answers · 核對舊筆記本回答**
+**Please Prompto! — Check archived notebook answers · 核對舊筆記本回答**
 
 Use a saved answer with citations to two documents. Compare each cited passage with its claim and flag any statement the excerpts leave unresolved.
 
 取一份留有兩篇文件引用的舊回答，逐項比對引文與主張，標出引用段落無法支持的說法。
 
-**向阳乔木 · Build a notebook quiz · 製作筆記本測驗**
+**向阳乔木 — Build a notebook quiz · 製作筆記本測驗**
 
 Use your own lecture notes and a public article to make a quiz. Check that both sources contribute questions and that every answer can be verified in the originals.
 

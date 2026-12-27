@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Celio B Junior · Tailor a LaTeX resume · 調整 LaTeX 履歷
+# Celio B Junior — Tailor a LaTeX resume · 調整 LaTeX 履歷
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Celio B Junior](README.md) · [Varun Ramesh](../varun-ramesh/README.md)
 
@@ -15,7 +15,7 @@ Celio B Junior separates building a LaTeX resume from tailoring it to a position
 
 Celio B Junior 將建立 LaTeX 履歷、依職缺調整內容及編譯成品分成不同步驟。
 
-## Compared with Varun Ramesh · 與 Varun Ramesh 的作品比較
+## Compared with Varun Ramesh — 與 Varun Ramesh 的作品比較
 
 **varunr89/resume-tailoring-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Celio B Junior · Tailor a LaTeX resume · 調整 LaTeX 履歷**
+**Celio B Junior — Tailor a LaTeX resume · 調整 LaTeX 履歷**
 
 Use a sample resume and two job descriptions. Compare the PDFs for role-specific emphasis and verify that dates and achievements stay unchanged.
 
 用一份範例履歷搭配兩份職缺說明，比較兩版 PDF 的強調重點，核對日期和實績都沒有改動。
 
-**Varun Ramesh · Recover missing experience · 補齊遺漏經歷**
+**Varun Ramesh — Recover missing experience · 補齊遺漏經歷**
 
 Give it a job description and two old résumés. Check each new bullet against a source document or an answer you supplied.
 

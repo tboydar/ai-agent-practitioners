@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Francesco Mistero · Find early customers · 尋找首批客戶
+# Francesco Mistero — Find early customers · 尋找首批客戶
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Francesco Mistero](README.md) · [Ferdinando Bons](../ferdinando-bons/README.md)
 
@@ -15,7 +15,7 @@ Francesco Mistero’s customer finder connects public expressions of demand to a
 
 Francesco Mistero 的工具把公開發表的需求與產品說明配對，再根據使用者明確給的回饋調整後續搜尋。
 
-## Compared with Ferdinando Bons · 與 Ferdinando Bons 的作品比較
+## Compared with Ferdinando Bons — 與 Ferdinando Bons 的作品比較
 
 **ferdinandobons/startup-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Francesco Mistero · Find early customers · 尋找首批客戶**
+**Francesco Mistero — Find early customers · 尋找首批客戶**
 
 Describe an invoicing app for freelancers. Reject a poor match and check the next report cites relevant needs from independent workers.
 
 輸入給自由工作者使用的開票工具說明。排除一個不合適的對象，確認下份報告引用的是接案者實際提出的需求。
 
-**Ferdinando Bons · Test startup positioning · 驗證新創定位**
+**Ferdinando Bons — Test startup positioning · 驗證新創定位**
 
 Give the skill a booking app idea and two alternatives. Check that the first proposed experiment tests a claimed advantage over both.
 

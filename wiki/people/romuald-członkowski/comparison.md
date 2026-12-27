@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Romuald Członkowski · Explain an n8n failure · 釐清 n8n 失敗原因
+# Romuald Członkowski — Explain an n8n failure · 釐清 n8n 失敗原因
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Romuald Członkowski](README.md) · [Siage](../siage/README.md)
 
@@ -15,7 +15,7 @@ Romuald Członkowski’s n8n-MCP brings workflow definitions and failed executio
 
 Romuald Członkowski 的 n8n-MCP 讓代理能在同一場對話中閱讀流程定義與失敗紀錄，將修改建議對回特定步驟。
 
-## Compared with Siage · 與 Siage 的作品比較
+## Compared with Siage — 與 Siage 的作品比較
 
 **cjo4m06/mcp-shrimp-task-manager**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Romuald Członkowski · Explain an n8n failure · 釐清 n8n 失敗原因**
+**Romuald Członkowski — Explain an n8n failure · 釐清 n8n 失敗原因**
 
 Use a sample workflow whose input lacks a date. Ask for the first affected node and confirm that the proposed test covers the missing field.
 
 以缺少日期的資料試跑範例流程，找出第一個受影響的節點，再確認測試涵蓋缺少欄位的情況。
 
-**Siage · Map task dependencies · 整理任務相依關係**
+**Siage — Map task dependencies · 整理任務相依關係**
 
 Plan a chart fed by a new API. Identify work that can start with sample data and the check that needs the live response.
 

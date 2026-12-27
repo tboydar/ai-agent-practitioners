@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# 空格的键盘 · Question feature demand · 檢視功能需求
+# 空格的键盘 — Question feature demand · 檢視功能需求
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [空格的键盘](README.md) · [Ryan Singer](../ryan-singer/README.md)
 
@@ -15,7 +15,7 @@
 
 空格的键盘 把產品經理的例行工作與顧問討論分開，後者聚焦需求是否成立、價值多大，以及第一版該做到哪裡。
 
-## Compared with Ryan Singer · 與 Ryan Singer 的作品比較
+## Compared with Ryan Singer — 與 Ryan Singer 的作品比較
 
 **rjs/shaping-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**空格的键盘 · Question feature demand · 檢視功能需求**
+**空格的键盘 — Question feature demand · 檢視功能需求**
 
 Bring a feature request backed by one interview. Check which assumptions the review flags and what evidence the team should seek next.
 
 提供一個只有一次訪談支持的功能需求，核對審查結果指出哪些假設，以及團隊下一步該蒐集什麼證據。
 
-**Ryan Singer · Map interaction wiring · 畫出互動關係**
+**Ryan Singer — Map interaction wiring · 畫出互動關係**
 
 Sketch the flow for cancelling a booking. Trace the cancel control through the state change to the confirmation screen.
 

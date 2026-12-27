@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Jason Zhou · Reproduce agent runs · 重現代理執行結果
+# Jason Zhou — Reproduce agent runs · 重現代理執行結果
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Jason Zhou](README.md) · [cloudxdev](../cloudxdev/README.md)
 
@@ -15,7 +15,7 @@ Jason Zhou separates preparation of a runnable, testable repository from the rec
 
 Jason Zhou 先把專案整理成能執行、可測試的環境，再另外設定代理反覆接手與記錄的工作。
 
-## Compared with cloudxdev · 與 cloudxdev 的作品比較
+## Compared with cloudxdev — 與 cloudxdev 的作品比較
 
 **CloudAI-X/claude-workflow-v2**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Jason Zhou · Reproduce agent runs · 重現代理執行結果**
+**Jason Zhou — Reproduce agent runs · 重現代理執行結果**
 
 Try the same small task in a fresh checkout. Verify the setup reproduces the test result and the run leaves a record of what changed.
 
 在新取得的專案副本執行同一個小任務，確認能重現測試結果，並留下變更紀錄。
 
-**cloudxdev · Coordinate development stages · 協調開發階段**
+**cloudxdev — Coordinate development stages · 協調開發階段**
 
 Try one small form change. Check that the implementation and test notes refer to the same field and expected behavior.
 

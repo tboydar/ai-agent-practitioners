@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Peng · 智珠在睿 · Edit an evidence deck · 編修有佐證的簡報
+# Peng · 智珠在睿 — Edit an evidence deck · 編修有佐證的簡報
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Peng · 智珠在睿](README.md) · [歸藏](../歸藏/README.md)
 
@@ -15,7 +15,7 @@ Peng · 智珠在睿 organizes management presentations around a conclusion and 
 
 Peng · 智珠在睿 以結論和支持結論的證據安排管理簡報，讓同事能用 PowerPoint 原生圖表回頭修改數字。
 
-## Compared with 歸藏 · 與 歸藏 的作品比較
+## Compared with 歸藏 — 與 歸藏 的作品比較
 
 **op7418/guizang-ppt-skill**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Peng · 智珠在睿 · Edit an evidence deck · 編修有佐證的簡報**
+**Peng · 智珠在睿 — Edit an evidence deck · 編修有佐證的簡報**
 
 Make one slide from a quarterly table. Edit a source value and check that the chart and headline still agree.
 
 用季度報表做一頁簡報，改動一個來源數值，確認圖表與標題的結論仍彼此吻合。
 
-**歸藏 · Deliver a browser presentation · 用瀏覽器進行簡報**
+**歸藏 — Deliver a browser presentation · 用瀏覽器進行簡報**
 
 Build a five-slide talk with one private speaking cue. Open the presenter view and verify that the audience sees the slide without the cue.
 

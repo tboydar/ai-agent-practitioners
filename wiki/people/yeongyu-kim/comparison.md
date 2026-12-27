@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# YeonGyu-Kim · Track parallel assignments · 追蹤平行任務
+# YeonGyu-Kim — Track parallel assignments · 追蹤平行任務
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [YeonGyu-Kim](README.md) · [robin](../robin/README.md)
 
@@ -15,7 +15,7 @@ YeonGyu-Kim’s oh-my-openagent brings multiple agent roles into the same coding
 
 YeonGyu-Kim 的 oh-my-openagent 讓多個代理角色參與同一場開發，並用流程圖呈現任務相依關係。
 
-## Compared with robin · 與 robin 的作品比較
+## Compared with robin — 與 robin 的作品比較
 
 **revfactory/harness**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**YeonGyu-Kim · Track parallel assignments · 追蹤平行任務**
+**YeonGyu-Kim — Track parallel assignments · 追蹤平行任務**
 
 Sketch a feature with separate code and documentation tasks. Check whether review waits for the changes it is supposed to inspect.
 
 規劃一個分別修改程式與文件的功能，檢查審查工作是否等到對應變更完成才開始。
 
-**robin · Design an agent team · 設計代理團隊分工**
+**robin — Design an agent team · 設計代理團隊分工**
 
 Describe a small editorial desk. Trace one correction from writer to reviewer and check who has the final decision.
 

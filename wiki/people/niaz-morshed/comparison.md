@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Niaz Morshed · Measure a recorded transition · 量測錄影轉場
+# Niaz Morshed — Measure a recorded transition · 量測錄影轉場
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Niaz Morshed](README.md) · [Tejas Makwana](../tejas-makwana/README.md)
 
@@ -15,7 +15,7 @@ Niaz Morshed’s reanimate turns recorded motion into a table of start times, du
 
 Niaz Morshed 的 reanimate 從錄影整理出動態規格表，逐項記錄屬性的起始時間、持續時間及緩動曲線。
 
-## Compared with Tejas Makwana · 與 Tejas Makwana 的作品比較
+## Compared with Tejas Makwana — 與 Tejas Makwana 的作品比較
 
 **Tejashmakwana/motionmaxxing**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Niaz Morshed · Measure a recorded transition · 量測錄影轉場**
+**Niaz Morshed — Measure a recorded transition · 量測錄影轉場**
 
 Record your own accordion menu opening. Compare the first and final frames of the rebuilt transition with the recording at the same viewport size.
 
 錄下自製摺疊選單展開的過程，在相同視窗尺寸下比對重建轉場與原始錄影的首尾影格。
 
-**Tejas Makwana · Tune motion easing · 微調動畫緩動曲線**
+**Tejas Makwana — Tune motion easing · 微調動畫緩動曲線**
 
 Apply two curves to the same logo entrance. Compare the midpoint positions and confirm that both versions finish on the required beat.
 

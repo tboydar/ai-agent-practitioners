@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Paweł Huryn · Map opportunities to experiments · 從機會推導實驗
+# Paweł Huryn — Map opportunities to experiments · 從機會推導實驗
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Paweł Huryn](README.md) · [Dean Peters](../dean-peters/README.md)
 
@@ -17,7 +17,7 @@ Paweł Huryn 在 PM Skills 收錄機會解決方案樹，將目標成果連到�
 
 **Tools & skills · 工具與技能**　PM Skills, /discover, opportunity-solution-tree
 
-## Compared with Dean Peters · 與 Dean Peters 的作品比較
+## Compared with Dean Peters — 與 Dean Peters 的作品比較
 
 **deanpeters/Product-Manager-Skills**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Paweł Huryn · Map opportunities to experiments · 從機會推導實驗**
+**Paweł Huryn — Map opportunities to experiments · 從機會推導實驗**
 
 Start with users abandoning their first project. Pick one proposed experiment and trace it back through the tree to a specific obstacle from an interview.
 
 從使用者放棄建立第一個專案的情境出發，挑一項建議實驗，沿著樹狀圖回查訪談中提到的具體障礙。
 
-**Dean Peters · Frame discovery interviews · 規劃需求探索訪談**
+**Dean Peters — Frame discovery interviews · 規劃需求探索訪談**
 
 Start with two conflicting feature requests. Verify that the interview guide asks what each customer is trying to achieve before asking them to rank features.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# cloudxdev · Coordinate development stages · 協調開發階段
+# cloudxdev — Coordinate development stages · 協調開發階段
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [cloudxdev](README.md) · [Affaan Mustafa](../affaan-mustafa/README.md)
 
@@ -15,7 +15,7 @@ cloudxdev combines specialist agents, mode commands and hooks so a project can s
 
 cloudxdev 整合專職代理、模式指令與掛鉤，讓專案能依開發階段切換協作方式。
 
-## Compared with Affaan Mustafa · 與 Affaan Mustafa 的作品比較
+## Compared with Affaan Mustafa — 與 Affaan Mustafa 的作品比較
 
 **affaan-m/ECC**
 
@@ -50,13 +50,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**cloudxdev · Coordinate development stages · 協調開發階段**
+**cloudxdev — Coordinate development stages · 協調開發階段**
 
 Try one small form change. Check that the implementation and test notes refer to the same field and expected behavior.
 
 試改一個表單欄位，確認實作紀錄和測試筆記指向相同欄位與預期行為。
 
-**Affaan Mustafa · Connect rules to hooks · 把規則接上掛鉤**
+**Affaan Mustafa — Connect rules to hooks · 把規則接上掛鉤**
 
 Choose one formatting rule in a sample project. Identify the written instruction, the trigger and the review evidence for a changed file.
 

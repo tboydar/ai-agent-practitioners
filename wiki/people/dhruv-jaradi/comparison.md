@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Dhruv Jaradi · Animate SVG figures · 製作 SVG 人物動畫
+# Dhruv Jaradi — Animate SVG figures · 製作 SVG 人物動畫
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Dhruv Jaradi](README.md) · [Alex Greenshpun](../alex-greenshpun/README.md)
 
@@ -15,7 +15,7 @@ Dhruv Jaradi pairs a TypeScript library with an animation skill that draws movin
 
 Dhruv Jaradi 把 TypeScript 函式庫和動畫技能結合，直接用 SVG 畫出會移動的人物。
 
-## Compared with Alex Greenshpun · 與 Alex Greenshpun 的作品比較
+## Compared with Alex Greenshpun — 與 Alex Greenshpun 的作品比較
 
 **alexgreensh/anidoodle**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Dhruv Jaradi · Animate SVG figures · 製作 SVG 人物動畫**
+**Dhruv Jaradi — Animate SVG figures · 製作 SVG 人物動畫**
 
 Animate a walker at two display sizes. Look for crisp outlines and check the planted foot stays still during each step.
 
 用兩種尺寸播放走路動畫，檢查輪廓是否清晰、腳掌著地時是否滑動。
 
-**Alex Greenshpun · Animate coded brushstrokes · 用程式製作筆畫動畫**
+**Alex Greenshpun — Animate coded brushstrokes · 用程式製作筆畫動畫**
 
 Animate an original sketch of a growing plant at two resolutions. Compare the order of the strokes and the timing of the final leaf.
 

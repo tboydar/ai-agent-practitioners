@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Jindřich Šaršon · Document family history · 記錄家族史
+# Jindřich Šaršon — Document family history · 記錄家族史
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Jindřich Šaršon](README.md) · [Denis Shiryaev](../denis-shiryaev/README.md)
 
@@ -15,7 +15,7 @@ Jindřich Šaršon links family memories to digitized Czech registry entries and
 
 Jindřich Šaršon 把家族回憶與捷克數位化戶籍史料連起來，再透過地圖與祖先圖譜呈現家族史。
 
-## Compared with Denis Shiryaev · 與 Denis Shiryaev 的作品比較
+## Compared with Denis Shiryaev — 與 Denis Shiryaev 的作品比較
 
 **DenisSergeevitch/ex-ussr-kinship-research**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Jindřich Šaršon · Document family history · 記錄家族史**
+**Jindřich Šaršon — Document family history · 記錄家族史**
 
 Use a public historical entry. Verify the name and place on the chart against the transcription and the original image.
 
 挑選一筆公開歷史紀錄，將圖譜上的姓名與地名逐一對照轉錄文字和原圖。
 
-**Denis Shiryaev · Document uncertain family links · 記錄待證的親屬關係**
+**Denis Shiryaev — Document uncertain family links · 記錄待證的親屬關係**
 
 Compare two public historical entries with the same surname. Verify that each date has a reference and any proposed relationship is marked as tentative.
 

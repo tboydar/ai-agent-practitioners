@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Amin Boulegroun · Compare plain English styles · 比較淺白英文寫法
+# Amin Boulegroun — Compare plain English styles · 比較淺白英文寫法
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Amin Boulegroun](README.md) · [Dustin Yuchen Teng](../dustin-yuchen-teng/README.md)
 
@@ -15,7 +15,7 @@ Amin Boulegroun’s SimpleEnglish offers a plain-language default and an optiona
 
 Amin Boulegroun 的 SimpleEnglish 預設採用一般讀者能懂的英文，也能切換到依簡化技術英文規範撰寫的嚴格模式。
 
-## Compared with Dustin Yuchen Teng · 與 Dustin Yuchen Teng 的作品比較
+## Compared with Dustin Yuchen Teng — 與 Dustin Yuchen Teng 的作品比較
 
 **danyuchn/asd-ste100-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Amin Boulegroun · Compare plain English styles · 比較淺白英文寫法**
+**Amin Boulegroun — Compare plain English styles · 比較淺白英文寫法**
 
 Rewrite the same account setup paragraph in both modes. Ask a new reader to identify the first action and verify that neither version drops the prerequisite.
 
 用兩種模式改寫同一段帳號設定說明，請初次閱讀的人指出第一步，並檢查兩版是否都保留先決條件。
 
-**Dustin Yuchen Teng · Simplify procedural English · 簡化英文操作步驟**
+**Dustin Yuchen Teng — Simplify procedural English · 簡化英文操作步驟**
 
 Rewrite a paragraph about exporting a report. Ask a colleague to follow it and confirm each step names one action and makes clear who performs it.
 

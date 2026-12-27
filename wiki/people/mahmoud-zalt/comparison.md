@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Mahmoud Zalt · Assemble PHP services · 組合 PHP 開發服務
+# Mahmoud Zalt — Assemble PHP services · 組合 PHP 開發服務
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Mahmoud Zalt](README.md) · [Jeff Dickey](../jeff-dickey/README.md)
 
@@ -15,7 +15,7 @@ Mahmoud Zalt and the Laradock contributors package PHP development environments 
 
 Mahmoud Zalt 與 Laradock 貢獻者用 Docker 服務組成 PHP 開發環境，讓開發者看清楚應用程式與周邊服務的關係。
 
-## Compared with Jeff Dickey · 與 Jeff Dickey 的作品比較
+## Compared with Jeff Dickey — 與 Jeff Dickey 的作品比較
 
 **jdx/mise**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Mahmoud Zalt · Assemble PHP services · 組合 PHP 開發服務**
+**Mahmoud Zalt — Assemble PHP services · 組合 PHP 開發服務**
 
 Read a sample Laravel setup. List the services needed to load the first page and separate optional development tools.
 
 閱讀範例 Laravel 設定，列出載入首頁必需的服務，另列選用的開發工具。
 
-**Jeff Dickey · Pin development tools · 固定開發工具版本**
+**Jeff Dickey — Pin development tools · 固定開發工具版本**
 
 Compare two clean checkouts of a sample project. Record the selected runtime version and the exact task name used for the build.
 

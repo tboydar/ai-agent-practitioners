@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Raphaël Aubry · Time motion to music · 動作對齊節拍
+# Raphaël Aubry — Time motion to music · 動作對齊節拍
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Raphaël Aubry](README.md) · [Haider Ali Khan](../haider-ali-khan/README.md)
 
@@ -15,7 +15,7 @@ Raphaël Aubry’s animation workflow draws HTML frames at precise times, then b
 
 Raphaël Aubry 的動畫流程在指定時間繪製 HTML 影格，再混合影格，讓剪接點對齊量測到的音樂節拍。
 
-## Compared with Haider Ali Khan · 與 Haider Ali Khan 的作品比較
+## Compared with Haider Ali Khan — 與 Haider Ali Khan 的作品比較
 
 **haidrrrry/claude-remotion-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Raphaël Aubry · Time motion to music · 動作對齊節拍**
+**Raphaël Aubry — Time motion to music · 動作對齊節拍**
 
 Animate a four-beat title sequence. Step through the export and check the largest motion lands on the intended beat.
 
 試做四拍的片頭動畫，逐格查看匯出成果，確認幅度最大的動作落在指定拍點。
 
-**Haider Ali Khan · Animate a Remotion title · 製作動態片頭**
+**Haider Ali Khan — Animate a Remotion title · 製作動態片頭**
 
 Animate a three-word title over a voice track. Step through the frames and confirm each word settles before the next scene begins.
 

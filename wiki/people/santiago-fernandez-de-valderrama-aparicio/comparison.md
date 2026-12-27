@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Santiago Fernández de Valderrama Aparicio · Weigh job requirements · 衡量職缺條件
+# Santiago Fernández de Valderrama Aparicio — Weigh job requirements · 衡量職缺條件
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Santiago Fernández de Valderrama Aparicio](README.md) · [Hisn0w](../hisn0w/README.md)
 
@@ -23,7 +23,7 @@ Santiago Fernández de Valderrama Aparicio used career-ops to filter job listing
 
 Santiago Fernández de Valderrama Aparicio 求職時用 career-ops 篩選職缺，後來獲聘為應用 AI 團隊主管。
 
-## Compared with Hisn0w · 與 Hisn0w 的作品比較
+## Compared with Hisn0w — 與 Hisn0w 的作品比較
 
 **Hisn00w/ASu-skills**
 
@@ -50,13 +50,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Santiago Fernández de Valderrama Aparicio · Weigh job requirements · 衡量職缺條件**
+**Santiago Fernández de Valderrama Aparicio — Weigh job requirements · 衡量職缺條件**
 
 Compare a redacted résumé with a listing that separates required and preferred skills. Check that the report flags missing evidence for a requirement even when every preference matches.
 
 用去識別化的履歷比對列有必備與加分條件的職缺。即使全部加分項都符合，報告仍應標出缺乏佐證的必備條件。
 
-**Hisn0w · Track interview follow-ups · 追蹤面試後續事項**
+**Hisn0w — Track interview follow-ups · 追蹤面試後續事項**
 
 Use notes from two mock interviews for different roles. Confirm each follow-up stays attached to the right application and references a project you actually completed.
 

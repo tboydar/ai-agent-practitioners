@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Hisn0w · Track interview follow-ups · 追蹤面試後續事項
+# Hisn0w — Track interview follow-ups · 追蹤面試後續事項
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Hisn0w](README.md) · [Santiago Fernández de Valderrama Aparicio](../santiago-fernandez-de-valderrama-aparicio/README.md)
 
@@ -15,7 +15,7 @@ Hisn0w’s ASu-skills provides separate starting points for reviewing project ev
 
 Hisn0w 的 ASu-skills 將專案佐證整理、面試準備與校園徵才進度追蹤設計成能各自使用的流程。
 
-## Compared with Santiago Fernández de Valderrama Aparicio · 與 Santiago Fernández de Valderrama Aparicio 的作品比較
+## Compared with Santiago Fernández de Valderrama Aparicio — 與 Santiago Fernández de Valderrama Aparicio 的作品比較
 
 **career-ops-hq/career-ops**
 
@@ -50,13 +50,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Hisn0w · Track interview follow-ups · 追蹤面試後續事項**
+**Hisn0w — Track interview follow-ups · 追蹤面試後續事項**
 
 Use notes from two mock interviews for different roles. Confirm each follow-up stays attached to the right application and references a project you actually completed.
 
 提供兩個不同職缺的模擬面試筆記，確認後續事項歸到正確的求職紀錄，並引用自己確實完成的專案。
 
-**Santiago Fernández de Valderrama Aparicio · Weigh job requirements · 衡量職缺條件**
+**Santiago Fernández de Valderrama Aparicio — Weigh job requirements · 衡量職缺條件**
 
 Compare a redacted résumé with a listing that separates required and preferred skills. Check that the report flags missing evidence for a requirement even when every preference matches.
 

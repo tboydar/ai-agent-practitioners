@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Mohit Aggarwal · Brief product stakeholders · 彙報產品進度
+# Mohit Aggarwal — Brief product stakeholders · 彙報產品進度
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Mohit Aggarwal](README.md) · [空格的键盘](../空格的键盘/README.md)
 
@@ -15,7 +15,7 @@ Mohit Aggarwal connects interview analysis, product requirements and stakeholder
 
 Mohit Aggarwal 用三個互補的技能串起訪談分析、產品需求文件與利害關係人進度報告。
 
-## Compared with 空格的键盘 · 與 空格的键盘 的作品比較
+## Compared with 空格的键盘 — 與 空格的键盘 的作品比較
 
 **SpaceZephyr/pm-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Mohit Aggarwal · Brief product stakeholders · 彙報產品進度**
+**Mohit Aggarwal — Brief product stakeholders · 彙報產品進度**
 
 Use five interviews with two refund complaints. Verify that the requirements and update both report two cases and propose the same next step.
 
 提供五份訪談，其中兩人抱怨退款流程。確認需求文件和進度報告都記為兩件，並提出一致的下一步。
 
-**空格的键盘 · Question feature demand · 檢視功能需求**
+**空格的键盘 — Question feature demand · 檢視功能需求**
 
 Bring a feature request backed by one interview. Check which assumptions the review flags and what evidence the team should seek next.
 

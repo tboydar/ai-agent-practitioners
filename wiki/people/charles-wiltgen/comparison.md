@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Charles Wiltgen · Compare performance traces · 比對效能追蹤資料
+# Charles Wiltgen — Compare performance traces · 比對效能追蹤資料
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Charles Wiltgen](README.md) · [Derek Pearson](../derek-pearson/README.md)
 
@@ -15,7 +15,7 @@ Charles Wiltgen’s Axiom includes xcprof for recording and analyzing Apple plat
 
 Charles Wiltgen 的 Axiom 收錄 xcprof，能在開發流程中記錄與分析 Apple 平台的效能追蹤資料。
 
-## Compared with Derek Pearson · 與 Derek Pearson 的作品比較
+## Compared with Derek Pearson — 與 Derek Pearson 的作品比較
 
 **dpearson2699/swift-ios-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Charles Wiltgen · Compare performance traces · 比對效能追蹤資料**
+**Charles Wiltgen — Compare performance traces · 比對效能追蹤資料**
 
 Record the same long-list scroll before and after a fix. Compare the busiest functions and CPU time over equal intervals.
 
 修正前後各錄一次相同的長清單捲動操作，在等長區間內比對最忙碌的函式與 CPU 使用時間。
 
-**Derek Pearson · Test iOS data storage · 保存 iOS 資料**
+**Derek Pearson — Test iOS data storage · 保存 iOS 資料**
 
 Build a sample reading list with SwiftData. Add two books, close the app and verify that both remain after reopening.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Cheng-I Wu · Check citation support · 核對引文佐證
+# Cheng-I Wu — Check citation support · 核對引文佐證
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Cheng-I Wu](README.md) · [Xudong Cai](../xudong-cai/README.md)
 
@@ -23,7 +23,7 @@ While writing about AI in higher education, Cheng-I Wu found that four rounds of
 
 Cheng-I Wu 用這套技能撰寫高等教育與 AI 的文章時，發現代理辯論了四輪，質疑的都是論點，始終沒有檢視最初的假設。
 
-## Compared with Xudong Cai · 與 Xudong Cai 的作品比較
+## Compared with Xudong Cai — 與 Xudong Cai 的作品比較
 
 **Master-cai/Research-Paper-Writing-Skills**
 
@@ -50,13 +50,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Cheng-I Wu · Check citation support · 核對引文佐證**
+**Cheng-I Wu — Check citation support · 核對引文佐證**
 
 Provide two claims that cite the same paper but only one supported passage. Verify that the review identifies the unsupported claim and points to the relevant text.
 
 讓兩項主張引用同一篇論文，但提供的段落只支持其中一項。檢查審閱結果能否指出缺乏佐證的主張並定位原文。
 
-**Xudong Cai · Align claims with experiments · 核對主張與實驗結果**
+**Xudong Cai — Align claims with experiments · 核對主張與實驗結果**
 
 Provide an abstract that generalizes a result from one dataset. Check that the revision limits the claim to the tested data and cites the right experiment.
 

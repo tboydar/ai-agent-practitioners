@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# exploraX · Direct a continuous camera move · 規劃連續運鏡
+# exploraX — Direct a continuous camera move · 規劃連續運鏡
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [exploraX](README.md) · [Haider Ali Khan](../haider-ali-khan/README.md)
 
@@ -15,7 +15,7 @@ exploraX builds narrated films around a continuous camera move, tying visual ann
 
 exploraX 以連續運鏡串起旁白短片，讓圖像標記配合語音出現，並保留歷史照片的授權資料。
 
-## Compared with Haider Ali Khan · 與 Haider Ali Khan 的作品比較
+## Compared with Haider Ali Khan — 與 Haider Ali Khan 的作品比較
 
 **haidrrrry/claude-remotion-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**exploraX · Direct a continuous camera move · 規劃連續運鏡**
+**exploraX — Direct a continuous camera move · 規劃連續運鏡**
 
 Make a short history of a public square with public-domain images. Confirm each date appears as it is spoken and each photo has a source record.
 
 用公眾領域照片製作廣場簡史，核對各年代是否在旁白提到時出現，每張照片也都有來源紀錄。
 
-**Haider Ali Khan · Animate a Remotion title · 製作動態片頭**
+**Haider Ali Khan — Animate a Remotion title · 製作動態片頭**
 
 Animate a three-word title over a voice track. Step through the frames and confirm each word settles before the next scene begins.
 

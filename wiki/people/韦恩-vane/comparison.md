@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# 韦恩 Vane · Create a reaction sticker set · 製作反應貼圖組
+# 韦恩 Vane — Create a reaction sticker set · 製作反應貼圖組
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [韦恩 Vane](README.md) · [LeiLiu](../leiliu/README.md)
 
@@ -15,7 +15,7 @@
 
 韦恩 Vane 為每項圖像技能附上成果示例與專屬指南，其中包含用已獲授權的肖像製作動態貼圖的流程。
 
-## Compared with LeiLiu · 與 LeiLiu 的作品比較
+## Compared with LeiLiu — 與 LeiLiu 的作品比較
 
 **threerocks/hand-drawn-styles**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**韦恩 Vane · Create a reaction sticker set · 製作反應貼圖組**
+**韦恩 Vane — Create a reaction sticker set · 製作反應貼圖組**
 
 Use a self-drawn mascot to make three reaction stickers. Verify that each expression is distinct while the character’s proportions remain consistent.
 
 用自己畫的吉祥物製作三張反應貼圖，確認表情各有區別，角色比例也保持一致。
 
-**LeiLiu · Specify illustration styles · 指定手繪風格**
+**LeiLiu — Specify illustration styles · 指定手繪風格**
 
 Describe one park map in crayon and ink styles. Check that the prompt changes the medium and preserves the same landmarks and aspect ratio.
 

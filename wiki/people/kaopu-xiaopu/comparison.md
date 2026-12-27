@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# KAOPU-XiaoPu · Approve web specifications · 確認網頁規格
+# KAOPU-XiaoPu — Approve web specifications · 確認網頁規格
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [KAOPU-XiaoPu](README.md) · [Jack Roberts](../jack-roberts/README.md)
 
@@ -15,7 +15,7 @@ KAOPU-XiaoPu turns requirements and visual references into an editable DESIGN.md
 
 KAOPU-XiaoPu 先把需求和視覺參考整理成可編輯的 DESIGN.md，再依文件產生網站。
 
-## Compared with Jack Roberts · 與 Jack Roberts 的作品比較
+## Compared with Jack Roberts — 與 Jack Roberts 的作品比較
 
 **ItsssssJack/power-design**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**KAOPU-XiaoPu · Approve web specifications · 確認網頁規格**
+**KAOPU-XiaoPu — Approve web specifications · 確認網頁規格**
 
 Change the heading scale in the specification before generating two pages. Check that both adopt the revised scale on mobile.
 
 產生兩個頁面前，先修改規格中的標題尺寸，核對兩頁的手機版是否都採用新尺寸。
 
-**Jack Roberts · Coordinate slides and sites · 統整簡報與網站**
+**Jack Roberts — Coordinate slides and sites · 統整簡報與網站**
 
 Create a title slide and mobile homepage for one brand. Check that the visual identity matches and the headline fits both screens.
 
@@ -56,7 +56,9 @@ Create a title slide and mobile homepage for one brand. Check that the visual id
 
 ### Sources and credits · 來源與署名
 
-- **KAOPU-XiaoPu** · [xiaopu-ai/web-design](https://github.com/xiaopu-ai/web-design/blob/22a4f482cc4caa2394391c0c31ff0aefd1908774/README.md) · [KAOPU-XiaoPu](https://github.com/KAOPU-XiaoPu)
+- **KAOPU-XiaoPu** · [xiaopu-ai/web-design](https://github.com/xiaopu-ai/web-design/blob/22a4f482cc4caa2394391c0c31ff0aefd1908774/README.md)<br>
+  The pinned README and LICENSE credit KAOPU-XiaoPu. The repository is now hosted under the xiaopu-ai organization; the byline account no longer resolves, so no personal profile link is inferred.<br>
+  固定版本的 README 與 LICENSE 署名 KAOPU-XiaoPu。專案目前由 xiaopu-ai 組織託管；原署名帳號已無法存取，因此保留署名，不推測個人檔案連結。
 - **Jack Roberts** · [ItsssssJack/power-design](https://github.com/ItsssssJack/power-design/blob/f0c4143a38787aa33975b0e1811ccdf27d3014a1/README.md)
 
 [Editorial exercises · 編輯設計的練習](../../topics/attribution.md) · [Next · 延伸閱讀　Jack Roberts × Iven Xu](../jack-roberts/comparison.md)

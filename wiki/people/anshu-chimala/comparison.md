@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Anshu Chimala · Iterate against a target image · 依目標圖反覆調整
+# Anshu Chimala — Iterate against a target image · 依目標圖反覆調整
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Anshu Chimala](README.md) · [Niaz Morshed](../niaz-morshed/README.md)
 
@@ -15,7 +15,7 @@ Anshu Chimala’s dream-loop gives one agent a target image and asks a separate 
 
 Anshu Chimala 的 dream-loop 先提供目標畫面，再由另一個代理逐輪比對修改後的實際介面與目標圖。
 
-## Compared with Niaz Morshed · 與 Niaz Morshed 的作品比較
+## Compared with Niaz Morshed — 與 Niaz Morshed 的作品比較
 
 **NiazMorshed2007/reanimate**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Anshu Chimala · Iterate against a target image · 依目標圖反覆調整**
+**Anshu Chimala — Iterate against a target image · 依目標圖反覆調整**
 
 Set a target for a weather widget. Compare the first and last screenshots and verify that the critic’s original spacing concern is resolved.
 
 替天氣小工具設定目標圖，比較首輪和末輪截圖，核對最初提出的間距問題是否已解決。
 
-**Niaz Morshed · Measure a recorded transition · 量測錄影轉場**
+**Niaz Morshed — Measure a recorded transition · 量測錄影轉場**
 
 Record your own accordion menu opening. Compare the first and final frames of the rebuilt transition with the recording at the same viewport size.
 

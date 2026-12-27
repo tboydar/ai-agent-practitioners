@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# hyhmrright · Find test gaps · 盤點測試缺口
+# hyhmrright — Find test gaps · 盤點測試缺口
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [hyhmrright](README.md) · [Maciej Ciemborowicz](../maciej-ciemborowicz/README.md)
 
@@ -15,7 +15,7 @@ hyhmrright’s brooks-lint separates architecture, test quality and debt reviews
 
 hyhmrright 的 brooks-lint 把架構、測試品質與技術債分開審查，讓每份報告聚焦在一個工程問題。
 
-## Compared with Maciej Ciemborowicz · 與 Maciej Ciemborowicz 的作品比較
+## Compared with Maciej Ciemborowicz — 與 Maciej Ciemborowicz 的作品比較
 
 **ciembor/agent-rules-books**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**hyhmrright · Find test gaps · 盤點測試缺口**
+**hyhmrright — Find test gaps · 盤點測試缺口**
 
 Review a discount function with no test at the cutoff. Check the report names the missing boundary case and where it belongs.
 
 審查一個未測試折扣門檻的函式，確認報告指出遺漏的邊界案例和應補測試的位置。
 
-**Maciej Ciemborowicz · Apply book-based refactoring rules · 套用書中的重構原則**
+**Maciej Ciemborowicz — Apply book-based refactoring rules · 套用書中的重構原則**
 
 Review a billing function that mixes calculations and storage. Check that the proposed separation leaves the existing billing examples unchanged.
 

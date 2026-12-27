@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Maciej Ciemborowicz · Apply book-based refactoring rules · 套用書中的重構原則
+# Maciej Ciemborowicz — Apply book-based refactoring rules · 套用書中的重構原則
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Maciej Ciemborowicz](README.md) · [Thomas Ricouard](../thomas-ricouard/README.md)
 
@@ -15,7 +15,7 @@ Maciej Ciemborowicz distills software design books into project rules for agents
 
 Maciej Ciemborowicz 將軟體設計書籍中的架構、領域邊界及舊程式維護原則整理成代理可參照的專案規則。
 
-## Compared with Thomas Ricouard · 與 Thomas Ricouard 的作品比較
+## Compared with Thomas Ricouard — 與 Thomas Ricouard 的作品比較
 
 **Dimillian/Skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Maciej Ciemborowicz · Apply book-based refactoring rules · 套用書中的重構原則**
+**Maciej Ciemborowicz — Apply book-based refactoring rules · 套用書中的重構原則**
 
 Review a billing function that mixes calculations and storage. Check that the proposed separation leaves the existing billing examples unchanged.
 
 審查混合計算與儲存邏輯的計費函式，確認拆分後原有的計費範例仍得出相同結果。
 
-**Thomas Ricouard · Sequence a shared refactor · 安排共用模組重構**
+**Thomas Ricouard — Sequence a shared refactor · 安排共用模組重構**
 
 Plan a shared store refactor for two SwiftUI screens. Check that the store contract is settled before either screen depends on it.
 

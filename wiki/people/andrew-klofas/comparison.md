@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Andrew Klofas · Check KiCad fabrication drawings · 核對電路板製作圖
+# Andrew Klofas — Check KiCad fabrication drawings · 核對電路板製作圖
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Andrew Klofas](README.md) · [mikas](../mikas/README.md)
 
@@ -15,7 +15,7 @@ Andrew Klofas’s KiCad review toolkit brings schematics, board layouts and expo
 
 Andrew Klofas 的 KiCad 審查工具將電路圖、電路板布局和匯出的 Gerber 檔一起納入製作前檢查。
 
-## Compared with mikas · 與 mikas 的作品比較
+## Compared with mikas — 與 mikas 的作品比較
 
 **zhoushoujianwork/easyeda-agent**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Andrew Klofas · Check KiCad fabrication drawings · 核對電路板製作圖**
+**Andrew Klofas — Check KiCad fabrication drawings · 核對電路板製作圖**
 
 Compare a sample desk clock board with its exported drawings. Verify that the mounting holes and outline agree across both versions.
 
 比對桌鐘範例電路板和匯出的圖面，確認兩版的固定孔位置及外框相符。
 
-**mikas · Check board edits · 核對電路板修改**
+**mikas — Check board edits · 核對電路板修改**
 
 Move a silkscreen label on a sample board. Confirm that the label clears nearby text and all connections remain unchanged.
 

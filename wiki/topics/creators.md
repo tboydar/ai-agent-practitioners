@@ -170,7 +170,7 @@ Choose a name to read a portrait, a comparison of two projects and a pair of pra
 | [Gaurav Gosain](../people/gaurav-gosain/comparison.md) | Arrange terminal panes · 排列終端機窗格 | Nathan Brake | Resume parallel agent work · 接續平行代理任務 |
 | [geekcatx](../people/geekcatx/comparison.md) | Animate a Chinese story · 製作中文故事動畫 | Alex Greenshpun | Animate coded brushstrokes · 用程式製作筆畫動畫 |
 | [geekjourney](../people/geekjourney/comparison.md) | Preview a WeChat draft · 預覽微信文章草稿 | Jim Liu | Plan illustrations by passage · 依段落規劃插圖 |
-| [Gimi（米未可）](../people/gimi-米未可/comparison.md) | Show a contrast · 畫出兩種情況的差別 | Jim Liu | Plan illustrations by passage · 依段落規劃插圖 |
+| [Gimi (米未可)](../people/gimi-米未可/comparison.md) | Show a contrast · 畫出兩種情況的差別 | Jim Liu | Plan illustrations by passage · 依段落規劃插圖 |
 | [Gordon Mickel](../people/gordon-mickel/comparison.md) | Verify a ticket’s fix · 驗證工單的修正結果 | Ran Aroussi | Coordinate through issues · 透過議題分工 |
 | [Gu Wenchao](../people/gu-wenchao/comparison.md) | Classify research citations · 分類研究引文 | Dongli He | Record documented host coverage · 登錄文件所列環境 |
 | [Gökay Aydoğan](../people/gokay-aydogan/comparison.md) | Test a GLSL scene · 測試 GLSL 場景 | Dan Greenheck | Build WebGPU materials · 製作 WebGPU 材質 |
@@ -220,7 +220,7 @@ Choose a name to read a portrait, a comparison of two projects and a pair of pra
 | [Jesse Vincent](../people/jesse-vincent/comparison.md) | Plan testable changes · 規劃可驗證的修改 | Matt Pocock | Clarify ambiguous requirements · 釐清需求歧義 |
 | [Jiamu](../people/jiamu/comparison.md) | Preserve pasted article layouts · 保留貼文排版 | geekjourney | Preview a WeChat draft · 預覽微信文章草稿 |
 | [Jiayuan Zhang](../people/jiayuan-zhang/comparison.md) | Keep changes focused · 限定修改範圍 | Dietrich Gebert | Reuse existing components · 優先沿用元件 |
-| [Jim Liu](../people/jim-liu/comparison.md) | Plan illustrations by passage · 依段落規劃插圖 | Gimi（米未可） | Show a contrast · 畫出兩種情況的差別 |
+| [Jim Liu](../people/jim-liu/comparison.md) | Plan illustrations by passage · 依段落規劃插圖 | Gimi (米未可) | Show a contrast · 畫出兩種情況的差別 |
 | [Jindřich Šaršon](../people/jindrich-sarson/comparison.md) | Document family history · 記錄家族史 | Denis Shiryaev | Document uncertain family links · 記錄待證的親屬關係 |
 | [jnMetaCode](../people/jnmetacode/comparison.md) | Choose a localized role · 選擇中文專業角色 | Sio Tou Lai | Assign a development specialist · 指派開發專家 |
 | [Joan León](../people/joan-leon/comparison.md) | Measure page rendering · 量測頁面繪製速度 | Petr Baudis | Inspect a live tab · 檢視現有分頁 |

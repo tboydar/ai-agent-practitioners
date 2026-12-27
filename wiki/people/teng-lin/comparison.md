@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Teng Lin · Organize NotebookLM sources · 整理 NotebookLM 來源
+# Teng Lin — Organize NotebookLM sources · 整理 NotebookLM 來源
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Teng Lin](README.md) · [FengZhenfei](../fengzhenfei/README.md)
 
@@ -15,7 +15,7 @@ Teng Lin’s notebooklm-py gives NotebookLM users an unofficial Python interface
 
 Teng Lin 的 notebooklm-py 提供非官方 Python 介面、命令列與代理技能，讓 NotebookLM 使用者能用不同方式表達重複任務。
 
-## Compared with FengZhenfei · 與 FengZhenfei 的作品比較
+## Compared with FengZhenfei — 與 FengZhenfei 的作品比較
 
 **FengZhenfei/carrel**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Teng Lin · Organize NotebookLM sources · 整理 NotebookLM 來源**
+**Teng Lin — Organize NotebookLM sources · 整理 NotebookLM 來源**
 
 Use a notebook with three public references. Compare its source list with a local checklist and identify a missing edition.
 
 用收錄三份公開資料的筆記本試做，將來源清單與本機核對表比對，找出缺少的版本。
 
-**FengZhenfei · Retrieve local evidence · 從本機查找佐證**
+**FengZhenfei — Retrieve local evidence · 從本機查找佐證**
 
 Index two versions of a handbook. Ask for a changed policy and verify that the cited passage comes from the requested edition.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# WoJi · Route project instructions · 依任務選取專案指引
+# WoJi — Route project instructions · 依任務選取專案指引
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [WoJi](README.md) · [Yusuf Karaaslan](../yusuf-karaaslan/README.md)
 
@@ -15,7 +15,7 @@ WoJi organizes scattered repository instructions into a project skill. Routing c
 
 WoJi 把散落在專案裡的指引整理成技能，讓不同任務能找到對應的業務規則與完成條件。
 
-## Compared with Yusuf Karaaslan · 與 Yusuf Karaaslan 的作品比較
+## Compared with Yusuf Karaaslan — 與 Yusuf Karaaslan 的作品比較
 
 **yusufkaraaslan/Skill_Seekers**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**WoJi · Route project instructions · 依任務選取專案指引**
+**WoJi — Route project instructions · 依任務選取專案指引**
 
 Separate billing and layout rules. Give the agent a spacing change and check which guidance it loads and why.
 
 將計費與排版規則分開，交辦一次間距調整，檢查代理讀取了哪些指引及其理由。
 
-**Yusuf Karaaslan · Convert documentation to skills · 把文件整理成技能**
+**Yusuf Karaaslan — Convert documentation to skills · 把文件整理成技能**
 
 Use a short manual with two versions of one option. Verify that the generated skill associates the option with the intended version.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Moyu Xiaoli · Compare newsletter themes · 比較文章主題樣式
+# Moyu Xiaoli — Compare newsletter themes · 比較文章主題樣式
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Moyu Xiaoli](README.md) · [Jim Liu](../jim-liu/README.md)
 
@@ -15,7 +15,7 @@ Moyu Xiaoli co-developed a WeChat publishing skill that pairs article themes wit
 
 Moyu Xiaoli 共同設計的微信發布技能將文章主題樣式、自動章節編號與關鍵字標示整合在一起。
 
-## Compared with Jim Liu · 與 Jim Liu 的作品比較
+## Compared with Jim Liu — 與 Jim Liu 的作品比較
 
 **JimLiu/baoyu-skills**
 
@@ -50,13 +50,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Moyu Xiaoli · Compare newsletter themes · 比較文章主題樣式**
+**Moyu Xiaoli — Compare newsletter themes · 比較文章主題樣式**
 
 Format a three-section newsletter in two themes. Check that switching themes keeps the sections in order and highlights the same terms.
 
 將三節電子報套用兩種主題，確認切換後的章節順序和醒目標示的詞彙一致。
 
-**Jim Liu · Plan illustrations by passage · 依段落規劃插圖**
+**Jim Liu — Plan illustrations by passage · 依段落規劃插圖**
 
 Give it an article with one process and one comparison. Verify that each illustration clarifies the surrounding paragraph while both use the same palette.
 
@@ -70,4 +70,4 @@ Give it an article with one process and one comparison. Verify that each illustr
   The marketplace metadata names Jim Liu (Baoyu) as owner and describes the skills as his shared workflows.<br>
   外掛市集資訊將 Jim Liu（寶玉）列為擁有者，並說明這是他分享的工作流程。
 
-[Editorial exercises · 編輯設計的練習](../../topics/attribution.md) · [Next · 延伸閱讀　Jim Liu × Gimi（米未可）](../jim-liu/comparison.md)
+[Editorial exercises · 編輯設計的練習](../../topics/attribution.md) · [Next · 延伸閱讀　Jim Liu × Gimi (米未可)](../jim-liu/comparison.md)

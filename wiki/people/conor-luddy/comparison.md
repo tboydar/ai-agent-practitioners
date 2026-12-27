@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Conor Luddy · Test simulator controls · 測試模擬器操作
+# Conor Luddy — Test simulator controls · 測試模擬器操作
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Conor Luddy](README.md) · [Cameron Cooke](../cameron-cooke/README.md)
 
@@ -15,7 +15,7 @@ Conor Luddy’s simulator toolkit locates iOS controls by accessibility informat
 
 Conor Luddy 的模擬器工具透過輔助使用資訊辨識 iOS 控制項，即使版面改變也能找到同一個按鈕。
 
-## Compared with Cameron Cooke · 與 Cameron Cooke 的作品比較
+## Compared with Cameron Cooke — 與 Cameron Cooke 的作品比較
 
 **getsentry/MobileBuildMCP**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Conor Luddy · Test simulator controls · 測試模擬器操作**
+**Conor Luddy — Test simulator controls · 測試模擬器操作**
 
 Repeat a save action at two text sizes. Verify the intended button receives the tap and the edited value persists.
 
 用兩種字級重複儲存操作，確認點到正確的按鈕，而且修改的數值確實留存。
 
-**Cameron Cooke · Verify an Apple build · 核對 Apple 平台建置**
+**Cameron Cooke — Verify an Apple build · 核對 Apple 平台建置**
 
 Build a small sample with two targets. Verify that the report names the selected target and distinguishes build success from a passing test.
 

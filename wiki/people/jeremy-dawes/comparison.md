@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Jeremy Dawes · Trace a full-stack starter · 導讀全端起始專案
+# Jeremy Dawes — Trace a full-stack starter · 導讀全端起始專案
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Jeremy Dawes](README.md) · [Mostafa](../mostafa/README.md)
 
@@ -15,7 +15,7 @@ Jeremy Dawes’s skills include a recipe for connecting a Vite and React fronten
 
 Jeremy Dawes 的技能集收錄以 Vite、React 和 Cloudflare Workers 建立應用程式的流程，讀者能從起始專案理解瀏覽器與伺服器端的分工。
 
-## Compared with Mostafa · 與 Mostafa 的作品比較
+## Compared with Mostafa — 與 Mostafa 的作品比較
 
 **itsmostafa/aws-agent-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Jeremy Dawes · Trace a full-stack starter · 導讀全端起始專案**
+**Jeremy Dawes — Trace a full-stack starter · 導讀全端起始專案**
 
 Trace one request from a React view to a Worker and back to the displayed result.
 
 追蹤一筆請求從 React 畫面送到 Worker，再將回應顯示在畫面的過程。
 
-**Mostafa · Map AWS service roles · 釐清 AWS 服務分工**
+**Mostafa — Map AWS service roles · 釐清 AWS 服務分工**
 
 Review a fictional photo gallery. Match image storage and thumbnail processing to separate reference sections and list the handoff between them.
 

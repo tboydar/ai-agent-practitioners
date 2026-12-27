@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# ZhangHanDong · Explain Rust ownership errors · 解說 Rust 所有權
+# ZhangHanDong — Explain Rust ownership errors · 解說 Rust 所有權
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [ZhangHanDong](README.md) · [Morgan Linton](../morgan-linton/README.md)
 
@@ -15,7 +15,7 @@ ZhangHanDong’s Rust skill connects compiler errors to ownership decisions and 
 
 ZhangHanDong 的 Rust 技能從編譯器錯誤追查所有權決策，以及背後的架構限制。
 
-## Compared with Morgan Linton · 與 Morgan Linton 的作品比較
+## Compared with Morgan Linton — 與 Morgan Linton 的作品比較
 
 **morganlinton/BeautifulRust**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**ZhangHanDong · Explain Rust ownership errors · 解說 Rust 所有權**
+**ZhangHanDong — Explain Rust ownership errors · 解說 Rust 所有權**
 
 Use a small program that reads a value after moving it. Ask for a fix and verify that the explanation names the owner before and after the change.
 
 用一段在移動後又讀取同一個值的小程式測試，確認修正說明指出修改前後由誰持有該值。
 
-**Morgan Linton · Prioritize Rust review findings · 排序 Rust 審查意見**
+**Morgan Linton — Prioritize Rust review findings · 排序 Rust 審查意見**
 
 Review a small file parser with duplicated error handling. Check that each proposed change cites a rule and preserves the original error cases.
 

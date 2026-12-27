@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Alisa Qian · Direct a collage explainer · 製作拼貼解說片
+# Alisa Qian — Direct a collage explainer · 製作拼貼解說片
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Alisa Qian](README.md) · [Shikhar](../shikhar/README.md)
 
@@ -15,7 +15,7 @@ Alisa Qian’s vox-director combines paper collage keyframes with voice-over and
 
 Alisa Qian 的 vox-director 將紙雕拼貼關鍵影格與旁白、字幕搭配，最後用 FFmpeg 在本機合成影片。
 
-## Compared with Shikhar · 與 Shikhar 的作品比較
+## Compared with Shikhar — 與 Shikhar 的作品比較
 
 **xikhar/papercraft**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Alisa Qian · Direct a collage explainer · 製作拼貼解說片**
+**Alisa Qian — Direct a collage explainer · 製作拼貼解說片**
 
 Explain how a postcard travels across town. Watch the cut between sorting and delivery and check that the narration changes with the image.
 
 解說明信片在市區寄送的過程，檢查從分揀切換到投遞時，旁白是否也跟著畫面轉換。
 
-**Shikhar · Fold a paper scene · 摺成立體紙景**
+**Shikhar — Fold a paper scene · 摺成立體紙景**
 
 Build a tiny paper orchard. Watch the trees rise and confirm that each trunk stays attached to its fold as the page opens.
 

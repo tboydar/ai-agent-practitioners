@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Cathryn Lavery · Redraw a publication diagram · 重繪出版用圖表
+# Cathryn Lavery — Redraw a publication diagram · 重繪出版用圖表
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Cathryn Lavery](README.md) · [tt-a1i](../tt-a1i/README.md)
 
@@ -23,7 +23,7 @@ Cathryn Lavery used Diagram Design to redraw a seven-step flowchart for her blog
 
 Cathryn Lavery 用 Diagram Design 重繪部落格的一張七步驟流程圖，並刊出兩個版本讓讀者比較版面。
 
-## Compared with tt-a1i · 與 tt-a1i 的作品比較
+## Compared with tt-a1i — 與 tt-a1i 的作品比較
 
 **tt-a1i/archify**
 
@@ -52,13 +52,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Cathryn Lavery · Redraw a publication diagram · 重繪出版用圖表**
+**Cathryn Lavery — Redraw a publication diagram · 重繪出版用圖表**
 
 Import a flowchart with a long decision label and a retry loop. Check that the new diagram preserves the loop and keeps the label inside its box.
 
 匯入一張有長判斷條件與重試迴圈的流程圖，確認重繪後仍保留迴圈，標籤也完整落在框內。
 
-**tt-a1i · Explore a change path · 探索變更路徑**
+**tt-a1i — Explore a change path · 探索變更路徑**
 
 Diagram a change that routes email through a queue. Follow the new route and verify that the producer, queue and consumer appear in order.
 

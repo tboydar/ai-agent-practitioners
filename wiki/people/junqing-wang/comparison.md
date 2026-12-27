@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# JunQing Wang · Practice timed reasoning · 練習限時推理
+# JunQing Wang — Practice timed reasoning · 練習限時推理
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [JunQing Wang](README.md) · [agentenatalie](../agentenatalie/README.md)
 
@@ -15,7 +15,7 @@ JunQing Wang organizes public civil service exam lessons into question explanati
 
 JunQing Wang 把中國公務員考試的公開教材整理成單題講解、限時練習與時間分配策略。
 
-## Compared with agentenatalie · 與 agentenatalie 的作品比較
+## Compared with agentenatalie — 與 agentenatalie 的作品比較
 
 **agentenatalie/get-job.skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**JunQing Wang · Practice timed reasoning · 練習限時推理**
+**JunQing Wang — Practice timed reasoning · 練習限時推理**
 
 Try a data interpretation question twice. Compare the shortcut with a full calculation and record whether it saved time without changing the answer.
 
 同一道資料分析題做兩次，比較速算和完整計算，記錄答案是否一致、花費時間是否縮短。
 
-**agentenatalie · Rehearse interview rounds · 分輪練習面試**
+**agentenatalie — Rehearse interview rounds · 分輪練習面試**
 
 Use a career changer’s résumé and a sample job post. Check that each practice answer cites real experience and flags gaps for follow-up.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Sachin Sharma · Check third-party credits · 核對第三方署名
+# Sachin Sharma — Check third-party credits · 核對第三方署名
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Sachin Sharma](README.md) · [zhaoxuya520](../zhaoxuya520/README.md)
 
@@ -17,7 +17,7 @@ Sachin Sharma 的專案另附署名文件，區分原創、社群貢獻與納入
 
 **Tools & skills · 工具與技能**　Claude Code, Claude-BugHunter, credits.md
 
-## Compared with zhaoxuya520 · 與 zhaoxuya520 的作品比較
+## Compared with zhaoxuya520 — 與 zhaoxuya520 的作品比較
 
 **zhaoxuya520/reverse-skill**
 
@@ -46,13 +46,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Sachin Sharma · Check third-party credits · 核對第三方署名**
+**Sachin Sharma — Check third-party credits · 核對第三方署名**
 
 Prepare a source note for a borrowed item. Verify that its original credit remains visible alongside the collection’s own license.
 
 替一項引用作品撰寫來源註記，確認在列出技能集授權時，也保留原作品的署名。
 
-**zhaoxuya520 · Record software provenance · 記錄軟體出處**
+**zhaoxuya520 — Record software provenance · 記錄軟體出處**
 
 Draft an inventory record from the project’s public notices. Check that the named contributors and the license reference occupy separate fields.
 

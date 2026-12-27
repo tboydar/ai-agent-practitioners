@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# zhayujie · Plan around a preference · 依偏好規劃任務
+# zhayujie — Plan around a preference · 依偏好規劃任務
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [zhayujie](README.md) · [Teknium](../teknium/README.md)
 
@@ -15,7 +15,7 @@ zhayujie’s CowAgent combines planning, tools and longer-term memory in a perso
 
 zhayujie 的 CowAgent 將規劃、工具與長期記憶整合為個人助理。重複交辦任務時，使用者能確認先前的偏好是否仍適用。
 
-## Compared with Teknium · 與 Teknium 的作品比較
+## Compared with Teknium — 與 Teknium 的作品比較
 
 **NousResearch/hermes-agent**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**zhayujie · Plan around a preference · 依偏好規劃任務**
+**zhayujie — Plan around a preference · 依偏好規劃任務**
 
 Plan two fictional study weeks. Change the preferred study day for the second week and see whether the new plan honors the change.
 
 安排兩週虛構讀書計畫，第二週改變偏好的讀書日，查看新計畫有沒有採用變更。
 
-**Teknium · Refine a reusable routine · 修訂可重用的工作流程**
+**Teknium — Refine a reusable routine · 修訂可重用的工作流程**
 
 Repeat a weekly reading roundup with different articles. Inspect the saved procedure for stale headlines that belong only to the first week.
 

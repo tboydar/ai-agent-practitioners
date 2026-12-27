@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# kurbaitaev · Trim repeated takes · 剪掉重複口播
+# kurbaitaev — Trim repeated takes · 剪掉重複口播
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [kurbaitaev](README.md) · [Shogo Kajiyama](../shogo-kajiyama/README.md)
 
@@ -15,7 +15,7 @@ kurbaitaev’s Ghost Editor selects among repeated takes of a spoken line before
 
 kurbaitaev 的 Ghost Editor 先從同一句話的多次錄音中挑選片段，再替短片套用字幕與特效風格。
 
-## Compared with Shogo Kajiyama · 與 Shogo Kajiyama 的作品比較
+## Compared with Shogo Kajiyama — 與 Shogo Kajiyama 的作品比較
 
 **kajisho5/ffmpeg-skill**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**kurbaitaev · Trim repeated takes · 剪掉重複口播**
+**kurbaitaev — Trim repeated takes · 剪掉重複口播**
 
 Record three attempts at a sentence, with the final one complete. Watch the cut for repeated words and check captions against the chosen take.
 
 同一句話錄三次，最後一次才講完整。看片時檢查是否有重複字詞，並核對字幕與入選片段。
 
-**Shogo Kajiyama · Verify a local video cut · 檢查本機剪輯成品**
+**Shogo Kajiyama — Verify a local video cut · 檢查本機剪輯成品**
 
 Trim a ten-second sample to six seconds. Check the duration, first frame and audio at the cut.
 

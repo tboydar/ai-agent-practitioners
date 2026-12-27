@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# manki · Challenge the obvious idea · 跳脫直覺構想
+# manki — Challenge the obvious idea · 跳脫直覺構想
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [manki](README.md) · [Leon Lin](../leon-lin/README.md)
 
@@ -15,7 +15,7 @@ manki asks the agent to name its most predictable creative choice first, then fi
 
 manki 先請代理說出最容易想到的創意，再從需求中找出值得換個方向的理由。
 
-## Compared with Leon Lin · 與 Leon Lin 的作品比較
+## Compared with Leon Lin — 與 Leon Lin 的作品比較
 
 **Leonxlnx/taste-skill**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**manki · Challenge the obvious idea · 跳脫直覺構想**
+**manki — Challenge the obvious idea · 跳脫直覺構想**
 
 Try a poster for a silent concert. Check that the alternative concept reflects the silence and explains how it differs from the first idea.
 
 以無聲音樂會海報為題，檢查替代構想是否呼應無聲這個特色，並說明與初稿的差別。
 
-**Leon Lin · Direct a photography-led website · 規劃攝影主導的網站**
+**Leon Lin — Direct a photography-led website · 規劃攝影主導的網站**
 
 Give it three licensed studio photos for a portfolio. At phone width, confirm the main subject remains visible and the title stays readable.
 

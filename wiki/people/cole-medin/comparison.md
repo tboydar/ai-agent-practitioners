@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Cole Medin · Specify a knowledge assistant · 規劃知識助手
+# Cole Medin — Specify a knowledge assistant · 規劃知識助手
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Cole Medin](README.md) · [Huy Tieu](../huy-tieu/README.md)
 
@@ -15,7 +15,7 @@ Cole Medin starts with a questionnaire about tools and routines and turns the an
 
 Cole Medin 先用問卷盤點現有工具與日常習慣，再把答案整理成個人知識助手的需求文件。
 
-## Compared with Huy Tieu · 與 Huy Tieu 的作品比較
+## Compared with Huy Tieu — 與 Huy Tieu 的作品比較
 
 **huytieu/COG-second-brain**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Cole Medin · Specify a knowledge assistant · 規劃知識助手**
+**Cole Medin — Specify a knowledge assistant · 規劃知識助手**
 
 Describe a weekly reading review and specify a private notebook. Check the plan names both the review schedule and the data boundary.
 
 說明每週閱讀回顧流程，指定一本私人筆記，檢查規格是否列明回顧時間與資料存取範圍。
 
-**Huy Tieu · Review vault cleanup · 審核筆記整理結果**
+**Huy Tieu — Review vault cleanup · 審核筆記整理結果**
 
 Try it on a copy of a vault with two isolated notes. Undo one new backlink and check the other changes survive.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Manav Arya Singh · Inventory design tokens · 盤點網站設計變數
+# Manav Arya Singh — Inventory design tokens · 盤點網站設計變數
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Manav Arya Singh](README.md) · [sonnylazuardi](../sonnylazuardi/README.md)
 
@@ -15,7 +15,7 @@ Manav Arya Singh’s design-extract inventories a website’s design tokens. Cap
 
 Manav Arya Singh 的 design-extract 從網站盤點設計變數，讓團隊從反覆出現的數值著手整理設計系統。
 
-## Compared with sonnylazuardi · 與 sonnylazuardi 的作品比較
+## Compared with sonnylazuardi — 與 sonnylazuardi 的作品比較
 
 **grab/cursor-talk-to-figma-mcp**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Manav Arya Singh · Inventory design tokens · 盤點網站設計變數**
+**Manav Arya Singh — Inventory design tokens · 盤點網站設計變數**
 
 Inspect two buttons on your own site. Trace a shared radius and a differing fill color back to their visible components.
 
 選自家網站的兩顆按鈕，把相同的圓角和不同的填色對回畫面元件。
 
-**sonnylazuardi · Edit a Figma frame · 編輯 Figma 畫框**
+**sonnylazuardi — Edit a Figma frame · 編輯 Figma 畫框**
 
 Duplicate a sample frame and rename one label. Compare the two frames to verify that the edit left the neighboring components alone.
 

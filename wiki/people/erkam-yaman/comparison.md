@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Erkam Yaman · Verify a Rust port · 驗證 Rust 改寫結果
+# Erkam Yaman — Verify a Rust port · 驗證 Rust 改寫結果
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Erkam Yaman](README.md) · [EL4CTEO](../el4cteo/README.md)
 
@@ -15,7 +15,7 @@ Erkam Yaman’s Rust Anything treats the original application as a reference and
 
 Erkam Yaman 的 Rust Anything 以原應用程式為基準，比對 Rust 改寫版的輸出、錯誤與邊界情況。
 
-## Compared with EL4CTEO · 與 EL4CTEO 的作品比較
+## Compared with EL4CTEO — 與 EL4CTEO 的作品比較
 
 **EL4CTEO/fast-anything**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Erkam Yaman · Verify a Rust port · 驗證 Rust 改寫結果**
+**Erkam Yaman — Verify a Rust port · 驗證 Rust 改寫結果**
 
 Port a word-count utility and run both versions on an empty file, a multilingual file and a missing path. Compare the counts and exit codes.
 
 改寫一個字數統計工具，讓兩版分別讀取空檔、多語檔案與不存在的路徑，再比對字數和結束代碼。
 
-**EL4CTEO · Optimize one slow function · 加速單一耗時函式**
+**EL4CTEO — Optimize one slow function · 加速單一耗時函式**
 
 Try a slow CSV parser with synthetic data. Compare the returned rows for quoted and empty fields before measuring the change in processing time.
 

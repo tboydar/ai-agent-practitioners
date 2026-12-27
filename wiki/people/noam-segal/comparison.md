@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Noam Segal · Practice interview answers · 練習面試回答
+# Noam Segal — Practice interview answers · 練習面試回答
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Noam Segal](README.md) · [Hisn0w](../hisn0w/README.md)
 
@@ -15,7 +15,7 @@ Noam Segal’s interview coach scores answers across five dimensions and builds 
 
 Noam Segal 的面試教練會從五個面向評估回答，並將經驗整理成能反覆練習的故事庫。
 
-## Compared with Hisn0w · 與 Hisn0w 的作品比較
+## Compared with Hisn0w — 與 Hisn0w 的作品比較
 
 **Hisn00w/ASu-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Noam Segal · Practice interview answers · 練習面試回答**
+**Noam Segal — Practice interview answers · 練習面試回答**
 
 Answer a question about handling delays twice. Check whether the second version addresses the weakest dimension with a concrete action and result.
 
 練習兩次如何應對專案延期的面試題，檢查第二次回答有沒有用具體行動與結果補足最弱的一項。
 
-**Hisn0w · Track interview follow-ups · 追蹤面試後續事項**
+**Hisn0w — Track interview follow-ups · 追蹤面試後續事項**
 
 Use notes from two mock interviews for different roles. Confirm each follow-up stays attached to the right application and references a project you actually completed.
 

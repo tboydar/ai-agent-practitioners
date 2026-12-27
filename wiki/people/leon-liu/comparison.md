@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Leon Liu · Interpret a screenshot · 解讀介面截圖
+# Leon Liu — Interpret a screenshot · 解讀介面截圖
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Leon Liu](README.md) · [Petr Baudis](../petr-baudis/README.md)
 
@@ -15,7 +15,7 @@ Leon Liu’s ModLens connects a text-only assistant to a vision model so that a 
 
 Leon Liu 的 ModLens 讓純文字助理連上視覺模型，將貼入的圖片內容用於下一次回答。
 
-## Compared with Petr Baudis · 與 Petr Baudis 的作品比較
+## Compared with Petr Baudis — 與 Petr Baudis 的作品比較
 
 **pasky/chrome-cdp-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Leon Liu · Interpret a screenshot · 解讀介面截圖**
+**Leon Liu — Interpret a screenshot · 解讀介面截圖**
 
 Provide a synthetic screenshot with two buttons and a disabled checkbox. Ask for a description and compare each label and control state with the screenshot.
 
 提供一張含兩個按鈕與一個停用核取方塊的模擬截圖，請代理描述內容，再逐一核對文字標籤與控制項狀態。
 
-**Petr Baudis · Inspect a live tab · 檢視現有分頁**
+**Petr Baudis — Inspect a live tab · 檢視現有分頁**
 
 Open a local demo and select a filter before inspection. Check that the agent reports the existing selection without reloading the page.
 

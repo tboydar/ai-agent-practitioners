@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# 金尘马 · Check calendar conversions · 核對曆法換算
+# 金尘马 — Check calendar conversions · 核對曆法換算
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [金尘马](README.md) · [Phil Carlos](../phil-carlos/README.md)
 
@@ -15,7 +15,7 @@
 
 金尘马以對話方式收集傳統八字排盤所需資料，先釐清國曆或農曆，再列出年、月、日、時四柱。
 
-## Compared with Phil Carlos · 與 Phil Carlos 的作品比較
+## Compared with Phil Carlos — 與 Phil Carlos 的作品比較
 
 **FANzR-arch/Numerologist_skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**金尘马 · Check calendar conversions · 核對曆法換算**
+**金尘马 — Check calendar conversions · 核對曆法換算**
 
 Enter one fictional date in equivalent solar and lunar forms. Verify that both charts agree on all four pillars.
 
 用國曆和農曆分別輸入同一個虛構的出生時間，檢查兩次排出的四柱是否相同。
 
-**Phil Carlos · Compare traditional chart systems · 比較傳統排盤系統**
+**Phil Carlos — Compare traditional chart systems · 比較傳統排盤系統**
 
 Use the same fictional timestamp in two systems. Verify that the output labels each tradition and records its calendar assumptions separately.
 

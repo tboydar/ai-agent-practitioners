@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Shreya Shankar · Write product evaluation criteria · 撰寫產品評測準則
+# Shreya Shankar — Write product evaluation criteria · 撰寫產品評測準則
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Shreya Shankar](README.md) · [Lakshya A Agrawal](../lakshya-a-agrawal/README.md)
 
@@ -15,7 +15,7 @@ Shreya Shankar co-developed a collection that starts with product-specific AI fa
 
 Shreya Shankar 共同開發的技能集從產品實際遇到的 AI 失誤出發，協助將主觀品質準則寫成評測提示詞。
 
-## Compared with Lakshya A Agrawal · 與 Lakshya A Agrawal 的作品比較
+## Compared with Lakshya A Agrawal — 與 Lakshya A Agrawal 的作品比較
 
 **gepa-ai/gepa**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Shreya Shankar · Write product evaluation criteria · 撰寫產品評測準則**
+**Shreya Shankar — Write product evaluation criteria · 撰寫產品評測準則**
 
 Use two summaries that omit different decisions. Check that the evaluator names the missing decision in each case and accepts a complete summary.
 
 提供兩份各自遺漏不同決策的摘要，確認評測器能分別指出漏掉的決策，並讓完整摘要通過。
 
-**Lakshya A Agrawal · Compare prompt trade-offs · 比較提示詞取捨**
+**Lakshya A Agrawal — Compare prompt trade-offs · 比較提示詞取捨**
 
 Compare prompts for classifying short and long support tickets. Inspect results for both groups and retest the selected prompt on unseen tickets.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Simone Avogadro · Index Android project references · 整理Android專案參考資料
+# Simone Avogadro — Index Android project references · 整理Android專案參考資料
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Simone Avogadro](README.md) · [zhaoxuya520](../zhaoxuya520/README.md)
 
@@ -15,7 +15,7 @@ Simone Avogadro’s Android documentation separates project structure, reference
 
 Simone Avogadro 的 Android 專案文件分列目錄結構、參考資料與致謝，方便讀者辨識專案內容和外部來源。
 
-## Compared with zhaoxuya520 · 與 zhaoxuya520 的作品比較
+## Compared with zhaoxuya520 — 與 zhaoxuya520 的作品比較
 
 **zhaoxuya520/reverse-skill**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Simone Avogadro · Index Android project references · 整理Android專案參考資料**
+**Simone Avogadro — Index Android project references · 整理Android專案參考資料**
 
 Create a reading list from the public documentation. Verify that each external work retains its attribution and is distinguished from the project’s own text.
 
 依公開文件製作閱讀清單，檢查每份外部作品都保留原署名，並與專案本身的文字分開列示。
 
-**zhaoxuya520 · Record software provenance · 記錄軟體出處**
+**zhaoxuya520 — Record software provenance · 記錄軟體出處**
 
 Draft an inventory record from the project’s public notices. Check that the named contributors and the license reference occupy separate fields.
 

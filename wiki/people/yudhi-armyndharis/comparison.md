@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Yudhi Armyndharis · Select an Antigravity skill · 挑選代理技能
+# Yudhi Armyndharis — Select an Antigravity skill · 挑選代理技能
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Yudhi Armyndharis](README.md) · [sickn33](../sickn33/README.md)
 
@@ -15,7 +15,7 @@ Yudhi Armyndharis adapts Claude Code agent material into self-contained Antigrav
 
 Yudhi Armyndharis 將 Claude Code 代理資源改編成各自獨立的 Antigravity 技能資料夾，按需附上腳本與參考文件。
 
-## Compared with sickn33 · 與 sickn33 的作品比較
+## Compared with sickn33 — 與 sickn33 的作品比較
 
 **sickn33/agentic-awesome-skills**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Yudhi Armyndharis · Select an Antigravity skill · 挑選代理技能**
+**Yudhi Armyndharis — Select an Antigravity skill · 挑選代理技能**
 
 Choose one documentation skill from the catalog. Check that its referenced files are available in the selected package and that its purpose matches the task.
 
 從目錄挑選一項撰寫文件的技能，核對引用檔案是否都在套件內，技能用途也符合需求。
 
-**sickn33 · Compare skill contents · 比對技能內容**
+**sickn33 — Compare skill contents · 比對技能內容**
 
 Choose two skills for formatting Markdown. Compare the files in each preview and identify which instructions would apply to the same document.
 

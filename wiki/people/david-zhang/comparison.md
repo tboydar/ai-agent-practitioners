@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# David Zhang · Compare approved screenshots · 比對定稿截圖
+# David Zhang — Compare approved screenshots · 比對定稿截圖
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [David Zhang](README.md) · [Jane (小耳)](../jane-小耳/README.md)
 
@@ -15,7 +15,7 @@ David Zhang pairs comparison against an approved screenshot with a second review
 
 David Zhang 把定稿截圖比對和獨立複審搭配使用，由未看過先前討論的代理再檢視一次。
 
-## Compared with Jane (小耳) · 與 Jane (小耳) 的作品比較
+## Compared with Jane (小耳) — 與 Jane (小耳) 的作品比較
 
 **Jane-xiaoer/claude-skill-web-clone**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**David Zhang · Compare approved screenshots · 比對定稿截圖**
+**David Zhang — Compare approved screenshots · 比對定稿截圖**
 
 Move a checkout button below the fold in a test build. Check the review identifies the change at the affected viewport size.
 
 在測試版把結帳按鈕移到首屏下方，確認審查結果指出哪種視窗尺寸看不到按鈕。
 
-**Jane (小耳) · Verify reproduced interactions · 驗證重製互動**
+**Jane (小耳) — Verify reproduced interactions · 驗證重製互動**
 
 Use an authorized page with an expandable menu. Compare the original and local version both before and after opening it.
 

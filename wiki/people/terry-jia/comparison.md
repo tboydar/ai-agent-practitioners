@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Terry Jia · Revise dialogue in context · 依情境修改對白
+# Terry Jia — Revise dialogue in context · 依情境修改對白
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Terry Jia](README.md) · [konlu](../konlu/README.md)
 
@@ -15,7 +15,7 @@ Terry Jia’s screenwriting collection pairs dialogue editing with scene constru
 
 Terry Jia 的編劇技能集將對白編修與場景設計搭配，讓每句台詞都能依場景目的調整。
 
-## Compared with konlu · 與 konlu 的作品比較
+## Compared with konlu — 與 konlu 的作品比較
 
 **konlu/story-studio**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Terry Jia · Revise dialogue in context · 依情境修改對白**
+**Terry Jia — Revise dialogue in context · 依情境修改對白**
 
 Rewrite a scene about two neighbors avoiding an awkward topic. Check that their disagreement is clear even after removing the line that states it outright.
 
 改寫一場兩位鄰居迴避尷尬話題的戲，刪去直接點破衝突的台詞後，確認觀眾仍能讀出分歧。
 
-**konlu · Stage a historical short · 規劃歷史短片**
+**konlu — Stage a historical short · 規劃歷史短片**
 
 Supply a recording about a nineteenth-century train station. Check the illustrated props against references and the captions against the recording.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# geekcatx · Animate a Chinese story · 製作中文故事動畫
+# geekcatx — Animate a Chinese story · 製作中文故事動畫
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [geekcatx](README.md) · [Alex Greenshpun](../alex-greenshpun/README.md)
 
@@ -15,7 +15,7 @@ geekcatx turns a Chinese story into a vertical animation that reveals handwritin
 
 geekcatx 將中文故事做成直式動畫，依序呈現手寫文字、線稿及彩色插圖，並保留後製配音空間。
 
-## Compared with Alex Greenshpun · 與 Alex Greenshpun 的作品比較
+## Compared with Alex Greenshpun — 與 Alex Greenshpun 的作品比較
 
 **alexgreensh/anidoodle**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**geekcatx · Animate a Chinese story · 製作中文故事動畫**
+**geekcatx — Animate a Chinese story · 製作中文故事動畫**
 
 Use a three-scene bedtime story. Watch the silent draft and verify that the captions match the scenes and leave enough time to read aloud.
 
 用三個場景的睡前故事製作無聲初稿，逐幕核對字幕是否符合畫面，也確認留有足夠的朗讀時間。
 
-**Alex Greenshpun · Animate coded brushstrokes · 用程式製作筆畫動畫**
+**Alex Greenshpun — Animate coded brushstrokes · 用程式製作筆畫動畫**
 
 Animate an original sketch of a growing plant at two resolutions. Compare the order of the strokes and the timing of the final leaf.
 

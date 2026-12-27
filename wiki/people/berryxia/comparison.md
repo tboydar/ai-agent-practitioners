@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Berryxia · Time presenter captions · 同步主持人字幕
+# Berryxia — Time presenter captions · 同步主持人字幕
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Berryxia](README.md) · [Conal Mullan](../conal-mullan/README.md)
 
@@ -15,7 +15,7 @@ Berryxia’s presenter workflow joins a scripted introduction, synchronized lip 
 
 Berryxia 的虛擬主持人流程將開場腳本、嘴型同步和字幕時間安排整合成一套影片製作程序。
 
-## Compared with Conal Mullan · 與 Conal Mullan 的作品比較
+## Compared with Conal Mullan — 與 Conal Mullan 的作品比較
 
 **digitalsamba/agent-video-toolkit**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Berryxia · Time presenter captions · 同步主持人字幕**
+**Berryxia — Time presenter captions · 同步主持人字幕**
 
 Use an original fictional avatar and a short welcome message. Check that each caption starts with its spoken phrase and the final frame holds through the last word.
 
 用原創虛構角色錄製簡短歡迎詞，核對每句字幕與語音同步，最後一個字說完前畫面仍完整保留。
 
-**Conal Mullan · Narrate a screen recording · 替操作錄影配音**
+**Conal Mullan — Narrate a screen recording · 替操作錄影配音**
 
 Pair a screen recording with a script that explains three clicks. Watch the final MP4 and verify that each instruction precedes the relevant click.
 

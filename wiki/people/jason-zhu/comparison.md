@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Jason Zhu · Track emerging AI terms · 追蹤新興 AI 詞彙
+# Jason Zhu — Track emerging AI terms · 追蹤新興 AI 詞彙
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Jason Zhu](README.md) · [Jesse](../jesse/README.md)
 
@@ -15,7 +15,7 @@ Jason Zhu’s New Term Radar groups emerging AI names into daily reports to help
 
 Jason Zhu 的 New Term Radar 把新出現的 AI 名稱整理成日報，方便讀者追蹤新詞最早公開的時間。
 
-## Compared with Jesse · 與 Jesse 的作品比較
+## Compared with Jesse — 與 Jesse 的作品比較
 
 **Jesseovo/last30days-skill-cn**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Jason Zhu · Track emerging AI terms · 追蹤新興 AI 詞彙**
+**Jason Zhu — Track emerging AI terms · 追蹤新興 AI 詞彙**
 
 Choose a model name from a daily report. Compare the spelling and date with the release announcement and flag any earlier mention you find.
 
 從日報選一個模型名稱，對照發表公告的拼法和日期，另標記找到的更早紀錄。
 
-**Jesse · Compare Chinese community discussions · 比較中文社群討論**
+**Jesse — Compare Chinese community discussions · 比較中文社群討論**
 
 Compare reactions to one launch on two platforms. Open a source for each viewpoint and check that its date falls inside the requested month.
 

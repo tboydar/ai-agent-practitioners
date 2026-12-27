@@ -547,7 +547,7 @@
 {"repo": "Spark-To-Paper-Skills/spark-to-paper-skills", "commit": "c17149def034bc777462de612926c8e3b6d01b8c", "files": ["README.md", ".claude-plugin/plugin.json", "LICENSE"], "archived": false}
 {"repo": "dabingfy-dot/solo-to-team-skills", "commit": "fedfd4e299f0f0ad9ecd0d3106668f1c4d060576", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}
 {"repo": "JourniOne-ai/JourniOne-Planning-Skills", "commit": "a39ba380090aba47c6b58e15b792ae3208b2efcd", "files": ["README.md", "LICENSE", "SKILL.md"], "archived": false}
-{"repo": "paul-nameless/tg", "commit": "a6b5e7a61c2cbfe121a26c03b23a8a8ffb4bfe9a", "files": ["pyproject.toml"], "archived": false}
+{"repo": "paul-nameless/tg", "commit": "a6b5e7a61c2cbfe121a26c03b23a8a8ffb4bfe9a", "files": ["pyproject.toml", "readme.md"], "archived": false}
 {"repo": "WangJunqing-coder/huasheng13-skill", "commit": "6a43d776741f69a231eb2d75f9d5d59efe870659", "files": ["README.md", "SKILL.md"], "archived": false}
 {"repo": "SpaceZephyr/pm-skills", "commit": "4c486c7a532de8890e88036533e0a48d578087ed", "files": ["README.md"], "archived": false}
 {"repo": "rorkai/app-store-connect-cli-skills", "commit": "c4dde4ddd467f5d7361c7d712089905f4b27fac8", "files": ["README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "LICENSE", ".codex-plugin/plugin.json"], "archived": false}

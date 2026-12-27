@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Dongli He · Record documented host coverage · 登錄文件所列環境
+# Dongli He — Record documented host coverage · 登錄文件所列環境
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Dongli He](README.md) · [Gu Wenchao](../gu-wenchao/README.md)
 
@@ -15,7 +15,7 @@ Dongli He co-authored a medical skills collection whose documentation identifies
 
 Dongli He 共同編寫的醫學技能集在說明文件中列出 OpenClaw 和 NanoClaw 兩種適用環境。
 
-## Compared with Gu Wenchao · 與 Gu Wenchao 的作品比較
+## Compared with Gu Wenchao — 與 Gu Wenchao 的作品比較
 
 **huang-sir1/radiology-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Dongli He · Record documented host coverage · 登錄文件所列環境**
+**Dongli He — Record documented host coverage · 登錄文件所列環境**
 
 Make a catalog record using the published overview. Verify that the host names and subject headings appear in the documentation.
 
 依公開簡介建立目錄紀錄，查核適用環境名稱和主題標題是否都有原文依據。
 
-**Gu Wenchao · Classify research citations · 分類研究引文**
+**Gu Wenchao — Classify research citations · 分類研究引文**
 
 Compare two bibliography entries with their publication records. Confirm that the source type and year are accurately labeled.
 

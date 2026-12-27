@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Fatih Kadir Akın · Inspect MCP in a terminal · 從終端機檢視 MCP
+# Fatih Kadir Akın — Inspect MCP in a terminal · 從終端機檢視 MCP
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Fatih Kadir Akın](README.md) · [Luigi](../luigi/README.md)
 
@@ -15,7 +15,7 @@ Fatih Kadir Akın’s mcptools makes an MCP server’s tools, resources and prom
 
 Fatih Kadir Akın 的 mcptools 能從命令列列出 MCP 服務的工具、資源與提示詞，方便判斷唯讀需求該使用哪一種介面。
 
-## Compared with Luigi · 與 Luigi 的作品比較
+## Compared with Luigi — 與 Luigi 的作品比較
 
 **mcp-use/mcp-use**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Fatih Kadir Akın · Inspect MCP in a terminal · 從終端機檢視 MCP**
+**Fatih Kadir Akın — Inspect MCP in a terminal · 從終端機檢視 MCP**
 
 Read the inventory of a sample notes service. Identify a readable resource and a callable tool and explain what input each expects.
 
 查閱範例筆記服務的清單，找出一項可讀資源和一項可呼叫工具，說明各自需要哪些輸入。
 
-**Luigi · Inspect a tool contract · 檢視工具的欄位約定**
+**Luigi — Inspect a tool contract · 檢視工具的欄位約定**
 
 Inspect a sample event lookup. Compare its declared inputs with the fields supplied by a test client and flag any mismatch.
 

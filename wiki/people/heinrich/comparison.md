@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Heinrich · Design a note system · 設計筆記系統
+# Heinrich — Design a note system · 設計筆記系統
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Heinrich](README.md) · [Yishen Tu](../yishen-tu/README.md)
 
@@ -15,7 +15,7 @@ Heinrich’s Ars Contexta starts with a conversation about how a person works. T
 
 Heinrich 的 Ars Contexta 先透過對話了解個人工作方式，再以回答規劃筆記系統的資料夾、導覽和處理步驟。
 
-## Compared with Yishen Tu · 與 Yishen Tu 的作品比較
+## Compared with Yishen Tu — 與 Yishen Tu 的作品比較
 
 **YishenTu/claudian**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Heinrich · Design a note system · 設計筆記系統**
+**Heinrich — Design a note system · 設計筆記系統**
 
 Describe a reading group that meets monthly. Trace one quotation from capture to the agenda for the next meeting.
 
 描述每月聚會的讀書會，追蹤一段引文如何從摘錄走到下次聚會的議程。
 
-**Yishen Tu · Work inside an Obsidian vault · 在 Obsidian 裡協作**
+**Yishen Tu — Work inside an Obsidian vault · 在 Obsidian 裡協作**
 
 Use a test vault with two linked notes. Ask for a short index and verify that each link opens its intended note.
 

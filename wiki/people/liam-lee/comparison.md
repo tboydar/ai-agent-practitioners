@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Liam lee · Polish Korean phrasing · 潤飾韓文用語
+# Liam lee — Polish Korean phrasing · 潤飾韓文用語
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Liam lee](README.md) · [大賀 愛一郎](../大賀-愛一郎/README.md)
 
@@ -15,7 +15,7 @@ Liam lee’s Humanize KR targets patterns specific to Korean prose, including tr
 
 Liam lee 的 Humanize KR 處理韓文文章裡的翻譯腔與機械式條列轉折等問題。
 
-## Compared with 大賀 愛一郎 · 與 大賀 愛一郎 的作品比較
+## Compared with 大賀 愛一郎 — 與 大賀 愛一郎 的作品比較
 
 **nanaism/yomiyasu**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Liam lee · Polish Korean phrasing · 潤飾韓文用語**
+**Liam lee — Polish Korean phrasing · 潤飾韓文用語**
 
 Edit a Korean release announcement with a repeated opening phrase. Compare the sentence rhythm and verify that every version number and deadline remains unchanged.
 
 修改一篇反覆使用同一開場語的韓文發布公告，比較句子節奏，並核對所有版本號與截止日期都維持原樣。
 
-**大賀 愛一郎 · Clarify Japanese conditions · 釐清日文條件句**
+**大賀 愛一郎 — Clarify Japanese conditions · 釐清日文條件句**
 
 Edit a maintenance notice that excludes one office. Ask a reader to identify the affected offices and time window from the revised version alone.
 

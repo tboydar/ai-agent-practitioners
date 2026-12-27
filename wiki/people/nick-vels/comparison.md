@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Nick Vels · Build from decisions · 依決策拆解開發工作
+# Nick Vels — Build from decisions · 依決策拆解開發工作
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Nick Vels](README.md) · [Matt Pocock](../matt-pocock/README.md)
 
@@ -15,7 +15,7 @@ Nick Vels’s Autopilot asks questions where a product idea could branch into di
 
 Nick Vels 的 Autopilot 在產品構想可能分歧的地方先提問，再把決定寫進規格並拆成開發任務。
 
-## Compared with Matt Pocock · 與 Matt Pocock 的作品比較
+## Compared with Matt Pocock — 與 Matt Pocock 的作品比較
 
 **mattpocock/skills**
 
@@ -50,13 +50,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Nick Vels · Build from decisions · 依決策拆解開發工作**
+**Nick Vels — Build from decisions · 依決策拆解開發工作**
 
 Propose a shared shopping list. Decide whether guests can edit and trace the answer from specification to a permission test.
 
 提出共用購物清單的需求，先決定訪客能否編輯，再從規格追到對應的權限測試。
 
-**Matt Pocock · Clarify ambiguous requirements · 釐清需求歧義**
+**Matt Pocock — Clarify ambiguous requirements · 釐清需求歧義**
 
 Try a request to archive orders. Check whether the agent asks what happens to refunds and records the agreed meaning of archive.
 

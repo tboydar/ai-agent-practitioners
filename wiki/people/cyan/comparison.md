@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Cyan · Save an offline explanation · 儲存離線解說頁
+# Cyan — Save an offline explanation · 儲存離線解說頁
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Cyan](README.md) · [Nico Bailon](../nico-bailon/README.md)
 
@@ -15,7 +15,7 @@ Cyan’s Answer Me with HTML packages an explanation as one page with its own as
 
 Cyan 的 Answer Me with HTML 把解說內容與所需素材包在單一網頁裡，讓讀者離線也能重新開啟。
 
-## Compared with Nico Bailon · 與 Nico Bailon 的作品比較
+## Compared with Nico Bailon — 與 Nico Bailon 的作品比較
 
 **nicobailon/visual-explainer**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Cyan · Save an offline explanation · 儲存離線解說頁**
+**Cyan — Save an offline explanation · 儲存離線解說頁**
 
 Request an illustrated explanation of caching. Disconnect from the network, reopen the saved page and verify that the diagram and explanatory text still appear together.
 
 請代理用圖文解說快取，斷網後重新打開儲存的頁面，確認圖示與配套文字仍一同顯示。
 
-**Nico Bailon · Explain changes in HTML · 用網頁說明變更**
+**Nico Bailon — Explain changes in HTML · 用網頁說明變更**
 
 Compare a feature plan with a patch that omits one requirement. Verify that the page makes the omission visible beside the completed work.
 

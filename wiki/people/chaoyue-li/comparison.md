@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Chaoyue Li · Trace claims through revisions · 追蹤改稿後的論證
+# Chaoyue Li — Trace claims through revisions · 追蹤改稿後的論證
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Chaoyue Li](README.md) · [旬常](../旬常/README.md)
 
@@ -15,7 +15,7 @@ Chaoyue Li connects the research question, experimental evidence and conclusion 
 
 Chaoyue Li 在 CCFA-Skills 中把研究問題、實驗證據與結論串起來，讓撰稿和審稿階段都能追溯論證脈絡。
 
-## Compared with 旬常 · 與 旬常 的作品比較
+## Compared with 旬常 — 與 旬常 的作品比較
 
 **Norman-bury/research-writing-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Chaoyue Li · Trace claims through revisions · 追蹤改稿後的論證**
+**Chaoyue Li — Trace claims through revisions · 追蹤改稿後的論證**
 
 Add a new experiment to a draft and check that its result supports a named claim or is explicitly marked as inconclusive.
 
 把一項新實驗加進草稿，確認結果能對應到明確的主張，或清楚標示證據尚無定論。
 
-**旬常 · Resume a manuscript plan · 接續論文規劃**
+**旬常 — Resume a manuscript plan · 接續論文規劃**
 
 Set a thesis topic and a required chapter order, then start a new session. Verify that both choices survive in the recovered outline.
 

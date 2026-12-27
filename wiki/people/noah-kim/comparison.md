@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Noah Kim · Reason before coding · 寫程式前先想取捨
+# Noah Kim — Reason before coding · 寫程式前先想取捨
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Noah Kim](README.md) · [Pavlo Kharmanskyi](../pavlo-kharmanskyi/README.md)
 
@@ -15,7 +15,7 @@ Noah Kim’s Vibe Wise asks learners to propose an approach before the agent wri
 
 Noah Kim 的 Vibe Wise 在代理寫程式前先請學習者提出做法，讓人能趁設計還容易修改時討論取捨。
 
-## Compared with Pavlo Kharmanskyi · 與 Pavlo Kharmanskyi 的作品比較
+## Compared with Pavlo Kharmanskyi — 與 Pavlo Kharmanskyi 的作品比較
 
 **kharmanskyi/open-steps**
 
@@ -48,13 +48,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Noah Kim · Reason before coding · 寫程式前先想取捨**
+**Noah Kim — Reason before coding · 寫程式前先想取捨**
 
 Propose two ways to sort a reading list. Choose one and ask the learner to explain how it handles ties.
 
 為閱讀清單提出兩種排序方式，先選一種，請學習者說明同分時如何處理。
 
-**Pavlo Kharmanskyi · Explain work in plain language · 用白話回報進度**
+**Pavlo Kharmanskyi — Explain work in plain language · 用白話回報進度**
 
 Ask someone who never saw the code to read a session summary. Can they tell what works, what remains unverified and what to decide next?
 

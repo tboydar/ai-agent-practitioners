@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Alex Gao · Review software catalog metadata · 核對軟體目錄資料
+# Alex Gao — Review software catalog metadata · 核對軟體目錄資料
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Alex Gao](README.md) · [Lukasz Jagiello](../lukasz-jagiello/README.md)
 
@@ -15,7 +15,7 @@ Alex Gao maintains a subject index of open-source projects documenting software 
 
 Alex Gao 依主題整理開源專案目錄，涵蓋軟體互通性、通訊協定與檔案格式。
 
-## Compared with Lukasz Jagiello · 與 Lukasz Jagiello 的作品比較
+## Compared with Lukasz Jagiello — 與 Lukasz Jagiello 的作品比較
 
 **ljagiello/ctf-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Alex Gao · Review software catalog metadata · 核對軟體目錄資料**
+**Alex Gao — Review software catalog metadata · 核對軟體目錄資料**
 
 For a catalog of file format documentation, compare an entry’s title, project link and license with its original publication.
 
 編製檔案格式文件目錄時，逐一核對條目名稱、專案連結與原始出版資料中的授權說明。
 
-**Lukasz Jagiello · Catalog competition references · 整理競賽參考資料**
+**Lukasz Jagiello — Catalog competition references · 整理競賽參考資料**
 
 For a library record, compare the project title and authorship against the linked article and note the stated competition scope.
 

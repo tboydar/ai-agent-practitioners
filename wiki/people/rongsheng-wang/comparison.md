@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Rongsheng Wang · Check medical catalog counts · 核對醫學目錄筆數
+# Rongsheng Wang — Check medical catalog counts · 核對醫學目錄筆數
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Rongsheng Wang](README.md) · [Huang Yuhong](../huang-yuhong/README.md)
 
@@ -15,7 +15,7 @@ Rongsheng Wang shares credit for an OpenClaw medical reference catalog with cate
 
 Rongsheng Wang 是 OpenClaw 醫學資源目錄的共同作者，目錄提供分類摘要及可展開的條目清單。
 
-## Compared with Huang Yuhong · 與 Huang Yuhong 的作品比較
+## Compared with Huang Yuhong — 與 Huang Yuhong 的作品比較
 
 **huang-sir1/radiology-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Rongsheng Wang · Check medical catalog counts · 核對醫學目錄筆數**
+**Rongsheng Wang — Check medical catalog counts · 核對醫學目錄筆數**
 
 Choose a category for a library guide. Compare the summary count with the entries listed and note any discrepancy.
 
 選一個分類編製館藏導覽，核對摘要數量與實際列出的條目數，記下差異。
 
-**Huang Yuhong · Index imaging research documents · 編排影像研究文件**
+**Huang Yuhong — Index imaging research documents · 編排影像研究文件**
 
 Prepare a reading list from the public index. Check that each title links to the intended document and includes its stated scope.
 

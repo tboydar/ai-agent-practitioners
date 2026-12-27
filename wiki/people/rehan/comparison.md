@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Rehan · Test a game extension · 測試遊戲擴充模組
+# Rehan — Test a game extension · 測試遊戲擴充模組
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Rehan](README.md) · [Donchitos](../donchitos/README.md)
 
@@ -15,7 +15,7 @@ Rehan’s Universal Modder combines in-game testing with a shared knowledge base
 
 Rehan 的 Universal Modder 結合遊戲內測試與共用知識庫，讓代理記下對專案的新發現。
 
-## Compared with Donchitos · 與 Donchitos 的作品比較
+## Compared with Donchitos — 與 Donchitos 的作品比較
 
 **Donchitos/Claude-Code-Game-Studios**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Rehan · Test a game extension · 測試遊戲擴充模組**
+**Rehan — Test a game extension · 測試遊戲擴充模組**
 
 Change the color of a menu in your own game through its supported extension system. Confirm the new color appears at runtime and the test result is documented.
 
 透過自製遊戲原有的擴充機制調整選單顏色，執行遊戲確認新配色生效，再核對測試結果是否已記錄。
 
-**Donchitos · Prototype a game brief · 將遊戲企劃做成原型**
+**Donchitos — Prototype a game brief · 將遊戲企劃做成原型**
 
 Describe an original puzzle about sorting colored tiles. Play a round and confirm that the win condition and restart behavior match the brief.
 

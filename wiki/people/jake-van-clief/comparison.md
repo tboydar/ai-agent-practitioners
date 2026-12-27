@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Jake Van Clief · Structure a reusable workspace · 規劃可沿用的工作區
+# Jake Van Clief — Structure a reusable workspace · 規劃可沿用的工作區
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Jake Van Clief](README.md) · [Ahmad Othman Ammar Adi](../ahmad-othman-ammar-adi/README.md)
 
@@ -15,7 +15,7 @@ Jake Van Clief’s ICM Architect uses numbered folders to express sequence, nest
 
 Jake Van Clief 的 ICM Architect 以編號資料夾表示作業順序，用子資料夾界定上下文範圍，再用 Markdown 檔記錄進度。
 
-## Compared with Ahmad Othman Ammar Adi · 與 Ahmad Othman Ammar Adi 的作品比較
+## Compared with Ahmad Othman Ammar Adi — 與 Ahmad Othman Ammar Adi 的作品比較
 
 **OthmanAdi/planning-with-files**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Jake Van Clief · Structure a reusable workspace · 規劃可沿用的工作區**
+**Jake Van Clief — Structure a reusable workspace · 規劃可沿用的工作區**
 
 Organize a newsletter into research, drafting and review folders. Ask a new session to locate the current draft and check that it uses only approved sources.
 
 把電子報工作分成研究、撰稿與審稿資料夾，開啟新工作階段尋找當前草稿，確認只採用已核准的來源。
 
-**Ahmad Othman Ammar Adi · Resume from project files · 從專案檔案接續工作**
+**Ahmad Othman Ammar Adi — Resume from project files · 從專案檔案接續工作**
 
 Stop after a test fails and reopen the project in a new session. Check that the agent identifies the failed test and resumes the correct phase.
 

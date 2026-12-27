@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Anton Babenko · Review infrastructure plans · 審閱基礎設施計畫
+# Anton Babenko — Review infrastructure plans · 審閱基礎設施計畫
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Anton Babenko](README.md) · [Mostafa](../mostafa/README.md)
 
@@ -15,7 +15,7 @@ Anton Babenko brings module design, testing and continuous integration together 
 
 Anton Babenko 在同一份 Terraform 與 OpenTofu 專案指南中整合模組設計、測試和持續整合。
 
-## Compared with Mostafa · 與 Mostafa 的作品比較
+## Compared with Mostafa — 與 Mostafa 的作品比較
 
 **itsmostafa/aws-agent-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Anton Babenko · Review infrastructure plans · 審閱基礎設施計畫**
+**Anton Babenko — Review infrastructure plans · 審閱基礎設施計畫**
 
 Review a sample plan after renaming a module. Check the resource list for unintended replacements and compare it with the intended scope.
 
 重新命名模組後審閱範例計畫，找出可能意外替換的資源，並與原訂修改範圍比對。
 
-**Mostafa · Map AWS service roles · 釐清 AWS 服務分工**
+**Mostafa — Map AWS service roles · 釐清 AWS 服務分工**
 
 Review a fictional photo gallery. Match image storage and thumbnail processing to separate reference sections and list the handoff between them.
 

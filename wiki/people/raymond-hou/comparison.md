@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Raymond Hou · Localize Traditional Chinese · 調整台灣繁中用語
+# Raymond Hou — Localize Traditional Chinese · 調整台灣繁中用語
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Raymond Hou](README.md) · [dualface](../dualface/README.md)
 
@@ -15,7 +15,7 @@ Raymond Hou’s Traditional Chinese editing skill checks facts before revising r
 
 Raymond Hou 的繁中校稿技能先核對事實，再依台灣讀者的使用習慣調整用詞、標點與語氣。
 
-## Compared with dualface · 與 dualface 的作品比較
+## Compared with dualface — 與 dualface 的作品比較
 
 **dualface/ste-zh**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Raymond Hou · Localize Traditional Chinese · 調整台灣繁中用語**
+**Raymond Hou — Localize Traditional Chinese · 調整台灣繁中用語**
 
 Revise a customer email with mixed regional terms. Check that the vocabulary reads naturally in Taiwan while dates and prices stay unchanged.
 
 試改一封混用兩岸詞彙的客服信，確認用語符合台灣習慣，日期與金額也和原稿相同。
 
-**dualface · Report verified status · 回報已驗證狀態**
+**dualface — Report verified status · 回報已驗證狀態**
 
 Summarize a patch with passing tests and a pending deployment. Check that the update distinguishes both states without changing the code.
 

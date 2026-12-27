@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Chojan Shang · Embed a Python agent · 嵌入 Python 代理
+# Chojan Shang — Embed a Python agent · 嵌入 Python 代理
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Chojan Shang](README.md) · [Kenny Vaneetvelde](../kenny-vaneetvelde/README.md)
 
@@ -15,7 +15,7 @@ Chojan Shang coauthored Bub, whose Python core lets an application choose the mo
 
 Chojan Shang 共同開發了 Bub。它的 Python 核心讓應用程式分別指定模型、工具與對話儲存方式。
 
-## Compared with Kenny Vaneetvelde · 與 Kenny Vaneetvelde 的作品比較
+## Compared with Kenny Vaneetvelde — 與 Kenny Vaneetvelde 的作品比較
 
 **Eigenwise/atomic-agents**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Chojan Shang · Embed a Python agent · 嵌入 Python 代理**
+**Chojan Shang — Embed a Python agent · 嵌入 Python 代理**
 
 Give the agent a toy catalogue with one lookup tool. Check that the price it reports matches the catalogue after a price change.
 
 把只有查詢功能的測試型錄交給代理。調整售價後，確認代理報出的價格跟型錄一致。
 
-**Kenny Vaneetvelde · Swap one pipeline component · 替換流程中的元件**
+**Kenny Vaneetvelde — Swap one pipeline component · 替換流程中的元件**
 
 Replace the summarizer in a two-stage reading assistant. Check whether the same downstream component can still consume its output.
 

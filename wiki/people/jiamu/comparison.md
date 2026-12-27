@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Jiamu · Preserve pasted article layouts · 保留貼文排版
+# Jiamu — Preserve pasted article layouts · 保留貼文排版
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Jiamu](README.md) · [geekjourney](../geekjourney/README.md)
 
@@ -15,7 +15,7 @@ Jiamu co-created a WeChat formatter that puts styling directly on HTML elements 
 
 Jiamu 共同開發的微信排版工具將樣式直接寫進 HTML 元素，讓版面在貼進編輯器後仍能保留。
 
-## Compared with geekjourney · 與 geekjourney 的作品比較
+## Compared with geekjourney — 與 geekjourney 的作品比較
 
 **geekjourneyx/md2wechat-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Jiamu · Preserve pasted article layouts · 保留貼文排版**
+**Jiamu — Preserve pasted article layouts · 保留貼文排版**
 
 Paste an article with a code block and an image into a test draft. Compare the indentation and image position with the preview.
 
 把含有程式碼區塊與圖片的文章貼進測試草稿，比對縮排及圖片位置與預覽是否一致。
 
-**geekjourney · Preview a WeChat draft · 預覽微信文章草稿**
+**geekjourney — Preview a WeChat draft · 預覽微信文章草稿**
 
 Preview a post with a numbered list and two figures. Check the numbering and captions on a narrow screen before saving the draft.
 

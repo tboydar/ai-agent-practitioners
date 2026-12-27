@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Duncan Ogilvie · Verify historical credits · 核對歷史署名
+# Duncan Ogilvie — Verify historical credits · 核對歷史署名
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Duncan Ogilvie](README.md) · [xebyte](../xebyte/README.md)
 
@@ -15,7 +15,7 @@ Duncan Ogilvie’s ida-pro-mcp carries a project notice pointing readers to a se
 
 Duncan Ogilvie 的 ida-pro-mcp 在專案公告提及由另一方維護的官方專案。查核舊資料的歸屬時，這份公告能幫助區分兩者。
 
-## Compared with xebyte · 與 xebyte 的作品比較
+## Compared with xebyte — 與 xebyte 的作品比較
 
 **bethington/ghidra-mcp**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Duncan Ogilvie · Verify historical credits · 核對歷史署名**
+**Duncan Ogilvie — Verify historical credits · 核對歷史署名**
 
 Review a historical catalog entry. Keep its original byline and record the separate publisher named in the notice.
 
 查閱一筆歷史目錄資料，保留原署名，另列公告中提到的另一個發布者。
 
-**xebyte · Check package attribution · 核對套件署名**
+**xebyte — Check package attribution · 核對套件署名**
 
 For a software register, record the package author and repository separately. Leave personal identity unresolved where the records give only an alias.
 

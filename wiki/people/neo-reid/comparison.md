@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Neo Reid · Read across platforms · 跨平台閱讀公開資料
+# Neo Reid — Read across platforms · 跨平台閱讀公開資料
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Neo Reid](README.md) · [Matt Van Horn](../matt-van-horn/README.md)
 
@@ -23,7 +23,7 @@ Neo Reid says he uses Agent Reach daily and cites that routine as his reason for
 
 Neo Reid 表示自己每天都用 Agent Reach，這也是他持續維護專案的原因。
 
-## Compared with Matt Van Horn · 與 Matt Van Horn 的作品比較
+## Compared with Matt Van Horn — 與 Matt Van Horn 的作品比較
 
 **mvanhorn/last30days-skill**
 
@@ -58,13 +58,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Neo Reid · Read across platforms · 跨平台閱讀公開資料**
+**Neo Reid — Read across platforms · 跨平台閱讀公開資料**
 
 Pick a public software release. Match a demo video to a release post and note which claims appear in only one source.
 
 挑一次公開軟體發布，比對示範影片與公告，標出只有單一來源提及的說法。
 
-**Matt Van Horn · Compare recent public reactions · 比較近期公開反應**
+**Matt Van Horn — Compare recent public reactions · 比較近期公開反應**
 
 Choose a recent app release and compare two recurring complaints. Open the dated sources to check that both concern the new version.
 

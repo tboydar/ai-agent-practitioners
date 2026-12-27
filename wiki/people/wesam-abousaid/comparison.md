@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Wesam Abousaid · Learn through a project · 透過專案學習
+# Wesam Abousaid — Learn through a project · 透過專案學習
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Wesam Abousaid](README.md) · [zebbern](../zebbern/README.md)
 
@@ -15,7 +15,7 @@ Wesam Abousaid’s Claude Code Quest teaches through a bakery project. The store
 
 Wesam Abousaid 的 Claude Code Quest 用麵包店專案教學，從店面網站、訂購流程到管理後台，讓學習者在同一個情境裡逐步練習。
 
-## Compared with zebbern · 與 zebbern 的作品比較
+## Compared with zebbern — 與 zebbern 的作品比較
 
 **zebbern/claude-code-guide**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Wesam Abousaid · Learn through a project · 透過專案學習**
+**Wesam Abousaid — Learn through a project · 透過專案學習**
 
 Add a fictional pastry to the storefront. Ask the learner to show where the same item appears during ordering.
 
 在店面網站加入一款虛構甜點，請學習者指出同一品項在訂購流程中的位置。
 
-**zebbern · Check a command reference · 核對指令參考資料**
+**zebbern — Check a command reference · 核對指令參考資料**
 
 Pick a command in an older note. Compare it with the linked reference and date any correction you make.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# jnMetaCode · Choose a localized role · 選擇中文專業角色
+# jnMetaCode — Choose a localized role · 選擇中文專業角色
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [jnMetaCode](README.md) · [Sio Tou Lai](../sio-tou-lai/README.md)
 
@@ -15,7 +15,7 @@ jnMetaCode adapts Agency Agents for a Chinese-reading community. The localized r
 
 jnMetaCode 為中文讀者在地化 Agency Agents，用不同部門的角色說明各自的專業流程與交付成果。
 
-## Compared with Sio Tou Lai · 與 Sio Tou Lai 的作品比較
+## Compared with Sio Tou Lai — 與 Sio Tou Lai 的作品比較
 
 **lst97/claude-code-sub-agents**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**jnMetaCode · Choose a localized role · 選擇中文專業角色**
+**jnMetaCode — Choose a localized role · 選擇中文專業角色**
 
 Compare the roles of product manager and designer for a checkout change. Check where the requirement ends and the design deliverable begins.
 
 以結帳改版比較產品經理與設計師的角色，確認何處交付需求、何處開始產出設計。
 
-**Sio Tou Lai · Assign a development specialist · 指派開發專家**
+**Sio Tou Lai — Assign a development specialist · 指派開發專家**
 
 Choose roles for a slow query and a confusing filter panel. Check that each reviewer asks for different evidence.
 

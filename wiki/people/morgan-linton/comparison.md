@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Morgan Linton · Prioritize Rust review findings · 排序 Rust 審查意見
+# Morgan Linton — Prioritize Rust review findings · 排序 Rust 審查意見
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Morgan Linton](README.md) · [ZhangHanDong](../zhanghandong/README.md)
 
@@ -15,7 +15,7 @@ Morgan Linton’s BeautifulRust pairs guidance for writing Rust with a reviewer 
 
 Morgan Linton 的 BeautifulRust 除了提供 Rust 撰寫指南，也會依優先順序列出審查結果及各項規則出處。
 
-## Compared with ZhangHanDong · 與 ZhangHanDong 的作品比較
+## Compared with ZhangHanDong — 與 ZhangHanDong 的作品比較
 
 **actionbook/rust-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Morgan Linton · Prioritize Rust review findings · 排序 Rust 審查意見**
+**Morgan Linton — Prioritize Rust review findings · 排序 Rust 審查意見**
 
 Review a small file parser with duplicated error handling. Check that each proposed change cites a rule and preserves the original error cases.
 
 審查含有重複錯誤處理的小型檔案解析器，確認各項修改建議都有規則依據，並保留原本的錯誤情境。
 
-**ZhangHanDong · Explain Rust ownership errors · 解說 Rust 所有權**
+**ZhangHanDong — Explain Rust ownership errors · 解說 Rust 所有權**
 
 Use a small program that reads a value after moving it. Ask for a fix and verify that the explanation names the owner before and after the change.
 

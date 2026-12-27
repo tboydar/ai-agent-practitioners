@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Daniel Ávila · Review template contents · 檢視範本內容
+# Daniel Ávila — Review template contents · 檢視範本內容
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Daniel Ávila](README.md) · [Dave Poon](../dave-poon/README.md)
 
@@ -15,7 +15,7 @@ Daniel Ávila’s Claude Code Templates pairs a component directory with a comma
 
 Daniel Ávila 的 Claude Code Templates 結合元件目錄與命令列安裝工具，讓讀者能比對元件說明與新增檔案。
 
-## Compared with Dave Poon · 與 Dave Poon 的作品比較
+## Compared with Dave Poon — 與 Dave Poon 的作品比較
 
 **davepoon/buildwithclaude**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Daniel Ávila · Review template contents · 檢視範本內容**
+**Daniel Ávila — Review template contents · 檢視範本內容**
 
 Read a template’s file list before using it. Separate the instructions from files that affect project settings.
 
 使用範本前先讀檔案清單，分辨哪些是操作指引、哪些會影響專案設定。
 
-**Dave Poon · Browse Claude extensions · 依類別找 Claude 擴充**
+**Dave Poon — Browse Claude extensions · 依類別找 Claude 擴充**
 
 Look for a release-note helper. Compare one command with one hook and identify what starts each one.
 

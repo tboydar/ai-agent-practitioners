@@ -662,7 +662,7 @@
 | 652 | [muse-video-prompt-skill](../people/mason-mosen/README.md) | masonmosen/muse-video-prompt-skill | [Mason Mosen](../people/mason-mosen/README.md) | Plan a sequence of short Muse clips · 規劃 Muse 短片的鏡頭順序 |
 | 653 | [OpenMobius-skill](../skills/openmobius-skill/README.md) | MobiusQuant/OpenMobius-skill | — | Compare chart interpretations · 比較不同的圖表解讀方式 |
 | 654 | [novel-creator-skill](../skills/novel-creator-skill/README.md) | leenbj/novel-creator-skill | — | Track character continuity across chapters · 核對小說各章的人物設定 |
-| 655 | [gimi-illustration-skill](../people/gimi-米未可/README.md) | GiMi-Xiaomi/gimi-illustration-skill | [Gimi（米未可）](../people/gimi-米未可/README.md) | Sketch an illustration for a narration · 替旁白構思插圖 |
+| 655 | [gimi-illustration-skill](../people/gimi-米未可/README.md) | GiMi-Xiaomi/gimi-illustration-skill | [Gimi (米未可)](../people/gimi-米未可/README.md) | Sketch an illustration for a narration · 替旁白構思插圖 |
 | 656 | [academic-figure-skill](../skills/academic-figure-skill/README.md) | TingxiYu/academic-figure-skill | — | Check chart legibility at print size · 按印刷尺寸檢查圖表可讀性 |
 | 657 | [computer-repair-skill](../people/88lin/README.md) | 88lin/computer-repair-skill | [88lin](../people/88lin/README.md) | Organize a computer maintenance checklist · 整理電腦保養清單 |
 | 658 | [RuiC-card-skill](../people/hruiccc/README.md) | HRuiCcc/RuiC-card-skill | [HRuiCcc](../people/hruiccc/README.md) | Design an interactive holographic card · 設計互動式全像卡片 |

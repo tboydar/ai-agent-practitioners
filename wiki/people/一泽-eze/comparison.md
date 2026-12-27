@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# 一泽 Eze · Compare public webpages · 比對公開網頁
+# 一泽 Eze — Compare public webpages · 比對公開網頁
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [一泽 Eze](README.md) · [Samuel Zhang](../samuel-zhang/README.md)
 
@@ -15,7 +15,7 @@
 
 一泽 Eze 在 Web Access 技能整合網路搜尋、瀏覽器操作與各網站的操作經驗。
 
-## Compared with Samuel Zhang · 與 Samuel Zhang 的作品比較
+## Compared with Samuel Zhang — 與 Samuel Zhang 的作品比較
 
 **SamuelZ12/research-sources**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**一泽 Eze · Compare public webpages · 比對公開網頁**
+**一泽 Eze — Compare public webpages · 比對公開網頁**
 
 Compare a public announcement with its follow-up FAQ. Ask for links next to each date and check that the later clarification stays distinct from the original announcement.
 
 比較公開公告與後續問答，要求在每個日期旁附上來源連結，確認後來的補充說明與原公告清楚分開。
 
-**Samuel Zhang · Verify research links · 核對研究連結**
+**Samuel Zhang — Verify research links · 核對研究連結**
 
 Compare a public talk with a discussion of it. Verify each cited link opens the intended item and missing material is labeled explicitly.
 

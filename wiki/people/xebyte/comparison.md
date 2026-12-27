@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# xebyte · Check package attribution · 核對套件署名
+# xebyte — Check package attribution · 核對套件署名
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [xebyte](README.md) · [Duncan Ogilvie](../duncan-ogilvie/README.md)
 
@@ -15,7 +15,7 @@ xebyte is the name in the Python package metadata for ghidra-mcp. The package cr
 
 ghidra-mcp 的 Python 套件資料署名 xebyte。套件署名與 GitHub 專案所在帳號是兩種不同的來源資訊。
 
-## Compared with Duncan Ogilvie · 與 Duncan Ogilvie 的作品比較
+## Compared with Duncan Ogilvie — 與 Duncan Ogilvie 的作品比較
 
 **mrexodia/ida-pro-mcp**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**xebyte · Check package attribution · 核對套件署名**
+**xebyte — Check package attribution · 核對套件署名**
 
 For a software register, record the package author and repository separately. Leave personal identity unresolved where the records give only an alias.
 
 編製軟體清冊時分列套件作者與專案帳號，資料只提供別名時保留別名。
 
-**Duncan Ogilvie · Verify historical credits · 核對歷史署名**
+**Duncan Ogilvie — Verify historical credits · 核對歷史署名**
 
 Review a historical catalog entry. Keep its original byline and record the separate publisher named in the notice.
 

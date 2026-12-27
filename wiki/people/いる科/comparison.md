@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# いる科 · Follow citations upstream · 沿引文追溯原文
+# いる科 — Follow citations upstream · 沿引文追溯原文
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [いる科](README.md) · [Samuel Zhang](../samuel-zhang/README.md)
 
@@ -15,7 +15,7 @@
 
 いる科 將圖書資訊學的查找方法融入 imozuru，沿引文回溯原文，再把搜尋過程整理成讀者可查閱的報告。
 
-## Compared with Samuel Zhang · 與 Samuel Zhang 的作品比較
+## Compared with Samuel Zhang — 與 Samuel Zhang 的作品比較
 
 **SamuelZ12/research-sources**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**いる科 · Follow citations upstream · 沿引文追溯原文**
+**いる科 — Follow citations upstream · 沿引文追溯原文**
 
 Trace one statistic from a review article. Check that each intermediate citation is recorded and the earliest accessible source contains the figure.
 
 追查一篇綜述中的統計數字，核對每一層轉引都有紀錄，並確認最早能取得的來源確實包含該數字。
 
-**Samuel Zhang · Verify research links · 核對研究連結**
+**Samuel Zhang — Verify research links · 核對研究連結**
 
 Compare a public talk with a discussion of it. Verify each cited link opens the intended item and missing material is labeled explicitly.
 

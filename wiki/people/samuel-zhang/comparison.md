@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Samuel Zhang · Verify research links · 核對研究連結
+# Samuel Zhang — Verify research links · 核對研究連結
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Samuel Zhang](README.md) · [Neo Reid](../neo-reid/README.md)
 
@@ -15,7 +15,7 @@ Samuel Zhang’s research tool returns a consistent record for each lookup and d
 
 Samuel Zhang 的研究工具會以一致格式記錄每次查詢，並把無法取得的資料和成功結果分開標示。
 
-## Compared with Neo Reid · 與 Neo Reid 的作品比較
+## Compared with Neo Reid — 與 Neo Reid 的作品比較
 
 **Panniantong/Agent-Reach**
 
@@ -50,13 +50,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Samuel Zhang · Verify research links · 核對研究連結**
+**Samuel Zhang — Verify research links · 核對研究連結**
 
 Compare a public talk with a discussion of it. Verify each cited link opens the intended item and missing material is labeled explicitly.
 
 比對一場公開演講和相關討論，逐一確認引用連結指向正確內容，缺少的材料也標示清楚。
 
-**Neo Reid · Read across platforms · 跨平台閱讀公開資料**
+**Neo Reid — Read across platforms · 跨平台閱讀公開資料**
 
 Pick a public software release. Match a demo video to a release post and note which claims appear in only one source.
 

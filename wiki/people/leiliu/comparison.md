@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# LeiLiu · Specify illustration styles · 指定手繪風格
+# LeiLiu — Specify illustration styles · 指定手繪風格
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [LeiLiu](README.md) · [韦恩 Vane](../韦恩-vane/README.md)
 
@@ -15,7 +15,7 @@ LeiLiu organizes hand-drawn styles as numbered recipes that turn an illustration
 
 LeiLiu 將手繪風格編號整理，依插畫需求產生提示詞，或輸出附參考圖的結構化請求。
 
-## Compared with 韦恩 Vane · 與 韦恩 Vane 的作品比較
+## Compared with 韦恩 Vane — 與 韦恩 Vane 的作品比較
 
 **VaneAi888/vane-gpt-image-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**LeiLiu · Specify illustration styles · 指定手繪風格**
+**LeiLiu — Specify illustration styles · 指定手繪風格**
 
 Describe one park map in crayon and ink styles. Check that the prompt changes the medium and preserves the same landmarks and aspect ratio.
 
 分別用蠟筆與水墨風格描述同一張公園地圖，檢查兩份提示詞是否只改變媒材，並保留地標與長寬比。
 
-**韦恩 Vane · Create a reaction sticker set · 製作反應貼圖組**
+**韦恩 Vane — Create a reaction sticker set · 製作反應貼圖組**
 
 Use a self-drawn mascot to make three reaction stickers. Verify that each expression is distinct while the character’s proportions remain consistent.
 

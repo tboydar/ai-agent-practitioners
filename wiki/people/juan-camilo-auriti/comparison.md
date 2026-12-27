@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Juan Camilo Auriti · Assess search readiness · 評估搜尋可讀性
+# Juan Camilo Auriti — Assess search readiness · 評估搜尋可讀性
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Juan Camilo Auriti](README.md) · [Zubair Trabzada](../zubair-trabzada/README.md)
 
@@ -15,7 +15,7 @@ Juan Camilo Auriti’s GEO Optimizer scores technical readiness for AI search us
 
 Juan Camilo Auriti 的 GEO Optimizer 從爬蟲存取條件、結構化資料等線索，評估網站供 AI 搜尋讀取的準備程度。
 
-## Compared with Zubair Trabzada · 與 Zubair Trabzada 的作品比較
+## Compared with Zubair Trabzada — 與 Zubair Trabzada 的作品比較
 
 **zubair-trabzada/geo-seo-claude**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Juan Camilo Auriti · Assess search readiness · 評估搜尋可讀性**
+**Juan Camilo Auriti — Assess search readiness · 評估搜尋可讀性**
 
 Add product markup to a test page and compare both reports. Check that the newly detected markup has evidence on the page.
 
 替測試頁補上商品標記後，比對兩份報告。回到頁面核實新辨識出的結構化資料。
 
-**Zubair Trabzada · Assess citation readiness · 評估內容可引用性**
+**Zubair Trabzada — Assess citation readiness · 評估內容可引用性**
 
 Compare two versions of a help page, one with a direct answer near the top. Check which passages the assessment identifies and keep any prediction separate from observed citations.
 

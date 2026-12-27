@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# balance · Verify a CAD revision · 核對 CAD 改圖結果
+# balance — Verify a CAD revision · 核對 CAD 改圖結果
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [balance](README.md) · [earthtojake](../earthtojake/README.md)
 
@@ -15,7 +15,7 @@ balance combines desktop CAD automation with previews and drawing checks so that
 
 balance 將桌面 CAD 自動化搭配執行預覽與圖面檢查，讓使用者在工具執行後能檢視實際模型。
 
-## Compared with earthtojake · 與 earthtojake 的作品比較
+## Compared with earthtojake — 與 earthtojake 的作品比較
 
 **earthtojake/text-to-cad**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**balance · Verify a CAD revision · 核對 CAD 改圖結果**
+**balance — Verify a CAD revision · 核對 CAD 改圖結果**
 
 Change the width of a bookshelf in a sample drawing. Compare the revised model with the dimension label and confirm shelf spacing stays unchanged.
 
 在範例圖面調整書架寬度，比對修改後的模型與尺寸標註，確認層板間距維持不變。
 
-**earthtojake · Check model dimensions · 核對模型尺寸**
+**earthtojake — Check model dimensions · 核對模型尺寸**
 
 Specify a desk tray with two compartments. Change the overall width and verify that the drawing and model agree on both the width and divider position.
 

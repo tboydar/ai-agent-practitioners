@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# MC Dean · Choose a design method · 挑選設計方法
+# MC Dean — Choose a design method · 挑選設計方法
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [MC Dean](README.md) · [Trystan Sarrade](../trystan-sarrade/README.md)
 
@@ -15,7 +15,7 @@ MC Dean organizes design skills by the situation a designer faces and flags pair
 
 MC Dean 依設計師遇到的情境編排技能索引，並標出容易混淆的技能組合。
 
-## Compared with Trystan Sarrade · 與 Trystan Sarrade 的作品比較
+## Compared with Trystan Sarrade — 與 Trystan Sarrade 的作品比較
 
 **Trystan-SA/product-engineer-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**MC Dean · Choose a design method · 挑選設計方法**
+**MC Dean — Choose a design method · 挑選設計方法**
 
 Start with three user interview notes. Check that the chosen skill turns observations into findings before proposing a screen redesign.
 
 從三份使用者訪談筆記開始，檢查選用的技能是否先把觀察整理成研究發現，再提出畫面改版建議。
 
-**Trystan Sarrade · Measure a user journey · 量測使用者操作流程**
+**Trystan Sarrade — Measure a user journey · 量測使用者操作流程**
 
 Set a four-click limit for inviting a teammate. Walk through the flow and check whether a newly added confirmation exceeds that limit.
 

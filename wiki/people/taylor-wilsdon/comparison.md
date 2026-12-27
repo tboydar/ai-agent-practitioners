@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Taylor Wilsdon · Connect events and documents · 連結活動與文件
+# Taylor Wilsdon — Connect events and documents · 連結活動與文件
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Taylor Wilsdon](README.md) · [Dmitrii Korotovskii](../dmitrii-korotovskii/README.md)
 
@@ -15,7 +15,7 @@ Taylor Wilsdon’s Google Workspace MCP connects calendars, documents and other 
 
 Taylor Wilsdon 的 Google Workspace MCP 串接行事曆、文件與其他協作服務，方便追查預定會議和工作資料之間的關聯。
 
-## Compared with Dmitrii Korotovskii · 與 Dmitrii Korotovskii 的作品比較
+## Compared with Dmitrii Korotovskii — 與 Dmitrii Korotovskii 的作品比較
 
 **korotovsky/slack-mcp-server**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Taylor Wilsdon · Connect events and documents · 連結活動與文件**
+**Taylor Wilsdon — Connect events and documents · 連結活動與文件**
 
 Create a fictional meeting brief from a sample event and agenda. Verify the date, title and document reference without sending invitations.
 
 以範例活動和議程整理虛構會議摘要，核對日期、標題和文件連結，全程不寄出邀請。
 
-**Dmitrii Korotovskii · Recover a chat decision · 還原對話中的決策**
+**Dmitrii Korotovskii — Recover a chat decision · 還原對話中的決策**
 
 Use a test channel with an initial proposal and a later correction. Check whether a short summary cites the correction and its date.
 

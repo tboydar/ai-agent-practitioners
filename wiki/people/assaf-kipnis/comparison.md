@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Assaf Kipnis · Learn by listening · 用短音訊學習
+# Assaf Kipnis — Learn by listening · 用短音訊學習
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Assaf Kipnis](README.md) · [Zara Zhang](../zara-zhang/README.md)
 
@@ -15,7 +15,7 @@ Assaf Kipnis designs Claudemy around a brief listening session. Each audio lesso
 
 Assaf Kipnis 設計的 Claudemy 把課程拆成短音訊，每堂課都搭配一個小練習和一條方便記住的原則。
 
-## Compared with Zara Zhang · 與 Zara Zhang 的作品比較
+## Compared with Zara Zhang — 與 Zara Zhang 的作品比較
 
 **zarazhangrui/codebase-to-course**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Assaf Kipnis · Learn by listening · 用短音訊學習**
+**Assaf Kipnis — Learn by listening · 用短音訊學習**
 
 Ask for a course on negotiation. After one lesson, write a sentence you could try in a meeting and explain which rule it applies.
 
 以談判為題製作課程。聽完一課後寫下一句開會時能試用的話，說明它運用哪條原則。
 
-**Zara Zhang · Teach from source code · 用原始碼教學**
+**Zara Zhang — Teach from source code · 用原始碼教學**
 
 Generate a lesson about a small app’s routing code. Answer one quiz question from the displayed snippet and verify it against the original file.
 

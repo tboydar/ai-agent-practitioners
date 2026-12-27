@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# feder-cr · Distinguish browser packages · 辨別同名瀏覽器套件
+# feder-cr — Distinguish browser packages · 辨別同名瀏覽器套件
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [feder-cr](README.md) · [Bryan Lackey](../bryan-lackey/README.md)
 
@@ -15,7 +15,7 @@ feder-cr is the plugin author credited by the Playwright MCP project under oss-i
 
 oss-invisible 旗下 Playwright MCP 專案的外掛作者欄列出 feder-cr。資訊檔能協助區分這個整合與其他名稱相近的瀏覽器套件。
 
-## Compared with Bryan Lackey · 與 Bryan Lackey 的作品比較
+## Compared with Bryan Lackey — 與 Bryan Lackey 的作品比較
 
 **lackeyjb/playwright-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**feder-cr · Distinguish browser packages · 辨別同名瀏覽器套件**
+**feder-cr — Distinguish browser packages · 辨別同名瀏覽器套件**
 
 Review two catalog entries on paper. Record the publisher, author field and license separately before deciding whether they describe the same project.
 
 在紙上比對兩筆目錄資料，分開記錄發布者、作者欄和授權條款，再判斷是否為同一個專案。
 
-**Bryan Lackey · Test form submission · 測試表單送出**
+**Bryan Lackey — Test form submission · 測試表單送出**
 
 Submit a test form with an empty required field, then fill it in. Verify that the warning clears and exactly one confirmation appears.
 

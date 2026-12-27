@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Claire Novotny · Route a .NET question · 分派 .NET 問題
+# Claire Novotny — Route a .NET question · 分派 .NET 問題
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Claire Novotny](README.md) · [Aaron Stannard](../aaron-stannard/README.md)
 
@@ -15,7 +15,7 @@ Claire Novotny is credited in the dotnet-artisan marketplace. The collection sep
 
 dotnet-artisan 市集資料列出 Claire Novotny。這套工具將任務分派技能和 Blazor、MAUI 等領域的專業代理分開。
 
-## Compared with Aaron Stannard · 與 Aaron Stannard 的作品比較
+## Compared with Aaron Stannard — 與 Aaron Stannard 的作品比較
 
 **Aaronontheweb/dotnet-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Claire Novotny · Route a .NET question · 分派 .NET 問題**
+**Claire Novotny — Route a .NET question · 分派 .NET 問題**
 
 Present a mobile display bug and a server validation bug. Check that each review cites the relevant layer of the application.
 
 分別提供手機顯示和伺服器驗證問題，確認兩份審查都指出了對應的應用層。
 
-**Aaron Stannard · Test connected services · 測試服務整合**
+**Aaron Stannard — Test connected services · 測試服務整合**
 
 Connect a sample order service to a test mailbox. Place one order and verify that exactly one confirmation arrives with the right number.
 

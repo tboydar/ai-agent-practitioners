@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Cola · Audit changed sentences · 逐句核對改動
+# Cola — Audit changed sentences · 逐句核對改動
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Cola](README.md) · [Lazy Learner](../lazy-learner/README.md)
 
@@ -15,7 +15,7 @@ Cola is credited on renwei-writing, which pairs a checklist for edited sentences
 
 Cola 是 renwei-writing 的共同署名者。這套方法用清單逐句檢查改動，並把一次改稿失敗的前後版本並列比較。
 
-## Compared with Lazy Learner · 與 Lazy Learner 的作品比較
+## Compared with Lazy Learner — 與 Lazy Learner 的作品比較
 
 **LifelongLazyLearner/qu-ai-wei**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Cola · Audit changed sentences · 逐句核對改動**
+**Cola — Audit changed sentences · 逐句核對改動**
 
 Polish a dictated paragraph and mark the changed lines. Compare each against the transcript for new judgments the speaker never made.
 
 潤飾一段口述文字並標出改動，逐句對照逐字稿，找出講者沒說過的評斷。
 
-**Lazy Learner · Tighten formal Chinese · 精簡正式中文**
+**Lazy Learner — Tighten formal Chinese · 精簡正式中文**
 
 Shorten a formal progress report. Verify every quantity and deadline survives and the result still reads like an official update.
 

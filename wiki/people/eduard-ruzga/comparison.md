@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Eduard Ruzga · Search a local workspace · 搜尋本機工作區
+# Eduard Ruzga — Search a local workspace · 搜尋本機工作區
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Eduard Ruzga](README.md) · [J. Gravelle](../j-gravelle/README.md)
 
@@ -15,7 +15,7 @@ Eduard Ruzga’s Desktop Commander brings file search, editing and terminal work
 
 Eduard Ruzga 的 Desktop Commander 把檔案搜尋、編輯和終端機操作帶進代理對話。開始時可以先區分搜尋命中的檔案和真正需要修改的檔案。
 
-## Compared with J. Gravelle · 與 J. Gravelle 的作品比較
+## Compared with J. Gravelle — 與 J. Gravelle 的作品比較
 
 **jgravelle/jcodemunch-mcp**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Eduard Ruzga · Search a local workspace · 搜尋本機工作區**
+**Eduard Ruzga — Search a local workspace · 搜尋本機工作區**
 
 Find a repeated heading in a sample folder. Ask for a list of matching paths and verify that a similarly named unrelated document stays untouched.
 
 在範例資料夾查找重複標題，核對命中路徑清單，確認名稱相近的無關文件維持原樣。
 
-**J. Gravelle · Locate a named symbol · 定位具名符號**
+**J. Gravelle — Locate a named symbol · 定位具名符號**
 
 Look up a method whose name appears in two classes. Verify the enclosing class and compare the returned body with the definition.
 

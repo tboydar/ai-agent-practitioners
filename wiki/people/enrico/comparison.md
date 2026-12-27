@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Enrico · Trace an MCP interaction · 追蹤 MCP 互動
+# Enrico — Trace an MCP interaction · 追蹤 MCP 互動
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Enrico](README.md) · [Shaun Smith](../shaun-smith/README.md)
 
@@ -15,7 +15,7 @@ Enrico is among the people credited for mcp-use. Its agent and server components
 
 Enrico 共同署名 mcp-use。從這套框架的代理端和伺服器端，可以分別檢視一次請求與工具互動的過程。
 
-## Compared with Shaun Smith · 與 Shaun Smith 的作品比較
+## Compared with Shaun Smith — 與 Shaun Smith 的作品比較
 
 **evalstate/fast-agent**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Enrico · Trace an MCP interaction · 追蹤 MCP 互動**
+**Enrico — Trace an MCP interaction · 追蹤 MCP 互動**
 
 Try a fictional train timetable. Trace a station name from the user’s question to the tool request and back to the displayed result.
 
 用虛構火車時刻表試做，追蹤站名如何從提問進入工具請求，再出現在查詢結果。
 
-**Shaun Smith · Compare agent configurations · 比較代理設定**
+**Shaun Smith — Compare agent configurations · 比較代理設定**
 
 Ask two configurations to classify the same five notes. Record which labels changed and whether both runs returned five answers.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Huang Yuhong · Index imaging research documents · 編排影像研究文件
+# Huang Yuhong — Index imaging research documents · 編排影像研究文件
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Huang Yuhong](README.md) · [Rongsheng Wang](../rongsheng-wang/README.md)
 
@@ -15,7 +15,7 @@ Huang Yuhong co-authored a radiology research collection whose index separates s
 
 Huang Yuhong 共同編寫的醫學影像研究資源集，在索引中分列研究紀錄、投稿和審閱資料。
 
-## Compared with Rongsheng Wang · 與 Rongsheng Wang 的作品比較
+## Compared with Rongsheng Wang — 與 Rongsheng Wang 的作品比較
 
 **FreedomIntelligence/OpenClaw-Medical-Skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Huang Yuhong · Index imaging research documents · 編排影像研究文件**
+**Huang Yuhong — Index imaging research documents · 編排影像研究文件**
 
 Prepare a reading list from the public index. Check that each title links to the intended document and includes its stated scope.
 
 依公開索引編製閱讀清單，逐一核對標題連結與文件所述範圍。
 
-**Rongsheng Wang · Check medical catalog counts · 核對醫學目錄筆數**
+**Rongsheng Wang — Check medical catalog counts · 核對醫學目錄筆數**
 
 Choose a category for a library guide. Compare the summary count with the entries listed and note any discrepancy.
 

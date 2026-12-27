@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Adrian Punk · Derive a cover palette · 擷取封面配色
+# Adrian Punk — Derive a cover palette · 擷取封面配色
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Adrian Punk](README.md) · [南鸢 nuyoah](../南鸢-nuyoah/README.md)
 
@@ -15,7 +15,7 @@ Adrian Punk’s visual collection includes a video cover workflow that samples f
 
 Adrian Punk 的視覺工具組有一套影片封面流程，會從肖像擷取四種顏色，並把人物從背景中分離。
 
-## Compared with 南鸢 nuyoah · 與 南鸢 nuyoah 的作品比較
+## Compared with 南鸢 nuyoah — 與 南鸢 nuyoah 的作品比較
 
 **nuyoah-ai-works/nuyoah-xiezhen-prompt**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Adrian Punk · Derive a cover palette · 擷取封面配色**
+**Adrian Punk — Derive a cover palette · 擷取封面配色**
 
 Use your own portrait for a personal cover. Compare the palette with the original and inspect the cutout around the hair.
 
 用自己的肖像試做個人封面，對照原圖配色，再放大檢查髮絲邊緣的去背效果。
 
-**南鸢 nuyoah · Plan a portrait series · 規劃系列人像**
+**南鸢 nuyoah — Plan a portrait series · 規劃系列人像**
 
 Use an authorized portrait to draft two shot descriptions. Check that both preserve the subject’s features while specifying different gestures.
 

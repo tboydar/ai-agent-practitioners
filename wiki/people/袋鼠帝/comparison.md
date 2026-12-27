@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# 袋鼠帝 · Extract a workshop method · 提取工作坊方法
+# 袋鼠帝 — Extract a workshop method · 提取工作坊方法
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [袋鼠帝](README.md) · [Virgilio Junior](../virgilio-junior/README.md)
 
@@ -15,7 +15,7 @@
 
 袋鼠帝開發的倉頡技能將書籍、長影片與 Podcast 裡介紹的方法整理成代理能套用到新素材的指引。
 
-## Compared with Virgilio Junior · 與 Virgilio Junior 的作品比較
+## Compared with Virgilio Junior — 與 Virgilio Junior 的作品比較
 
 **virgiliojr94/book-to-skill**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**袋鼠帝 · Extract a workshop method · 提取工作坊方法**
+**袋鼠帝 — Extract a workshop method · 提取工作坊方法**
 
 Use your own workshop transcript to extract a critique method. Apply it to a new draft and check that every step can be traced back to the workshop.
 
 用自己工作坊的逐字稿整理一套評稿方法，拿新稿件試用，逐步核對是否都有課堂內容作為依據。
 
-**Virgilio Junior · Consult rules by chapter · 依章節查詢準則**
+**Virgilio Junior — Consult rules by chapter · 依章節查詢準則**
 
 Use a handbook you wrote with an exception in chapter three. Ask when the exception applies and verify that the answer points to that chapter.
 

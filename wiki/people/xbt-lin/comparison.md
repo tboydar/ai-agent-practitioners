@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Xbt Lin · Compare research assumptions · 比較研究假設
+# Xbt Lin — Compare research assumptions · 比較研究假設
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Xbt Lin](README.md) · [Ahmet Taner Atila](../ahmet-taner-atila/README.md)
 
@@ -15,7 +15,7 @@ Xbt Lin’s AI Berkshire organizes company research around several published app
 
 Xbt Lin 的 AI Berkshire 參考多種公開的企業研究思路，整理公司資料。閱讀時可以把原始數字和研究者的解讀分開。
 
-## Compared with Ahmet Taner Atila · 與 Ahmet Taner Atila 的作品比較
+## Compared with Ahmet Taner Atila — 與 Ahmet Taner Atila 的作品比較
 
 **atilaahmettaner/tradingmcp**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Xbt Lin · Compare research assumptions · 比較研究假設**
+**Xbt Lin — Compare research assumptions · 比較研究假設**
 
 Give two readers the same fictional annual report. Highlight each claim that depends on an assumption and identify the corresponding source table.
 
 給兩位讀者相同的虛構年報，標出依賴假設的論點，再找出對應的來源表格。
 
-**Ahmet Taner Atila · Check market data provenance · 核對市場資料出處**
+**Ahmet Taner Atila — Check market data provenance · 核對市場資料出處**
 
 Compare two historical sample quotes. Check that their units and timestamps match before describing any difference.
 

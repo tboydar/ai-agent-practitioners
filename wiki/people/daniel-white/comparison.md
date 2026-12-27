@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Daniel White · Rotate layered pixel art · 旋轉分層像素圖
+# Daniel White — Rotate layered pixel art · 旋轉分層像素圖
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Daniel White](README.md) · [0xfunky](../0xfunky/README.md)
 
@@ -15,7 +15,7 @@ Daniel White uses four pixel-art views to build stacked sprite layers that give 
 
 Daniel White 以四個視角的像素圖製作堆疊式精靈圖層，讓物件旋轉時呈現立體感。
 
-## Compared with 0xfunky · 與 0xfunky 的作品比較
+## Compared with 0xfunky — 與 0xfunky 的作品比較
 
 **0x0funky/agent-sprite-forge**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Daniel White · Rotate layered pixel art · 旋轉分層像素圖**
+**Daniel White — Rotate layered pixel art · 旋轉分層像素圖**
 
 Use four drawings of an original toy bus. Rotate the sprite through a full turn and check that its wheels and windows stay aligned.
 
 提供自創玩具巴士的四面圖，將精靈圖完整轉一圈，確認輪子和車窗的位置持續對齊。
 
-**0xfunky · Animate a game sprite · 製作遊戲角色動畫**
+**0xfunky — Animate a game sprite · 製作遊戲角色動畫**
 
 Start with your own robot sketch and request idle and walk cycles. Compare the frame where each loop restarts to check for jumps in size or position.
 

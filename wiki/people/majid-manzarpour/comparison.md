@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Majid Manzarpour · Replay a browser game test · 重現網頁遊戲測試
+# Majid Manzarpour — Replay a browser game test · 重現網頁遊戲測試
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Majid Manzarpour](README.md) · [Betsy](../betsy/README.md)
 
@@ -15,7 +15,7 @@ Majid Manzarpour pairs a Three.js game starter with seeded randomness and Playwr
 
 Majid Manzarpour 的 Three.js 遊戲範本搭配固定亂數種子與 Playwright 測試，讓同一場測試可以重現。
 
-## Compared with Betsy · 與 Betsy 的作品比較
+## Compared with Betsy — 與 Betsy 的作品比較
 
 **Besty0728/Unity-Skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Majid Manzarpour · Replay a browser game test · 重現網頁遊戲測試**
+**Majid Manzarpour — Replay a browser game test · 重現網頁遊戲測試**
 
 Run a simple coin collection scene twice with the same seed and inputs. Compare the starting positions and final score.
 
 以相同種子和操作重跑兩次簡單的金幣收集場景，比對金幣初始位置與最終分數。
 
-**Betsy · Repeat Unity scene edits · 批次編輯 Unity 場景**
+**Betsy — Repeat Unity scene edits · 批次編輯 Unity 場景**
 
 Arrange five cubes in a sample scene. Save and reopen it to verify the spacing and confirm that the camera has stayed in place.
 

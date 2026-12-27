@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Sam Yost · Loop a transparent icon · 循環播放透明圖示
+# Sam Yost — Loop a transparent icon · 循環播放透明圖示
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Sam Yost](README.md) · [HRuiCcc](../hruiccc/README.md)
 
@@ -15,7 +15,7 @@ Sam Yost packages an animated 3D icon as a transparent WebP. The loop is meant t
 
 Sam Yost 把循環播放的 3D 圖示做成透明背景的 WebP，方便直接放進應用程式介面。
 
-## Compared with HRuiCcc · 與 HRuiCcc 的作品比較
+## Compared with HRuiCcc — 與 HRuiCcc 的作品比較
 
 **HRuiCcc/RuiC-card-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Sam Yost · Loop a transparent icon · 循環播放透明圖示**
+**Sam Yost — Loop a transparent icon · 循環播放透明圖示**
 
 Place a spinning compass on light and dark cards. Look for a fringe around its edge and a jump at the loop boundary.
 
 將旋轉指南針放在深淺兩種卡面上，檢查邊緣是否有色邊，循環銜接時是否跳動。
 
-**HRuiCcc · Tilt a layered card · 傾斜查看分層卡面**
+**HRuiCcc — Tilt a layered card · 傾斜查看分層卡面**
 
 Try an original lighthouse card. Tilt it both ways and check that the title stays legible as the foil moves.
 

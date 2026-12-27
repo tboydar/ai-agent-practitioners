@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Ivan Morgillo · Check Android layouts · 檢查 Android 版面
+# Ivan Morgillo — Check Android layouts · 檢查 Android 版面
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Ivan Morgillo](README.md) · [Justin Wetch](../justin-wetch/README.md)
 
@@ -15,7 +15,7 @@ Ivan Morgillo translates Material 3 guidance into Jetpack Compose choices for th
 
 Ivan Morgillo 把 Material 3 設計準則整理成 Jetpack Compose 的主題設定、導覽配置與螢幕邊界處理方式。
 
-## Compared with Justin Wetch · 與 Justin Wetch 的作品比較
+## Compared with Justin Wetch — 與 Justin Wetch 的作品比較
 
 **justinwetch/HIGAgentSkills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Ivan Morgillo · Check Android layouts · 檢查 Android 版面**
+**Ivan Morgillo — Check Android layouts · 檢查 Android 版面**
 
 Preview a settings screen on a phone and tablet. Check that navigation adapts and the bottom control clears the system bar.
 
 分別在手機與平板預覽設定頁，確認導覽配置會隨螢幕調整，底部控制項也不會被系統列遮住。
 
-**Justin Wetch · Compare Apple guidelines · 比對 Apple 準則**
+**Justin Wetch — Compare Apple guidelines · 比對 Apple 準則**
 
 Review the same toolbar on iPhone and iPad. Check each recommendation cites the relevant platform guidance and identifies the affected control.
 

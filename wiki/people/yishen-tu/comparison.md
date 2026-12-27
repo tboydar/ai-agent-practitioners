@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Yishen Tu · Work inside an Obsidian vault · 在 Obsidian 裡協作
+# Yishen Tu — Work inside an Obsidian vault · 在 Obsidian 裡協作
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Yishen Tu](README.md) · [Steph Ango](../steph-ango/README.md)
 
@@ -15,7 +15,7 @@ Yishen Tu’s Claudian embeds coding agents inside Obsidian. The vault becomes t
 
 Yishen Tu 的 Claudian 把程式代理放進 Obsidian，以筆記庫作為工作目錄，讓作者編輯筆記時能就地與代理合作。
 
-## Compared with Steph Ango · 與 Steph Ango 的作品比較
+## Compared with Steph Ango — 與 Steph Ango 的作品比較
 
 **obsidianmd/obsidian-skills**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Yishen Tu · Work inside an Obsidian vault · 在 Obsidian 裡協作**
+**Yishen Tu — Work inside an Obsidian vault · 在 Obsidian 裡協作**
 
 Use a test vault with two linked notes. Ask for a short index and verify that each link opens its intended note.
 
 在測試筆記庫放入兩篇互連筆記，請代理做一份簡短索引，逐一確認連結能開啟正確內容。
 
-**Steph Ango · Link notes on a canvas · 在白板串連筆記**
+**Steph Ango — Link notes on a canvas · 在白板串連筆記**
 
 Place three project notes on a canvas and group two of them. Reopen the board in Obsidian to check the grouping and open each linked note.
 

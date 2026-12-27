@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# James Zhang · Map a legacy gateway · 整理舊版閘道架構
+# James Zhang — Map a legacy gateway · 整理舊版閘道架構
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [James Zhang](README.md) · [fjm2u](../fjm2u/README.md)
 
@@ -15,15 +15,15 @@ James Zhang’s archived MetaMCP combined an aggregator, middleware and a gatewa
 
 James Zhang 的 MetaMCP 已封存。這個專案將彙整、中介處理和閘道整合在一起，適合用來理解單一端點背後的分工。
 
-## Compared with fjm2u · 與 fjm2u 的作品比較
+## Compared with fjm2u — 與 fjm2u 的作品比較
 
 **mcp-router/mcp-router**
 
 [Plugin #340 · mcp-router](../../rankings/plugins.md) · archived / 已封存
 
-fjm2u is the package credit for MCP Router. Its support notice separates the final desktop release from cloud features that have ceased operating.
+fjm2u is the package credit for MCP Router. The repository is archived; its support notice separates the final desktop release from cloud features that have ceased operating.
 
-MCP Router 的套件署名為 fjm2u。停止支援公告分別說明最後一版桌面軟體與已停止運作的雲端功能。
+MCP Router 的套件署名為 fjm2u。專案已封存；停止支援公告分別說明最後一版桌面軟體與已停止運作的雲端功能。
 
 ### How to choose · 怎麼選
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**James Zhang · Map a legacy gateway · 整理舊版閘道架構**
+**James Zhang — Map a legacy gateway · 整理舊版閘道架構**
 
 Draw a dependency map from the archived documentation. Distinguish the original services from the gateway that grouped them.
 
 依封存文件畫出相依圖，分別標示原始服務和彙整服務的閘道。
 
-**fjm2u · Check retired desktop support · 核對桌面版支援期限**
+**fjm2u — Check retired desktop support · 核對桌面版支援期限**
 
 Audit an old setup guide. Mark every step that assumes a hosted service and cite the dated support notice beside it.
 

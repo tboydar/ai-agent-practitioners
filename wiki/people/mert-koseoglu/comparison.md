@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Mert Köseoğlu · Find one line in a log · 從長紀錄查出關鍵一行
+# Mert Köseoğlu — Find one line in a log · 從長紀錄查出關鍵一行
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Mert Köseoğlu](README.md) · [Alex Newman](../alex-newman/README.md)
 
@@ -23,7 +23,7 @@ Mert Köseoğlu first used Context Mode in his own Claude Code sessions to keep 
 
 Mert Köseoğlu 最初在自己的 Claude Code 工作階段使用 Context Mode，避免大量工具輸出占滿上下文。
 
-## Compared with Alex Newman · 與 Alex Newman 的作品比較
+## Compared with Alex Newman — 與 Alex Newman 的作品比較
 
 **thedotmack/claude-mem**
 
@@ -52,13 +52,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Mert Köseoğlu · Find one line in a log · 從長紀錄查出關鍵一行**
+**Mert Köseoğlu — Find one line in a log · 從長紀錄查出關鍵一行**
 
 Use a synthetic build log with one known failure. Ask for the failed step and check the returned line against the full log.
 
 在模擬建置紀錄放進一個已知錯誤，詢問失敗步驟，再將取回的那一行與完整紀錄比對。
 
-**Alex Newman · Recall yesterday’s decision · 找回昨天的決策**
+**Alex Newman — Recall yesterday’s decision · 找回昨天的決策**
 
 Record why a test uses a fixed date. Start a new session and compare the reason it recalls with the original note.
 

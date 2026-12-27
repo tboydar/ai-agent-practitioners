@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Jalaaldeen · Tighten everyday copy · 精簡日常文案
+# Jalaaldeen — Tighten everyday copy · 精簡日常文案
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Jalaaldeen](README.md) · [Siqi Chen](../siqi-chen/README.md)
 
@@ -15,7 +15,7 @@ Jalaaldeen applies writing constraints across short copy, emails and longer draf
 
 Jalaaldeen 將寫作規則套用到短文案、電子郵件和長稿，處理制式開場與反覆出現的句型。
 
-## Compared with Siqi Chen · 與 Siqi Chen 的作品比較
+## Compared with Siqi Chen — 與 Siqi Chen 的作品比較
 
 **blader/humanizer**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Jalaaldeen · Tighten everyday copy · 精簡日常文案**
+**Jalaaldeen — Tighten everyday copy · 精簡日常文案**
 
 Revise a launch email with three generic promises. Check that the release date survives and each remaining claim names a real change.
 
 改寫一封塞了三句空泛承諾的發布通知，確認日期沒變，每項保留的說法都指向實際改動。
 
-**Siqi Chen · Edit from a voice sample · 依語氣樣本改稿**
+**Siqi Chen — Edit from a voice sample · 依語氣樣本改稿**
 
 Supply an announcement and a past newsletter. Compare how the opening reads, then confirm that the launch date and quoted customer comment remain intact.
 

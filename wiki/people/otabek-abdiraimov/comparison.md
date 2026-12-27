@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Otabek Abdiraimov · Simplify dashboard charts · 簡化儀表板圖表
+# Otabek Abdiraimov — Simplify dashboard charts · 簡化儀表板圖表
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Otabek Abdiraimov](README.md) · [Paul Hudson](../paul-hudson/README.md)
 
@@ -15,7 +15,7 @@ Otabek Abdiraimov’s dashboard guidance limits the number of visible chart seri
 
 Otabek Abdiraimov 的儀表板設計指南限制圖表同時顯示的數列，將占比較小的類別合併呈現。
 
-## Compared with Paul Hudson · 與 Paul Hudson 的作品比較
+## Compared with Paul Hudson — 與 Paul Hudson 的作品比較
 
 **twostraws/SwiftUI-Agent-Skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Otabek Abdiraimov · Simplify dashboard charts · 簡化儀表板圖表**
+**Otabek Abdiraimov — Simplify dashboard charts · 簡化儀表板圖表**
 
 Plot sales across twelve regions. Check that the chart stays within six series and the total still matches the source sheet.
 
 試畫十二區的銷售圖表，確認數列不超過六組，加總後仍與原始試算表一致。
 
-**Paul Hudson · Verify VoiceOver behavior · 確認旁白朗讀效果**
+**Paul Hudson — Verify VoiceOver behavior · 確認旁白朗讀效果**
 
 Try a settings screen containing two unlabeled switches. After the review, navigate with VoiceOver to confirm each switch announces its purpose and current state.
 

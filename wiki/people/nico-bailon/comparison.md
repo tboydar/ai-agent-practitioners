@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Nico Bailon · Explain changes in HTML · 用網頁說明變更
+# Nico Bailon — Explain changes in HTML · 用網頁說明變更
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Nico Bailon](README.md) · [tt-a1i](../tt-a1i/README.md)
 
@@ -15,7 +15,7 @@ Nico Bailon’s Visual Explainer turns terminal output, including code differenc
 
 Nico Bailon 的 Visual Explainer 把終端機裡的程式碼差異或計畫比較結果，整理成能在瀏覽器開啟的獨立 HTML 頁面。
 
-## Compared with tt-a1i · 與 tt-a1i 的作品比較
+## Compared with tt-a1i — 與 tt-a1i 的作品比較
 
 **tt-a1i/archify**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Nico Bailon · Explain changes in HTML · 用網頁說明變更**
+**Nico Bailon — Explain changes in HTML · 用網頁說明變更**
 
 Compare a feature plan with a patch that omits one requirement. Verify that the page makes the omission visible beside the completed work.
 
 拿功能計畫比對一份少做一項需求的修改，確認頁面能把缺漏與已完成項目並列呈現。
 
-**tt-a1i · Explore a change path · 探索變更路徑**
+**tt-a1i — Explore a change path · 探索變更路徑**
 
 Diagram a change that routes email through a queue. Follow the new route and verify that the producer, queue and consumer appear in order.
 

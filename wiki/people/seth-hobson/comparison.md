@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Seth Hobson · Select an engineering plugin · 挑選工程外掛
+# Seth Hobson — Select an engineering plugin · 挑選工程外掛
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Seth Hobson](README.md) · [Sio Tou Lai](../sio-tou-lai/README.md)
 
@@ -15,7 +15,7 @@ Seth Hobson organizes engineering work into plugins, agent roles and skills. The
 
 Seth Hobson 透過外掛、代理角色和技能整理工程工作。同一個功能可以同時需要完整工作流程和只負責一項審查的專家。
 
-## Compared with Sio Tou Lai · 與 Sio Tou Lai 的作品比較
+## Compared with Sio Tou Lai — 與 Sio Tou Lai 的作品比較
 
 **lst97/claude-code-sub-agents**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Seth Hobson · Select an engineering plugin · 挑選工程外掛**
+**Seth Hobson — Select an engineering plugin · 挑選工程外掛**
 
 Plan a database change. Identify the workflow that covers the release and the narrower role responsible for reviewing the schema.
 
 規劃一次資料庫變更，找出涵蓋發布的流程，另列負責檢查資料結構的專業角色。
 
-**Sio Tou Lai · Assign a development specialist · 指派開發專家**
+**Sio Tou Lai — Assign a development specialist · 指派開發專家**
 
 Choose roles for a slow query and a confusing filter panel. Check that each reviewer asks for different evidence.
 

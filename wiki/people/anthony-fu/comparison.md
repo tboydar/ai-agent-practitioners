@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Anthony Fu · Review Vue tooling choices · 檢視 Vue 工具選擇
+# Anthony Fu — Review Vue tooling choices · 檢視 Vue 工具選擇
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Anthony Fu](README.md) · [hyf0](../hyf0/README.md)
 
@@ -15,7 +15,7 @@ Anthony Fu’s collection distinguishes personal project conventions from skills
 
 Anthony Fu 的技能集將個人專案慣例與依官方工具文件產生、再加以調整的技能分開編列。
 
-## Compared with hyf0 · 與 hyf0 的作品比較
+## Compared with hyf0 — 與 hyf0 的作品比較
 
 **vuejs-ai/skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Anthony Fu · Review Vue tooling choices · 檢視 Vue 工具選擇**
+**Anthony Fu — Review Vue tooling choices · 檢視 Vue 工具選擇**
 
 Ask for a testing setup for an existing Vue app. Check that the proposed commands match its package manager and that team preferences are identified separately from tool requirements.
 
 請代理替既有 Vue 應用程式規劃測試環境，核對建議指令是否配合現有套件管理工具，並分清團隊偏好與工具要求。
 
-**hyf0 · Test a Vue component · 測試 Vue 元件**
+**hyf0 — Test a Vue component · 測試 Vue 元件**
 
 Use a counter that increments twice per click. Confirm a component test fails before the fix and the browser shows one increment afterward.
 

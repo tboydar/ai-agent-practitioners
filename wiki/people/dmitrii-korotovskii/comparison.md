@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Dmitrii Korotovskii · Recover a chat decision · 還原對話中的決策
+# Dmitrii Korotovskii — Recover a chat decision · 還原對話中的決策
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Dmitrii Korotovskii](README.md) · [Taylor Wilsdon](../taylor-wilsdon/README.md)
 
@@ -15,7 +15,7 @@ Dmitrii Korotovskii’s Slack server lets an agent retrieve authorized conversat
 
 Dmitrii Korotovskii 的 Slack 服務能依日期或訊息筆數讀取有權存取的對話。兩種範圍可能呈現不同的決策脈絡。
 
-## Compared with Taylor Wilsdon · 與 Taylor Wilsdon 的作品比較
+## Compared with Taylor Wilsdon — 與 Taylor Wilsdon 的作品比較
 
 **taylorwilsdon/google_workspace_mcp**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Dmitrii Korotovskii · Recover a chat decision · 還原對話中的決策**
+**Dmitrii Korotovskii — Recover a chat decision · 還原對話中的決策**
 
 Use a test channel with an initial proposal and a later correction. Check whether a short summary cites the correction and its date.
 
 在測試頻道放入提案與後續更正，檢查摘要是否註明更正內容和日期。
 
-**Taylor Wilsdon · Connect events and documents · 連結活動與文件**
+**Taylor Wilsdon — Connect events and documents · 連結活動與文件**
 
 Create a fictional meeting brief from a sample event and agenda. Verify the date, title and document reference without sending invitations.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Hamel Husain · Calibrate a model evaluator · 校準模型評測器
+# Hamel Husain — Calibrate a model evaluator · 校準模型評測器
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Hamel Husain](README.md) · [Lakshya A Agrawal](../lakshya-a-agrawal/README.md)
 
@@ -15,7 +15,7 @@ Hamel Husain co-developed a way to check model-based evaluators against human la
 
 Hamel Husain 共同開發的技能會分開使用不同資料子集，依人工標記核對模型評測器在正例與反例上的表現。
 
-## Compared with Lakshya A Agrawal · 與 Lakshya A Agrawal 的作品比較
+## Compared with Lakshya A Agrawal — 與 Lakshya A Agrawal 的作品比較
 
 **gepa-ai/gepa**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Hamel Husain · Calibrate a model evaluator · 校準模型評測器**
+**Hamel Husain — Calibrate a model evaluator · 校準模型評測器**
 
 Hold out a labeled set of support replies. Compare the evaluator’s decisions with the labels and count missed errors separately from false alarms.
 
 保留一組已標記的客服回覆作為測試集，對照評測結果與人工標記，分開統計漏判和誤報。
 
-**Lakshya A Agrawal · Compare prompt trade-offs · 比較提示詞取捨**
+**Lakshya A Agrawal — Compare prompt trade-offs · 比較提示詞取捨**
 
 Compare prompts for classifying short and long support tickets. Inspect results for both groups and retest the selected prompt on unseen tickets.
 

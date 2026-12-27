@@ -55,3 +55,7 @@
 ```sh
 python3 scripts/wiki.py --check
 ```
+
+## 授權
+
+本站原創 Wiki 文字與編輯內容（含產生頁面與實作練習）採 [Creative Commons 姓名標示 4.0 國際](LICENSE) 授權。`scripts/` 的維護程式碼採 [MIT 授權](LICENSE-CODE)。第三方名稱、專案標題、引用內容、中繼資料與上游榜單仍屬原創作者或來源，依其各自條款使用；詳見 [NOTICE](NOTICE) 與[來源紀錄](raw/README.md)。本專案的授權不重新授權第三方作品。

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Romain Simon · Classify French administrative documents · 分類法國行政文件
+# Romain Simon — Classify French administrative documents · 分類法國行政文件
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Romain Simon](README.md) · [류주임](../류주임/README.md)
 
@@ -15,7 +15,7 @@ Romain Simon organizes French administrative references in Paperasse by professi
 
 Romain Simon 的 Paperasse 依專業角色整理法國行政資料，分別收錄會計與稅務文件。
 
-## Compared with 류주임 · 與 류주임 的作品比較
+## Compared with 류주임 — 與 류주임 的作品比較
 
 **chrisryugj/korean-law-mcp**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Romain Simon · Classify French administrative documents · 分類法國行政文件**
+**Romain Simon — Classify French administrative documents · 分類法國行政文件**
 
 Sort sample invoice and tax document titles by the catalog’s headings. Check that each entry points to the correct French source category.
 
 依目錄標題整理範例發票與稅務文件名稱，確認每筆都連到正確的法文來源分類。
 
-**류주임 · Check a Korean citation · 核對韓國法規引文**
+**류주임 — Check a Korean citation · 核對韓國法規引文**
 
 For a bibliography exercise, match the title and provision number of a sample citation to the public record. Record any date mismatch.
 

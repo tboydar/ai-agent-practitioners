@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# worldwonderer · Playtest a story adaptation · 試玩故事改編
+# worldwonderer — Playtest a story adaptation · 試玩故事改編
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [worldwonderer](README.md) · [Donchitos](../donchitos/README.md)
 
@@ -15,7 +15,7 @@ worldwonderer links a novel’s setting to gameplay and art plans, then calls fo
 
 worldwonderer 先從小說設定規劃玩法與美術，再請沒看過程式碼的新玩家實際試玩。
 
-## Compared with Donchitos · 與 Donchitos 的作品比較
+## Compared with Donchitos — 與 Donchitos 的作品比較
 
 **Donchitos/Claude-Code-Game-Studios**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**worldwonderer · Playtest a story adaptation · 試玩故事改編**
+**worldwonderer — Playtest a story adaptation · 試玩故事改編**
 
 Adapt your own short mystery into one playable scene. Ask a new player to find the clue without help and explain its significance.
 
 以自創推理短篇改編一個可玩的場景，請新玩家在沒有提示下找出線索並說明意義。
 
-**Donchitos · Prototype a game brief · 將遊戲企劃做成原型**
+**Donchitos — Prototype a game brief · 將遊戲企劃做成原型**
 
 Describe an original puzzle about sorting colored tiles. Play a round and confirm that the win condition and restart behavior match the brief.
 

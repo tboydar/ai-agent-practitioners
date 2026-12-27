@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Agrici Daniel · Audit product page coverage · 檢查商品頁涵蓋情形
+# Agrici Daniel — Audit product page coverage · 檢查商品頁涵蓋情形
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Agrici Daniel](README.md) · [Zubair Trabzada](../zubair-trabzada/README.md)
 
@@ -17,7 +17,7 @@ Agrici Daniel 的 Claude SEO 將搜尋引擎能否找到網頁，以及頁面上
 
 **Tools & skills · 工具與技能**　Claude Code, /seo sitemap, /seo schema
 
-## Compared with Zubair Trabzada · 與 Zubair Trabzada 的作品比較
+## Compared with Zubair Trabzada — 與 Zubair Trabzada 的作品比較
 
 **zubair-trabzada/geo-seo-claude**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Agrici Daniel · Audit product page coverage · 檢查商品頁涵蓋情形**
+**Agrici Daniel — Audit product page coverage · 檢查商品頁涵蓋情形**
 
 Use a sample catalog with one product missing from the sitemap and another missing its price markup. Check that the report distinguishes the two gaps by URL.
 
 準備一份商品目錄，讓一項商品漏列於網站地圖，另一項缺少價格標記。確認報告能依網址分別指出兩種缺漏。
 
-**Zubair Trabzada · Assess citation readiness · 評估內容可引用性**
+**Zubair Trabzada — Assess citation readiness · 評估內容可引用性**
 
 Compare two versions of a help page, one with a direct answer near the top. Check which passages the assessment identifies and keep any prediction separate from observed citations.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Sahil Lavingia · Validate a service manually · 用人工服務驗證需求
+# Sahil Lavingia — Validate a service manually · 用人工服務驗證需求
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Sahil Lavingia](README.md) · [Francesco Mistero](../francesco-mistero/README.md)
 
@@ -15,7 +15,7 @@ Sahil Lavingia adapts the sequence in The Minimalist Entrepreneur into skills th
 
 Sahil Lavingia 將 The Minimalist Entrepreneur 的步驟整理成技能，先認識特定社群，再於開發產品前以人工服務驗證需求。
 
-## Compared with Francesco Mistero · 與 Francesco Mistero 的作品比較
+## Compared with Francesco Mistero — 與 Francesco Mistero 的作品比較
 
 **Kappaemme-git/codex-first-customer-finder-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Sahil Lavingia · Validate a service manually · 用人工服務驗證需求**
+**Sahil Lavingia — Validate a service manually · 用人工服務驗證需求**
 
 Bring three requests from a local craft group. Check that the proposal names a recurring problem and describes a small service you could deliver by hand.
 
 提供在地手作社群的三則需求，檢查提案是否指出反覆出現的問題，並提出可以先靠人工交付的小型服務。
 
-**Francesco Mistero · Find early customers · 尋找首批客戶**
+**Francesco Mistero — Find early customers · 尋找首批客戶**
 
 Describe an invoicing app for freelancers. Reject a poor match and check the next report cites relevant needs from independent workers.
 

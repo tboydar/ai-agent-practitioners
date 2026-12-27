@@ -166,7 +166,7 @@
 | [Gaurav Gosain](gaurav-gosain/README.md) | Gaurav-Gosain/tuios | Tile terminal panes for active agents · 將代理的終端機視窗並排顯示 | [Nathan Brake](gaurav-gosain/comparison.md) |
 | [geekcatx](geekcatx/README.md) | gnipbao/story-to-handdrawn-video | Adapt a short story into an illustrated animation · 把短篇故事改編成手繪動畫 | [Alex Greenshpun](geekcatx/comparison.md) |
 | [geekjourney](geekjourney/README.md) | geekjourneyx/md2wechat-skill | Preview a Markdown article for WeChat · 預覽微信文章的 Markdown 排版 | [Jim Liu](geekjourney/comparison.md) |
-| [Gimi（米未可）](gimi-米未可/README.md) | GiMi-Xiaomi/gimi-illustration-skill | Sketch an illustration for a narration · 替旁白構思插圖 | [Jim Liu](gimi-米未可/comparison.md) |
+| [Gimi (米未可)](gimi-米未可/README.md) | GiMi-Xiaomi/gimi-illustration-skill | Sketch an illustration for a narration · 替旁白構思插圖 | [Jim Liu](gimi-米未可/comparison.md) |
 | [Gordon Mickel](gordon-mickel/README.md) | gmickel/flow-next | Take a bug report through review · 從錯誤回報追蹤到程式碼審查 | [Ran Aroussi](gordon-mickel/comparison.md) |
 | [Gu Wenchao](gu-wenchao/README.md) | huang-sir1/radiology-skills | Medical imaging research and manuscript review · 醫學影像研究與稿件審查 | [Dongli He](gu-wenchao/comparison.md) |
 | [Gökay Aydoğan](gokay-aydogan/README.md) | gokayfem/shader-skills | Debug a procedural visual effect in GLSL · 排除 GLSL 程序化視覺效果的問題 | [Dan Greenheck](gokay-aydogan/comparison.md) |
@@ -216,7 +216,7 @@
 | [Jesse Vincent](jesse-vincent/README.md) | obra/superpowers | Turn a design into tested work · 把設計拆成可測試的工作 | [Matt Pocock](jesse-vincent/comparison.md) |
 | [Jiamu](jiamu/README.md) | isjiamu/gzh-design-skill | Format a Markdown draft for WeChat publishing · 將 Markdown 草稿排成適合微信發布的版面 | [geekjourney](jiamu/comparison.md) |
 | [Jiayuan Zhang](jiayuan-zhang/README.md) | multica-ai/andrej-karpathy-skills | Keep a patch focused on its goal · 讓修改範圍符合原先目標 | [Dietrich Gebert](jiayuan-zhang/comparison.md) |
-| [Jim Liu](jim-liu/README.md) | JimLiu/baoyu-skills | Plan illustrations for an article · 規劃文章插圖 | [Gimi（米未可）](jim-liu/comparison.md) |
+| [Jim Liu](jim-liu/README.md) | JimLiu/baoyu-skills | Plan illustrations for an article · 規劃文章插圖 | [Gimi (米未可)](jim-liu/comparison.md) |
 | [Jindřich Šaršon](jindrich-sarson/README.md) | sarsonj/rodokmen-skill | Document Czech family history on a website · 用網站記錄捷克家族史 | [Denis Shiryaev](jindrich-sarson/comparison.md) |
 | [jnMetaCode](jnmetacode/README.md) | jnMetaCode/agency-agents-zh | Choose a Chinese-language specialist role · 挑選中文專家角色 | [Sio Tou Lai](jnmetacode/comparison.md) |
 | [Joan León](joan-leon/README.md) | nucliweb/webperf-snippets | Identify which page elements slow down rendering · 找出拖慢網頁顯示速度的元素 | [Petr Baudis](joan-leon/comparison.md) |

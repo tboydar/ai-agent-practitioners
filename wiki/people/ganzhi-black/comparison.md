@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# ganzhi-black · Check scholarly terminology · 核對學術術語
+# ganzhi-black — Check scholarly terminology · 核對學術術語
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [ganzhi-black](README.md) · [Li Shixiong](../li-shixiong/README.md)
 
@@ -15,7 +15,7 @@ ganzhi-black combines paragraph checks with bilingual terminology references to 
 
 ganzhi-black 把段落檢查與雙語術語對照結合，用來檢視人文論文如何以證據支持論點。
 
-## Compared with Li Shixiong · 與 Li Shixiong 的作品比較
+## Compared with Li Shixiong — 與 Li Shixiong 的作品比較
 
 **lishix520/academic-paper-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**ganzhi-black · Check scholarly terminology · 核對學術術語**
+**ganzhi-black — Check scholarly terminology · 核對學術術語**
 
 Compare a thesis paragraph with its translated abstract. Check that a key term keeps the same meaning and its supporting citation remains attached.
 
 比對論文段落與翻譯摘要，檢查關鍵術語的意思是否一致，佐證引文也要對應正確。
 
-**Li Shixiong · Justify a research gap · 論證研究缺口**
+**Li Shixiong — Justify a research gap · 論證研究缺口**
 
 Supply three texts on free will. Verify the outline cites each position accurately before drafting a response.
 

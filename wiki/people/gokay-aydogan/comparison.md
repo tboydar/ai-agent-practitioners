@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Gökay Aydoğan · Test a GLSL scene · 測試 GLSL 場景
+# Gökay Aydoğan — Test a GLSL scene · 測試 GLSL 場景
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Gökay Aydoğan](README.md) · [Dan Greenheck](../dan-greenheck/README.md)
 
@@ -15,7 +15,7 @@ Gökay Aydoğan’s shader studies pair editable GLSL scenes with a dependency b
 
 Gökay Aydoğan 把可編輯的 GLSL 場景搭配相依項目打包與檢查工具，用於 WebGL2 與 Shadertoy。
 
-## Compared with Dan Greenheck · 與 Dan Greenheck 的作品比較
+## Compared with Dan Greenheck — 與 Dan Greenheck 的作品比較
 
 **dgreenheck/webgpu-claude-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Gökay Aydoğan · Test a GLSL scene · 測試 GLSL 場景**
+**Gökay Aydoğan — Test a GLSL scene · 測試 GLSL 場景**
 
 Change the light direction in a sample landscape. Check the bundled shader renders with the same highlights as the editable version.
 
 改變範例地景的光線方向，確認打包後的著色器呈現與編輯版相同的亮部位置。
 
-**Dan Greenheck · Build WebGPU materials · 製作 WebGPU 材質**
+**Dan Greenheck — Build WebGPU materials · 製作 WebGPU 材質**
 
 Try a material whose color depends on height. Move the test mesh vertically and check that the color changes at the chosen threshold.
 

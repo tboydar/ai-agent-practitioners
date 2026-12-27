@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Kulaxyz · Select reusable lessons · 篩選可重用經驗
+# Kulaxyz — Select reusable lessons · 篩選可重用經驗
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Kulaxyz](README.md) · [daymade](../daymade/README.md)
 
@@ -15,7 +15,7 @@ Kulaxyz distinguishes reusable procedures from one-line corrections and one-off 
 
 Kulaxyz 將可重用流程、單一更正與偶發事件分開處理，讓代理判斷哪些經驗值得保留。
 
-## Compared with daymade · 與 daymade 的作品比較
+## Compared with daymade — 與 daymade 的作品比較
 
 **daymade/claude-code-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Kulaxyz · Select reusable lessons · 篩選可重用經驗**
+**Kulaxyz — Select reusable lessons · 篩選可重用經驗**
 
 Offer a repeatable test procedure and a temporary room change. Check that only the procedure becomes a reusable skill.
 
 提供一套可重複的測試程序和一次臨時會議室異動，確認只有測試程序被整理成技能。
 
-**daymade · Package a reusable skill · 封裝可重用技能**
+**daymade — Package a reusable skill · 封裝可重用技能**
 
 Package a meeting-summary template and test it in a fresh session. Check it asks for missing notes instead of reusing a previous meeting.
 

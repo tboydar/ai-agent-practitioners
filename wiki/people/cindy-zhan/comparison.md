@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Cindy Zhan · Find missing business rules · 找出遺漏的業務規則
+# Cindy Zhan — Find missing business rules · 找出遺漏的業務規則
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Cindy Zhan](README.md) · [Paweł Huryn](../paweł-huryn/README.md)
 
@@ -15,7 +15,7 @@ Cindy Zhan’s research skill helps designers entering an unfamiliar field uncov
 
 Cindy Zhan 的研究技能協助初次接觸某個領域的設計師，找出畫面草稿看不出來的業務規則和相依條件。
 
-## Compared with Paweł Huryn · 與 Paweł Huryn 的作品比較
+## Compared with Paweł Huryn — 與 Paweł Huryn 的作品比較
 
 **phuryn/pm-skills**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Cindy Zhan · Find missing business rules · 找出遺漏的業務規則**
+**Cindy Zhan — Find missing business rules · 找出遺漏的業務規則**
 
 Sketch a room booking form. Ask which cancellations need approval and separate confirmed rules from questions for the venue.
 
 畫出場地預約表單，追問哪些取消情況需要核准，把已確認的規則和待場地方回答的問題分開。
 
-**Paweł Huryn · Map opportunities to experiments · 從機會推導實驗**
+**Paweł Huryn — Map opportunities to experiments · 從機會推導實驗**
 
 Start with users abandoning their first project. Pick one proposed experiment and trace it back through the tree to a specific obstacle from an interview.
 

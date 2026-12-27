@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Lorena A. Barba · Clarify scientific prose · 釐清科學文稿
+# Lorena A. Barba — Clarify scientific prose · 釐清科學文稿
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Lorena A. Barba](README.md) · [Lu Han](../lu-han/README.md)
 
@@ -15,7 +15,7 @@ Lorena A. Barba’s sciwrite examines the verbs and actors in scientific prose a
 
 Lorena A. Barba 的 sciwrite 會檢視科學文章的動詞、動作主體與摘要結構。
 
-## Compared with Lu Han · 與 Lu Han 的作品比較
+## Compared with Lu Han — 與 Lu Han 的作品比較
 
 **hanlulong/econ-writing-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Lorena A. Barba · Clarify scientific prose · 釐清科學文稿**
+**Lorena A. Barba — Clarify scientific prose · 釐清科學文稿**
 
 Give it a paragraph that obscures who measured a result. Check the revision identifies the actor without strengthening the conclusion.
 
 提供一段沒說清楚由誰量測的文字，確認修改後能辨認執行者，也沒有誇大結論。
 
-**Lu Han · Review economic arguments · 檢視經濟學論證**
+**Lu Han — Review economic arguments · 檢視經濟學論證**
 
 Review a descriptive study’s abstract against its tables. Check that it states the observed relationship without adding a causal claim.
 

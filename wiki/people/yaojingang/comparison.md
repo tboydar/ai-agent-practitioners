@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# yaojingang · Extract business methods · 提取商務方法
+# yaojingang — Extract business methods · 提取商務方法
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [yaojingang](README.md) · [Virgilio Junior](../virgilio-junior/README.md)
 
@@ -15,7 +15,7 @@ yaojingang’s OpenYao includes a book workflow that extracts methods, limits an
 
 yaojingang 的 OpenYao 收錄書籍整理流程，把方法、適用限制與常見錯誤編成技能，並附上說明報告。
 
-## Compared with Virgilio Junior · 與 Virgilio Junior 的作品比較
+## Compared with Virgilio Junior — 與 Virgilio Junior 的作品比較
 
 **virgiliojr94/book-to-skill**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**yaojingang · Extract business methods · 提取商務方法**
+**yaojingang — Extract business methods · 提取商務方法**
 
 Use your own handbook on evaluating suppliers. Try a new vendor and verify the skill applies the handbook’s rejection criteria.
 
 用自己撰寫的供應商評選手冊試作，換一家新廠商，確認技能會套用手冊中的淘汰條件。
 
-**Virgilio Junior · Consult rules by chapter · 依章節查詢準則**
+**Virgilio Junior — Consult rules by chapter · 依章節查詢準則**
 
 Use a handbook you wrote with an exception in chapter three. Ask when the exception applies and verify that the answer points to that chapter.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# David Newhall II · Read network metrics · 解讀網路量測資料
+# David Newhall II — Read network metrics · 解讀網路量測資料
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [David Newhall II](README.md) · [Carl-Gerhard Lindesvärd](../carl-gerhard-lindesvard/README.md)
 
@@ -15,7 +15,7 @@ David Newhall II’s Unpoller collects UniFi metrics for time-series systems suc
 
 David Newhall II 的 Unpoller 蒐集 UniFi 指標，供 InfluxDB 或 Prometheus 等時間序列系統使用。閱讀網路活動圖表時，必須先釐清量測區間。
 
-## Compared with Carl-Gerhard Lindesvärd · 與 Carl-Gerhard Lindesvärd 的作品比較
+## Compared with Carl-Gerhard Lindesvärd — 與 Carl-Gerhard Lindesvärd 的作品比較
 
 **Openpanel-dev/openpanel**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**David Newhall II · Read network metrics · 解讀網路量測資料**
+**David Newhall II — Read network metrics · 解讀網路量測資料**
 
 Compare two synthetic daily charts. Verify that their units, time zones and sample intervals agree before describing a spike.
 
 比較兩張模擬日報圖，先核對單位、時區與取樣間隔，再描述尖峰。
 
-**Carl-Gerhard Lindesvärd · Interpret product events · 解讀產品事件**
+**Carl-Gerhard Lindesvärd — Interpret product events · 解讀產品事件**
 
 Use a fictional onboarding report. Separate page views from completed registrations and check which population each rate uses.
 

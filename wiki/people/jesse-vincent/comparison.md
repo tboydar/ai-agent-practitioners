@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Jesse Vincent · Plan testable changes · 規劃可驗證的修改
+# Jesse Vincent — Plan testable changes · 規劃可驗證的修改
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Jesse Vincent](README.md) · [Matt Pocock](../matt-pocock/README.md)
 
@@ -23,7 +23,7 @@ Jesse Vincent described his preferred Git worktree workflow to Claude and used S
 
 Jesse Vincent 向 Claude 說明自己使用 Git worktree 的流程，再用 Superpowers 將流程整理成技能，並在既有指引中加入參照。
 
-## Compared with Matt Pocock · 與 Matt Pocock 的作品比較
+## Compared with Matt Pocock — 與 Matt Pocock 的作品比較
 
 **mattpocock/skills**
 
@@ -58,13 +58,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Jesse Vincent · Plan testable changes · 規劃可驗證的修改**
+**Jesse Vincent — Plan testable changes · 規劃可驗證的修改**
 
 Give the agent an approved undo design. Look for a test that fails before the edit and passes after it.
 
 提供已確認的復原功能設計，檢查計畫裡的測試是否能在修改前重現失敗、修改後通過。
 
-**Matt Pocock · Clarify ambiguous requirements · 釐清需求歧義**
+**Matt Pocock — Clarify ambiguous requirements · 釐清需求歧義**
 
 Try a request to archive orders. Check whether the agent asks what happens to refunds and records the agreed meaning of archive.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Kye Gomez · Coordinate several reviewers · 協調多位審查者
+# Kye Gomez — Coordinate several reviewers · 協調多位審查者
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Kye Gomez](README.md) · [Chris S](../chris-s/README.md)
 
@@ -15,7 +15,7 @@ Kye Gomez’s Swarms organizes multiple agents into a coordinated workflow. The 
 
 Kye Gomez 的 Swarms 把多個代理組成協作流程，透過分工決定哪些成果要交給下一位代理，哪些直接交給讀者。
 
-## Compared with Chris S · 與 Chris S 的作品比較
+## Compared with Chris S — 與 Chris S 的作品比較
 
 **nyldn/claude-octopus**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Kye Gomez · Coordinate several reviewers · 協調多位審查者**
+**Kye Gomez — Coordinate several reviewers · 協調多位審查者**
 
 Assign two reviewers to a fictional product brief. Check that the final report preserves a disagreement and links to both reviews.
 
 讓兩名代理審閱虛構產品企劃，檢查最後報告是否保留分歧，並能追到兩份意見。
 
-**Chris S · Compare model judgments · 比較模型判斷**
+**Chris S — Compare model judgments · 比較模型判斷**
 
 Give two models a migration plan with an unspecified rollback window. Check which answers notice the omission and which assume a deadline.
 

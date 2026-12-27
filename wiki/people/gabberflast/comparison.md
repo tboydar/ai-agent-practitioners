@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Gabberflast · Test the slide narrative · 檢查簡報論證脈絡
+# Gabberflast — Test the slide narrative · 檢查簡報論證脈絡
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Gabberflast](README.md) · [Pedro H. C. Sant'Anna](../pedro-h-c-sant-anna/README.md)
 
@@ -15,7 +15,7 @@ Gabberflast treats slide titles as a sequence of conclusions and tests whether t
 
 Gabberflast 將學術簡報標題寫成一連串結論，再檢查單讀標題能否掌握整段論證。
 
-## Compared with Pedro H. C. Sant'Anna · 與 Pedro H. C. Sant'Anna 的作品比較
+## Compared with Pedro H. C. Sant'Anna — 與 Pedro H. C. Sant'Anna 的作品比較
 
 **pedrohcgs/claude-code-my-workflow**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Gabberflast · Test the slide narrative · 檢查簡報論證脈絡**
+**Gabberflast — Test the slide narrative · 檢查簡報論證脈絡**
 
 Hide the figures in a five-slide presentation and read the titles aloud. Restore the figures and check that each supports its title.
 
 隱藏五頁簡報中的圖表，依序朗讀標題，再放回圖表，確認每張圖都支持當頁標題。
 
-**Pedro H. C. Sant'Anna · Review slides against results · 比對簡報與研究結果**
+**Pedro H. C. Sant'Anna — Review slides against results · 比對簡報與研究結果**
 
 Give reviewers a results table and slides with one outdated value. Check that the combined report identifies the exact slide and source cell.
 

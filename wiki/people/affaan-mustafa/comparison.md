@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Affaan Mustafa · Connect rules to hooks · 把規則接上掛鉤
+# Affaan Mustafa — Connect rules to hooks · 把規則接上掛鉤
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Affaan Mustafa](README.md) · [J Liew](../j-liew/README.md)
 
@@ -23,7 +23,7 @@ Affaan Mustafa reports testing his ECC configurations across several production 
 
 Affaan Mustafa 表示自己在多個正式上線的應用程式中驗證 ECC 設定，也曾用程式開發代理打造 zenith.chat。
 
-## Compared with J Liew · 與 J Liew 的作品比較
+## Compared with J Liew — 與 J Liew 的作品比較
 
 **kenryu42/cc-safety-net**
 
@@ -50,13 +50,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Affaan Mustafa · Connect rules to hooks · 把規則接上掛鉤**
+**Affaan Mustafa — Connect rules to hooks · 把規則接上掛鉤**
 
 Choose one formatting rule in a sample project. Identify the written instruction, the trigger and the review evidence for a changed file.
 
 挑一條範例專案的格式規則，找出文字指引、觸發時機和檔案變更後的檢查證據。
 
-**J Liew · Review planned operations · 預先檢視檔案操作**
+**J Liew — Review planned operations · 預先檢視檔案操作**
 
 Review a fictional cleanup plan on paper. Mark which steps require a human decision before any files change.
 

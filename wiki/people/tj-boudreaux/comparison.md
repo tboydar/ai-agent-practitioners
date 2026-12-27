@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# TJ Boudreaux · Assess decision reversibility · 評估決策能否撤回
+# TJ Boudreaux — Assess decision reversibility · 評估決策能否撤回
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [TJ Boudreaux](README.md) · [Hugh](../hugh/README.md)
 
@@ -15,7 +15,7 @@ TJ Boudreaux organizes reasoning skills around particular decisions, including w
 
 TJ Boudreaux 依決策問題整理思考方法，例如選擇能否撤回，以及文件描述和實際行為是否相符。
 
-## Compared with Hugh · 與 Hugh 的作品比較
+## Compared with Hugh — 與 Hugh 的作品比較
 
 **HughYau/qiushi-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**TJ Boudreaux · Assess decision reversibility · 評估決策能否撤回**
+**TJ Boudreaux — Assess decision reversibility · 評估決策能否撤回**
 
 Compare renaming a local variable with changing a public interface. Check that the assessment names who would need to act to undo each choice.
 
 比較區域變數重新命名與公開介面變更，確認評估有指出兩種決定若要撤回，各需要哪些人配合。
 
-**Hugh · Investigate conflicting accounts · 釐清矛盾說法**
+**Hugh — Investigate conflicting accounts · 釐清矛盾說法**
 
 Provide conflicting explanations for late deliveries. Check whether the report names the missing evidence that could settle the disagreement.
 

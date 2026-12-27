@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# earthtojake · Check model dimensions · 核對模型尺寸
+# earthtojake — Check model dimensions · 核對模型尺寸
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [earthtojake](README.md) · [Nicolas Chourrout](../nicolas-chourrout/README.md)
 
@@ -17,7 +17,7 @@ earthtojake 的 text-to-cad 用 Python 腳本描述零件，並依據模型的�
 
 **Tools & skills · 工具與技能**　text-to-cad, build123d, OpenCASCADE, STEP
 
-## Compared with Nicolas Chourrout · 與 Nicolas Chourrout 的作品比較
+## Compared with Nicolas Chourrout — 與 Nicolas Chourrout 的作品比較
 
 **flowful-ai/cad-skill**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**earthtojake · Check model dimensions · 核對模型尺寸**
+**earthtojake — Check model dimensions · 核對模型尺寸**
 
 Specify a desk tray with two compartments. Change the overall width and verify that the drawing and model agree on both the width and divider position.
 
 指定一個雙格桌上收納盤，修改總寬後，核對工程圖與模型標示的寬度和隔板位置是否一致。
 
-**Nicolas Chourrout · Adjust CAD dimensions · 調整模型尺寸**
+**Nicolas Chourrout — Adjust CAD dimensions · 調整模型尺寸**
 
 Design a pencil tray and widen one compartment. Compare both previews and check the divider thickness stays fixed.
 

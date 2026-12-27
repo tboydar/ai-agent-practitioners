@@ -25,6 +25,8 @@ KAOPU-XiaoPu 先把需求和視覺參考整理成可編輯的 DESIGN.md，再依
 
 ### Attribution · 署名依據
 
-Project credits · 專案署名　KAOPU-XiaoPu
+The pinned README and LICENSE credit KAOPU-XiaoPu. The repository is now hosted under the xiaopu-ai organization; the byline account no longer resolves, so no personal profile link is inferred.
 
-[README.md](https://github.com/xiaopu-ai/web-design/blob/22a4f482cc4caa2394391c0c31ff0aefd1908774/README.md) · [KAOPU-XiaoPu](https://github.com/KAOPU-XiaoPu)
+固定版本的 README 與 LICENSE 署名 KAOPU-XiaoPu。專案目前由 xiaopu-ai 組織託管；原署名帳號已無法存取，因此保留署名，不推測個人檔案連結。
+
+[README.md](https://github.com/xiaopu-ai/web-design/blob/22a4f482cc4caa2394391c0c31ff0aefd1908774/README.md)

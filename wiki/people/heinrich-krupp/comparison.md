@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Heinrich Krupp · Share memory across clients · 跨用戶端共用記憶
+# Heinrich Krupp — Share memory across clients · 跨用戶端共用記憶
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Heinrich Krupp](README.md) · [Rohit Ghumare](../rohit-ghumare/README.md)
 
@@ -15,7 +15,7 @@ Heinrich Krupp’s MCP Memory Service exposes a shared store through several int
 
 Heinrich Krupp 的 MCP Memory Service 讓不同介面共用記憶儲存空間，團隊能追蹤決策如何在代理與其他用戶端之間流動。
 
-## Compared with Rohit Ghumare · 與 Rohit Ghumare 的作品比較
+## Compared with Rohit Ghumare — 與 Rohit Ghumare 的作品比較
 
 **rohitg00/agentmemory**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Heinrich Krupp · Share memory across clients · 跨用戶端共用記憶**
+**Heinrich Krupp — Share memory across clients · 跨用戶端共用記憶**
 
 Save a fictional project decision through one interface. Retrieve it from another and check the project name and original wording.
 
 從一個介面記下虛構專案的決策，再從另一個介面取回，核對專案名稱和原文。
 
-**Rohit Ghumare · Recall decisions across agents · 跨代理取回決策**
+**Rohit Ghumare — Recall decisions across agents · 跨代理取回決策**
 
 Record a naming convention in a sample project. Switch clients and ask which spelling was chosen and for which module.
 

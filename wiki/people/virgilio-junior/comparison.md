@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Virgilio Junior · Consult rules by chapter · 依章節查詢準則
+# Virgilio Junior — Consult rules by chapter · 依章節查詢準則
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Virgilio Junior](README.md) · [袋鼠帝](../袋鼠帝/README.md)
 
@@ -17,7 +17,7 @@ Virgilio Junior 的 book-to-skill 將章節參考資料與可沿用的判斷準�
 
 **Tools & skills · 工具與技能**　book-to-skill, Claude Code, SKILL.md
 
-## Compared with 袋鼠帝 · 與 袋鼠帝 的作品比較
+## Compared with 袋鼠帝 — 與 袋鼠帝 的作品比較
 
 **kangarooking/cangjie-skill**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Virgilio Junior · Consult rules by chapter · 依章節查詢準則**
+**Virgilio Junior — Consult rules by chapter · 依章節查詢準則**
 
 Use a handbook you wrote with an exception in chapter three. Ask when the exception applies and verify that the answer points to that chapter.
 
 拿自己寫的手冊試用，在第三章放入一條例外規定。詢問適用時機，確認回答指向第三章。
 
-**袋鼠帝 · Extract a workshop method · 提取工作坊方法**
+**袋鼠帝 — Extract a workshop method · 提取工作坊方法**
 
 Use your own workshop transcript to extract a critique method. Apply it to a new draft and check that every step can be traced back to the workshop.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Dragon · Resume a serialized story · 接續連載故事
+# Dragon — Resume a serialized story · 接續連載故事
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Dragon](README.md) · [Nanako Tsai](../nanako-tsai/README.md)
 
@@ -15,7 +15,7 @@ Dragon’s Chinese Novelist gathers genre, viewpoint and style preferences throu
 
 Dragon 的中文小說技能透過分階段提問收集題材、敘事視角與文風偏好，並存下設定，方便中斷後接續章節。
 
-## Compared with Nanako Tsai · 與 Nanako Tsai 的作品比較
+## Compared with Nanako Tsai — 與 Nanako Tsai 的作品比較
 
 **Nanako0129/sepia**
 
@@ -48,13 +48,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Dragon · Resume a serialized story · 接續連載故事**
+**Dragon — Resume a serialized story · 接續連載故事**
 
 Start an original story in the first person and pause after a character makes a promise. Resume later and check that the viewpoint and the unresolved promise carry forward.
 
 用第一人稱寫一則原創故事，在角色做出承諾後暫停。稍後續寫，確認敘事視角保持一致，也接得上尚未兌現的承諾。
 
-**Nanako Tsai · Repair narrative perspective · 修整敘事視角**
+**Nanako Tsai — Repair narrative perspective · 修整敘事視角**
 
 Submit a scene that shifts viewpoint halfway through. Check that the revision restores a consistent narrator and preserves the sequence of events.
 

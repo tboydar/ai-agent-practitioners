@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# sickn33 · Compare skill contents · 比對技能內容
+# sickn33 — Compare skill contents · 比對技能內容
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [sickn33](README.md) · [Jeremy Longshore](../jeremy-longshore/README.md)
 
@@ -17,7 +17,7 @@ sickn33 的 Agentic Awesome Skills 結合可搜尋的技能集與本機預覽功
 
 **Tools & skills · 工具與技能**　AAS Core, Claude Code, Codex
 
-## Compared with Jeremy Longshore · 與 Jeremy Longshore 的作品比較
+## Compared with Jeremy Longshore — 與 Jeremy Longshore 的作品比較
 
 **jeremylongshore/tons-of-skills-marketplace**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**sickn33 · Compare skill contents · 比對技能內容**
+**sickn33 — Compare skill contents · 比對技能內容**
 
 Choose two skills for formatting Markdown. Compare the files in each preview and identify which instructions would apply to the same document.
 
 挑出兩項整理 Markdown 格式的技能，比較各自預覽的檔案，列出會同時套用在同一份文件上的指令。
 
-**Jeremy Longshore · Compare skill formats · 比較技能封裝方式**
+**Jeremy Longshore — Compare skill formats · 比較技能封裝方式**
 
 Pick one skill offered for two clients. Compare the task description and identify which setup directions belong only to one client.
 

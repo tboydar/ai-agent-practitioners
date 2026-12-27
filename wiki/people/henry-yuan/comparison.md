@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Henry Yuan · Review a device display · 檢視實機畫面
+# Henry Yuan — Review a device display · 檢視實機畫面
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Henry Yuan](README.md) · [Cameron Cooke](../cameron-cooke/README.md)
 
@@ -15,7 +15,7 @@ Henry Yuan’s Manina project brings an agent interface to a physical iPhone. A 
 
 Henry Yuan 的 Manina 專案把代理介面帶到實體 iPhone，讓測試者能記錄光靠建置報告無法確認的畫面狀態。
 
-## Compared with Cameron Cooke · 與 Cameron Cooke 的作品比較
+## Compared with Cameron Cooke — 與 Cameron Cooke 的作品比較
 
 **getsentry/MobileBuildMCP**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Henry Yuan · Review a device display · 檢視實機畫面**
+**Henry Yuan — Review a device display · 檢視實機畫面**
 
 Review a recording of a mock welcome screen from an authorized test phone. Check control legibility at the chosen text size.
 
 用獲准使用的測試手機錄下模擬歡迎畫面，檢查所選文字大小下的控制項是否仍能讀清楚。
 
-**Cameron Cooke · Verify an Apple build · 核對 Apple 平台建置**
+**Cameron Cooke — Verify an Apple build · 核對 Apple 平台建置**
 
 Build a small sample with two targets. Verify that the report names the selected target and distinguishes build success from a passing test.
 

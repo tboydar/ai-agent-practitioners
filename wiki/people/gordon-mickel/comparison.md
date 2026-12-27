@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Gordon Mickel · Verify a ticket’s fix · 驗證工單的修正結果
+# Gordon Mickel — Verify a ticket’s fix · 驗證工單的修正結果
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Gordon Mickel](README.md) · [Ran Aroussi](../ran-aroussi/README.md)
 
@@ -15,7 +15,7 @@ Gordon Mickel’s Flow-Next follows a reported problem through implementation an
 
 Gordon Mickel 的 Flow-Next 從問題回報一路追到實作、審查和合併請求，讓審閱者能查驗完成的依據。
 
-## Compared with Ran Aroussi · 與 Ran Aroussi 的作品比較
+## Compared with Ran Aroussi — 與 Ran Aroussi 的作品比較
 
 **automazeio/ccpm**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Gordon Mickel · Verify a ticket’s fix · 驗證工單的修正結果**
+**Gordon Mickel — Verify a ticket’s fix · 驗證工單的修正結果**
 
 Use a slow search page as the ticket. Compare timings on the same query and check whether the pull request records the conditions.
 
 用搜尋頁過慢的工單試做，對同一查詢測量前後耗時，檢查合併請求有沒有交代測試條件。
 
-**Ran Aroussi · Coordinate through issues · 透過議題分工**
+**Ran Aroussi — Coordinate through issues · 透過議題分工**
 
 Split a report feature into data and display work. Check whether each issue names its dependency and a visible completion condition.
 

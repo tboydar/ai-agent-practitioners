@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Aaron He Zhu · Align ads with content · 整合廣告與內容
+# Aaron He Zhu — Align ads with content · 整合廣告與內容
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Aaron He Zhu](README.md) · [Ilias Ism](../ilias-ism/README.md)
 
@@ -15,7 +15,7 @@ Aaron He Zhu organizes brand narrative, organic search and paid advertising into
 
 Aaron He Zhu 將品牌敘事、自然搜尋與付費廣告分成不同工作流程，各自設有評估準則。
 
-## Compared with Ilias Ism · 與 Ilias Ism 的作品比較
+## Compared with Ilias Ism — 與 Ilias Ism 的作品比較
 
 **Illyism/seo-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Aaron He Zhu · Align ads with content · 整合廣告與內容**
+**Aaron He Zhu — Align ads with content · 整合廣告與內容**
 
 Use one campaign brief and a sample ad report. Check that the landing page and ad make the same promise and use compatible success measures.
 
 提供一份活動企劃與廣告報表示例，核對廣告與到達頁的承諾是否一致，成效指標能否相互對照。
 
-**Ilias Ism · Match titles to openings · 核對標題與導言**
+**Ilias Ism — Match titles to openings · 核對標題與導言**
 
 Start with an article whose title promises a comparison. Check that the revised opening names both options and that the displayed title still fits.
 

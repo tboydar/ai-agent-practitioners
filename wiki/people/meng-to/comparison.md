@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Meng To · Prototype layered interactions · 試作圖層互動
+# Meng To — Prototype layered interactions · 試作圖層互動
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Meng To](README.md) · [HRuiCcc](../hruiccc/README.md)
 
@@ -21,7 +21,7 @@ Meng To built Cloud Pass with repeating road segments and slower hills in Three.
 
 Meng To 在 Three.js 裡重複使用短路段，讓遠山緩慢移動，做出 Cloud Pass 的無盡騎乘效果，再把這套技巧整理成技能。
 
-## Compared with HRuiCcc · 與 HRuiCcc 的作品比較
+## Compared with HRuiCcc — 與 HRuiCcc 的作品比較
 
 **HRuiCcc/RuiC-card-skill**
 
@@ -48,13 +48,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Meng To · Prototype layered interactions · 試作圖層互動**
+**Meng To — Prototype layered interactions · 試作圖層互動**
 
 Try an original line drawing with two transparent layers. Move the pointer in and out to check that the intended detail appears and resets cleanly.
 
 用兩層透明圖層的原創線稿試做。移入再移出游標，確認指定細節能顯現，也能完整回到原狀。
 
-**HRuiCcc · Tilt a layered card · 傾斜查看分層卡面**
+**HRuiCcc — Tilt a layered card · 傾斜查看分層卡面**
 
 Try an original lighthouse card. Tilt it both ways and check that the title stays legible as the foil moves.
 

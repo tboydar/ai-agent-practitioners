@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Lazy Learner · Tighten formal Chinese · 精簡正式中文
+# Lazy Learner — Tighten formal Chinese · 精簡正式中文
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Lazy Learner](README.md) · [Raymond Hou](../raymond-hou/README.md)
 
@@ -15,7 +15,7 @@ Lazy Learner’s Simplified Chinese editing workflow checks factual details and 
 
 Lazy Learner 的簡體中文編修流程在刪減套話時，也會核對事實細節與文體需要的正式程度。
 
-## Compared with Raymond Hou · 與 Raymond Hou 的作品比較
+## Compared with Raymond Hou — 與 Raymond Hou 的作品比較
 
 **Raymondhou0917/speak-human-tw**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Lazy Learner · Tighten formal Chinese · 精簡正式中文**
+**Lazy Learner — Tighten formal Chinese · 精簡正式中文**
 
 Shorten a formal progress report. Verify every quantity and deadline survives and the result still reads like an official update.
 
 精簡一份正式進度報告，確認數量和期限都保留，語氣也符合正式公告的用途。
 
-**Raymond Hou · Localize Traditional Chinese · 調整台灣繁中用語**
+**Raymond Hou — Localize Traditional Chinese · 調整台灣繁中用語**
 
 Revise a customer email with mixed regional terms. Check that the vocabulary reads naturally in Taiwan while dates and prices stay unchanged.
 

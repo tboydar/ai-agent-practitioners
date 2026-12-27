@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# DYW · Read a legacy handoff · 閱讀舊版交接定義
+# DYW — Read a legacy handoff · 閱讀舊版交接定義
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [DYW](README.md) · [robin](../robin/README.md)
 
@@ -15,7 +15,7 @@ DYW’s archived Claude Code Workflow records team coordination in JSON. The pro
 
 DYW 的 Claude Code Workflow 用 JSON 記錄團隊協作。專案移往 Maestro Flow 後，已封存的版本仍可用來理解舊有交接規則。
 
-## Compared with robin · 與 robin 的作品比較
+## Compared with robin — 與 robin 的作品比較
 
 **revfactory/harness**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**DYW · Read a legacy handoff · 閱讀舊版交接定義**
+**DYW — Read a legacy handoff · 閱讀舊版交接定義**
 
 Read a historical task definition. Identify who produced the input and which step consumed it, noting the version beside your findings.
 
 閱讀舊版任務定義，找出輸入由誰產出、哪一步使用，並在紀錄中註明版本。
 
-**robin · Design an agent team · 設計代理團隊分工**
+**robin — Design an agent team · 設計代理團隊分工**
 
 Describe a small editorial desk. Trace one correction from writer to reviewer and check who has the final decision.
 

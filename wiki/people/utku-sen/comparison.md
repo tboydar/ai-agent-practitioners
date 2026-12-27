@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Utku Sen · Compare review policies · 比對審查規範
+# Utku Sen — Compare review policies · 比對審查規範
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Utku Sen](README.md) · [Chris Raroque](../chris-raroque/README.md)
 
@@ -15,7 +15,7 @@ Utku Sen’s SAST skills document the scope and reporting conventions of a sourc
 
 Utku Sen 的 SAST 技能文件說明多種程式開發助手適用的原始碼安全審查範圍與報告格式。
 
-## Compared with Chris Raroque · 與 Chris Raroque 的作品比較
+## Compared with Chris Raroque — 與 Chris Raroque 的作品比較
 
 **raroque/vibe-security-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Utku Sen · Compare review policies · 比對審查規範**
+**Utku Sen — Compare review policies · 比對審查規範**
 
 Compare the published scope with a team’s review policy. Mark which reporting obligations still need human sign-off.
 
 比對公開文件與團隊審查規範，標出哪些報告項目仍需人工簽核。
 
-**Chris Raroque · Assign review responsibilities · 分配審查責任**
+**Chris Raroque — Assign review responsibilities · 分配審查責任**
 
 Compare the project overview with a release checklist. Confirm that each responsibility has a named reviewer and review date.
 

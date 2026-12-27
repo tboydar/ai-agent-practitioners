@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Albus White · Trace reported numbers · 追溯報告數值
+# Albus White — Trace reported numbers · 追溯報告數值
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Albus White](README.md) · [Yiran Wang](../yiran-wang/README.md)
 
@@ -15,7 +15,7 @@ Albus White combines citation checks and editable vector figures with records th
 
 Albus White 結合引文檢查、可編輯的向量圖，以及能回溯每個報告數字來源的紀錄。
 
-## Compared with Yiran Wang · 與 Yiran Wang 的作品比較
+## Compared with Yiran Wang — 與 Yiran Wang 的作品比較
 
 **Spark-To-Paper-Skills/paperjury**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Albus White · Trace reported numbers · 追溯報告數值**
+**Albus White — Trace reported numbers · 追溯報告數值**
 
 Use a small results table to draft a figure and caption. Trace a plotted value back to its row and compare its unit in all three places.
 
 用小型結果表製作圖表與圖說。挑一個圖上的數值回查原始資料列，比對三處的單位。
 
-**Yiran Wang · Adjudicate manuscript feedback · 判讀論文審查意見**
+**Yiran Wang — Adjudicate manuscript feedback · 判讀論文審查意見**
 
 Flag a claim that needs a new experiment. Verify that the review hands it back to the author and leaves the result unwritten.
 

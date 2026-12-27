@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Chen Shuai · Classify JavaScript tooling · 分類 JavaScript 工具
+# Chen Shuai — Classify JavaScript tooling · 分類 JavaScript 工具
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Chen Shuai](README.md) · [xebyte](../xebyte/README.md)
 
@@ -15,7 +15,7 @@ Chen Shuai is credited through the package for js-reverse-mcp. The project conce
 
 Chen Shuai 的署名來自 js-reverse-mcp 套件資料。專案以 JavaScript 分析為主，編製軟體目錄時可依研究對象區分。
 
-## Compared with xebyte · 與 xebyte 的作品比較
+## Compared with xebyte — 與 xebyte 的作品比較
 
 **bethington/ghidra-mcp**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Chen Shuai · Classify JavaScript tooling · 分類 JavaScript 工具**
+**Chen Shuai — Classify JavaScript tooling · 分類 JavaScript 工具**
 
 Review the catalog entry and keep its language, package name and credited account in separate fields. Check the spelling against the manifest.
 
 核對目錄條目，把程式語言、套件名稱和署名帳號分欄記錄，對照套件資訊檔確認拼法。
 
-**xebyte · Check package attribution · 核對套件署名**
+**xebyte — Check package attribution · 核對套件署名**
 
 For a software register, record the package author and repository separately. Leave personal identity unresolved where the records give only an alias.
 

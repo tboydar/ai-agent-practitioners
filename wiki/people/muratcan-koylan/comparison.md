@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Muratcan Koylan · Evaluate retained context · 評估保留的上下文
+# Muratcan Koylan — Evaluate retained context · 評估保留的上下文
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Muratcan Koylan](README.md) · [Jarrod Watts](../jarrod-watts/README.md)
 
@@ -15,7 +15,7 @@ Muratcan Koylan treats context compression and long-term memory as separate desi
 
 Muratcan Koylan 把上下文壓縮與長期記憶分開討論，方便團隊檢驗對話紀錄縮短後仍保留哪些資訊。
 
-## Compared with Jarrod Watts · 與 Jarrod Watts 的作品比較
+## Compared with Jarrod Watts — 與 Jarrod Watts 的作品比較
 
 **jarrodwatts/claude-hud**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Muratcan Koylan · Evaluate retained context · 評估保留的上下文**
+**Muratcan Koylan — Evaluate retained context · 評估保留的上下文**
 
 Compress a conversation containing a rejected plan and its replacement. Ask the agent to continue and check that it follows the approved choice and recalls why.
 
 壓縮一段含有被否決方案與替代方案的對話。請代理繼續工作，核對它是否採用已核准的方案，也記得原因。
 
-**Jarrod Watts · Read live session indicators · 讀取即時工作指標**
+**Jarrod Watts — Read live session indicators · 讀取即時工作指標**
 
 Observe a short editing session. Note which indicator changes when a tool starts and which reflects the remaining context.
 

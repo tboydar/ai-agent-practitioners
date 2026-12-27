@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Paul Hudson · Verify VoiceOver behavior · 確認旁白朗讀效果
+# Paul Hudson — Verify VoiceOver behavior · 確認旁白朗讀效果
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Paul Hudson](README.md) · [Peilin Wu](../peilin-wu/README.md)
 
@@ -15,7 +15,7 @@ Paul Hudson’s SwiftUI skill reviews VoiceOver behavior alongside layout and st
 
 Paul Hudson 的 SwiftUI 技能一併檢視 VoiceOver 行為、版面與狀態管理，將無障礙問題對應到畫面的實作。
 
-## Compared with Peilin Wu · 與 Peilin Wu 的作品比較
+## Compared with Peilin Wu — 與 Peilin Wu 的作品比較
 
 **dickwu/apple-design-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Paul Hudson · Verify VoiceOver behavior · 確認旁白朗讀效果**
+**Paul Hudson — Verify VoiceOver behavior · 確認旁白朗讀效果**
 
 Try a settings screen containing two unlabeled switches. After the review, navigate with VoiceOver to confirm each switch announces its purpose and current state.
 
 用含有兩個未標示開關的設定頁試做，修正後以 VoiceOver 操作，確認每個開關都會讀出用途與目前狀態。
 
-**Peilin Wu · Apply Apple design guidance · 套用 Apple 設計指南**
+**Peilin Wu — Apply Apple design guidance · 套用 Apple 設計指南**
 
 Review a Flutter navigation screen. Check that each suggested layout change cites the relevant design guidance and identifies the corresponding widget.
 

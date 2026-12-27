@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Dave Poon · Browse Claude extensions · 依類別找 Claude 擴充
+# Dave Poon — Browse Claude extensions · 依類別找 Claude 擴充
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Dave Poon](README.md) · [hesreallyhim](../hesreallyhim/README.md)
 
@@ -15,7 +15,7 @@ Dave Poon’s Build with Claude organizes community extensions by the part they 
 
 Dave Poon 的 Build with Claude 依社群擴充元件在 Claude Code 裡的角色分類，讓讀者從指令、掛鉤與代理中挑選合適的做法。
 
-## Compared with hesreallyhim · 與 hesreallyhim 的作品比較
+## Compared with hesreallyhim — 與 hesreallyhim 的作品比較
 
 **hesreallyhim/awesome-claude-code**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Dave Poon · Browse Claude extensions · 依類別找 Claude 擴充**
+**Dave Poon — Browse Claude extensions · 依類別找 Claude 擴充**
 
 Look for a release-note helper. Compare one command with one hook and identify what starts each one.
 
 查找版本說明工具，分別挑一個指令和一個掛鉤，指出各自的啟動時機。
 
-**hesreallyhim · Follow curated references · 追查選編資源**
+**hesreallyhim — Follow curated references · 追查選編資源**
 
 Choose two references on project setup. Follow their source links and note which one documents the setup you actually use.
 

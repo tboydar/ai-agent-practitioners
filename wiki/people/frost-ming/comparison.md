@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Frost Ming · Reuse plugin hooks · 沿用外掛掛鉤
+# Frost Ming — Reuse plugin hooks · 沿用外掛掛鉤
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Frost Ming](README.md) · [Kenny Vaneetvelde](../kenny-vaneetvelde/README.md)
 
@@ -15,7 +15,7 @@ Frost Ming is a coauthor of Bub, which lets a Python service reuse the app’s s
 
 Frost Ming 是 Bub 的共同作者。Python 服務可透過 BubAgent 沿用應用程式的設定與外掛掛鉤。
 
-## Compared with Kenny Vaneetvelde · 與 Kenny Vaneetvelde 的作品比較
+## Compared with Kenny Vaneetvelde — 與 Kenny Vaneetvelde 的作品比較
 
 **Eigenwise/atomic-agents**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Frost Ming · Reuse plugin hooks · 沿用外掛掛鉤**
+**Frost Ming — Reuse plugin hooks · 沿用外掛掛鉤**
 
 Connect a plugin that counts requests to a sample service. Send two requests and verify the counter advances exactly twice.
 
 在測試服務接上計算請求次數的外掛。送出兩次請求，核對計數器恰好增加兩次。
 
-**Kenny Vaneetvelde · Swap one pipeline component · 替換流程中的元件**
+**Kenny Vaneetvelde — Swap one pipeline component · 替換流程中的元件**
 
 Replace the summarizer in a two-stage reading assistant. Check whether the same downstream component can still consume its output.
 

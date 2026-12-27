@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Bart · Time graphics to narration · 依旁白安排圖像
+# Bart — Time graphics to narration · 依旁白安排圖像
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Bart](README.md) · [Conal Mullan](../conal-mullan/README.md)
 
@@ -15,7 +15,7 @@ Bart’s motion-broll skill uses a video and its transcript to time supplementar
 
 Bart 的 motion-broll 技能將影片和逐字稿配對，依個別詞語出現的時間安排輔助圖像。
 
-## Compared with Conal Mullan · 與 Conal Mullan 的作品比較
+## Compared with Conal Mullan — 與 Conal Mullan 的作品比較
 
 **digitalsamba/agent-video-toolkit**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Bart · Time graphics to narration · 依旁白安排圖像**
+**Bart — Time graphics to narration · 依旁白安排圖像**
 
 Use a recorded walkthrough that mentions three milestones. Check that the graphic for each milestone appears during its corresponding phrase.
 
 使用一段提到三個里程碑的解說錄影，確認各張圖像都在講到相應里程碑時出現。
 
-**Conal Mullan · Narrate a screen recording · 替操作錄影配音**
+**Conal Mullan — Narrate a screen recording · 替操作錄影配音**
 
 Pair a screen recording with a script that explains three clicks. Watch the final MP4 and verify that each instruction precedes the relevant click.
 

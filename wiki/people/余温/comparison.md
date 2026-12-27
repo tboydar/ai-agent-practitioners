@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# 余温 · Review publication claims · 發布前核對主張
+# 余温 — Review publication claims · 發布前核對主張
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [余温](README.md) · [子圭时安](../子圭时安/README.md)
 
@@ -15,7 +15,7 @@
 
 余温 結合初步用詞檢查與逐句語意判讀，在社群貼文發布前檢視上下文。
 
-## Compared with 子圭时安 · 與 子圭时安 的作品比較
+## Compared with 子圭时安 — 與 子圭时安 的作品比較
 
 **ziguishian/xhs-visual-director-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**余温 · Review publication claims · 發布前核對主張**
+**余温 — Review publication claims · 發布前核對主張**
 
 Review an announcement containing an unsupported performance claim. Check the reviewer identifies the sentence and requests evidence or removal.
 
 試審一篇含有未經證實成效宣稱的公告，確認審查結果指出原句，並要求補證據或刪除。
 
-**子圭时安 · Approve a sample card · 確認輪播樣圖**
+**子圭时安 — Approve a sample card · 確認輪播樣圖**
 
 Ask for a café guide and change the sample headline. Check every later card follows the approved typography.
 

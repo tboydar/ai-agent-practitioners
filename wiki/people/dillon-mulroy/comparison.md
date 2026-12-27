@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Dillon Mulroy · Check TypeScript assertions · 檢查型別斷言
+# Dillon Mulroy — Check TypeScript assertions · 檢查型別斷言
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Dillon Mulroy](README.md) · [Matteo Collina](../matteo-collina/README.md)
 
@@ -15,7 +15,7 @@ Dillon Mulroy’s anti-slop collection uses Oxlint rules to flag TypeScript patt
 
 Dillon Mulroy 的 anti-slop 用 Oxlint 規則標出 TypeScript 的連續型別斷言等寫法。專案說明也指向 Cloudflare 持續維護的設定。
 
-## Compared with Matteo Collina · 與 Matteo Collina 的作品比較
+## Compared with Matteo Collina — 與 Matteo Collina 的作品比較
 
 **mcollina/skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Dillon Mulroy · Check TypeScript assertions · 檢查型別斷言**
+**Dillon Mulroy — Check TypeScript assertions · 檢查型別斷言**
 
 Compare a sample that chains two type assertions with one that checks the value first. Check which line the rule reports and whether the change preserves behavior.
 
 比較連續使用兩次型別斷言與先檢查值的兩版範例，核對規則標出哪一行，並確認改寫前後行為一致。
 
-**Matteo Collina · Review Fastify route documentation · 核對路由說明**
+**Matteo Collina — Review Fastify route documentation · 核對路由說明**
 
 Review a sample JSON route and its reference page. Compare the documented response fields with the result of a local request.
 

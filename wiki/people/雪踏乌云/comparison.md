@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# 雪踏乌云 · Resume a production handoff · 接續製作交接
+# 雪踏乌云 — Resume a production handoff · 接續製作交接
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [雪踏乌云](README.md) · [Conal Mullan](../conal-mullan/README.md)
 
@@ -15,7 +15,7 @@
 
 雪踏乌云 將製作交接稿串接到後續影片技能，並一路追蹤工作狀態、品質檢查與歸檔。
 
-## Compared with Conal Mullan · 與 Conal Mullan 的作品比較
+## Compared with Conal Mullan — 與 Conal Mullan 的作品比較
 
 **digitalsamba/agent-video-toolkit**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**雪踏乌云 · Resume a production handoff · 接續製作交接**
+**雪踏乌云 — Resume a production handoff · 接續製作交接**
 
 Hand over a short script and a list of completed assets. Verify that the next session identifies the missing material and preserves the approved version.
 
 交接短片腳本及已完成的素材清單，確認下一個工作階段能指出缺少的素材，並保留核准版本。
 
-**Conal Mullan · Narrate a screen recording · 替操作錄影配音**
+**Conal Mullan — Narrate a screen recording · 替操作錄影配音**
 
 Pair a screen recording with a script that explains three clicks. Watch the final MP4 and verify that each instruction precedes the relevant click.
 

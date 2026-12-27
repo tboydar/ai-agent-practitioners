@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Eugeniu Ghelbur · Preserve decisions in Obsidian · 保存決策筆記
+# Eugeniu Ghelbur — Preserve decisions in Obsidian · 保存決策筆記
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Eugeniu Ghelbur](README.md) · [Steph Ango](../steph-ango/README.md)
 
@@ -15,7 +15,7 @@ Eugeniu Ghelbur’s Obsidian Second Brain saves information from agent conversat
 
 Eugeniu Ghelbur 的 Obsidian Second Brain 把代理對話中的重要資訊存進 Obsidian 筆記庫的 Markdown 檔，方便後續工作階段查閱。
 
-## Compared with Steph Ango · 與 Steph Ango 的作品比較
+## Compared with Steph Ango — 與 Steph Ango 的作品比較
 
 **obsidianmd/obsidian-skills**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Eugeniu Ghelbur · Preserve decisions in Obsidian · 保存決策筆記**
+**Eugeniu Ghelbur — Preserve decisions in Obsidian · 保存決策筆記**
 
 Record a naming decision and its rationale in one session. Open another session and check whether it retrieves the decision and points to the saved note.
 
 在一輪工作中記下命名決定與理由，另開工作階段，確認能找回這項決定，並指向已儲存的筆記。
 
-**Steph Ango · Link notes on a canvas · 在白板串連筆記**
+**Steph Ango — Link notes on a canvas · 在白板串連筆記**
 
 Place three project notes on a canvas and group two of them. Reopen the board in Obsidian to check the grouping and open each linked note.
 

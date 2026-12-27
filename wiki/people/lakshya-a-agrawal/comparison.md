@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Lakshya A Agrawal · Compare prompt trade-offs · 比較提示詞取捨
+# Lakshya A Agrawal — Compare prompt trade-offs · 比較提示詞取捨
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Lakshya A Agrawal](README.md) · [Udit Goenka](../udit-goenka/README.md)
 
@@ -15,7 +15,7 @@ Lakshya A Agrawal’s work on GEPA combines model feedback with a search that re
 
 Lakshya A Agrawal 參與的 GEPA 將模型回饋與搜尋結合，保留在不同評測範例中各有優勢的候選版本。
 
-## Compared with Udit Goenka · 與 Udit Goenka 的作品比較
+## Compared with Udit Goenka — 與 Udit Goenka 的作品比較
 
 **uditgoenka/autoresearch**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Lakshya A Agrawal · Compare prompt trade-offs · 比較提示詞取捨**
+**Lakshya A Agrawal — Compare prompt trade-offs · 比較提示詞取捨**
 
 Compare prompts for classifying short and long support tickets. Inspect results for both groups and retest the selected prompt on unseen tickets.
 
 比較客服工單分類提示詞在長、短工單的表現，分組檢視結果，再用未看過的工單測試選出的版本。
 
-**Udit Goenka · Measure iterative improvements · 量測逐次改善成效**
+**Udit Goenka — Measure iterative improvements · 量測逐次改善成效**
 
 Use a fixed set of sample pages and a target for build time. Repeat the best run and confirm that every expected page is still produced.
 

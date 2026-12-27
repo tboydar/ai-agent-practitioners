@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Mostafa · Map AWS service roles · 釐清 AWS 服務分工
+# Mostafa — Map AWS service roles · 釐清 AWS 服務分工
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Mostafa](README.md) · [Jeremy Dawes](../jeremy-dawes/README.md)
 
@@ -15,7 +15,7 @@ Mostafa’s AWS Agent Skills groups cloud engineering guidance around AWS servic
 
 Mostafa 的 AWS Agent Skills 依 AWS 服務整理雲端工程指引，讓跨運算與儲存的設計能從不同服務的角度檢視。
 
-## Compared with Jeremy Dawes · 與 Jeremy Dawes 的作品比較
+## Compared with Jeremy Dawes — 與 Jeremy Dawes 的作品比較
 
 **jezweb/claude-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Mostafa · Map AWS service roles · 釐清 AWS 服務分工**
+**Mostafa — Map AWS service roles · 釐清 AWS 服務分工**
 
 Review a fictional photo gallery. Match image storage and thumbnail processing to separate reference sections and list the handoff between them.
 
 檢視虛構相簿，分別查找圖片儲存和縮圖處理的參考章節，寫下兩者如何交接。
 
-**Jeremy Dawes · Trace a full-stack starter · 導讀全端起始專案**
+**Jeremy Dawes — Trace a full-stack starter · 導讀全端起始專案**
 
 Trace one request from a React view to a Worker and back to the displayed result.
 

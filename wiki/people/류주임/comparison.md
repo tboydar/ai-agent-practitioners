@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# 류주임 · Check a Korean citation · 核對韓國法規引文
+# 류주임 — Check a Korean citation · 核對韓國法規引文
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [류주임](README.md) · [Joseph Blazick](../joseph-blazick/README.md)
 
@@ -15,7 +15,7 @@
 
 류주임 的韓國法規專案把公開資料查詢與引文核對放在一起，讀者可從助理或終端機回查引用原文。
 
-## Compared with Joseph Blazick · 與 Joseph Blazick 的作品比較
+## Compared with Joseph Blazick — 與 Joseph Blazick 的作品比較
 
 **blazickjp/arxiv-mcp-server**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**류주임 · Check a Korean citation · 核對韓國法規引文**
+**류주임 — Check a Korean citation · 核對韓國法規引文**
 
 For a bibliography exercise, match the title and provision number of a sample citation to the public record. Record any date mismatch.
 
 做書目核對練習時，將範例引文的名稱與條號對回公開紀錄，記下日期不一致處。
 
-**Joseph Blazick · Read one arXiv section · 精讀 arXiv 單一章節**
+**Joseph Blazick — Read one arXiv section · 精讀 arXiv 單一章節**
 
 Pick a paper with an appendix. Locate a formula in its original section and check that the citation refers to the same paper version.
 

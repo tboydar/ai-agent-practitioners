@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# 鹿子野 · Review a conversation · 回顧對話脈絡
+# 鹿子野 — Review a conversation · 回顧對話脈絡
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [鹿子野](README.md) · [Noam Segal](../noam-segal/README.md)
 
@@ -15,7 +15,7 @@
 
 鹿子野的對話技能先回顧聊天過程，再根據前後文構思下一句回覆。
 
-## Compared with Noam Segal · 與 Noam Segal 的作品比較
+## Compared with Noam Segal — 與 Noam Segal 的作品比較
 
 **noamseg/interview-coach-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**鹿子野 · Review a conversation · 回顧對話脈絡**
+**鹿子野 — Review a conversation · 回顧對話脈絡**
 
 Use a fictional exchange about changing plans. Verify that the suggested reply asks for clarification and leaves the other person free to decline.
 
 使用一段虛構的改約對話，檢查建議回覆能否釐清需求，也保留對方婉拒的空間。
 
-**Noam Segal · Practice interview answers · 練習面試回答**
+**Noam Segal — Practice interview answers · 練習面試回答**
 
 Answer a question about handling delays twice. Check whether the second version addresses the weakest dimension with a concrete action and result.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Carl-Gerhard Lindesvärd · Interpret product events · 解讀產品事件
+# Carl-Gerhard Lindesvärd — Interpret product events · 解讀產品事件
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Carl-Gerhard Lindesvärd](README.md) · [David Newhall II](../david-newhall-ii/README.md)
 
@@ -15,7 +15,7 @@ Carl-Gerhard Lindesvärd is credited in OpenPanel’s package record. The projec
 
 OpenPanel 的套件資料署名 Carl-Gerhard Lindesvärd。專案整合網站與產品分析，讓團隊對照造訪紀錄和產品內操作。
 
-## Compared with David Newhall II · 與 David Newhall II 的作品比較
+## Compared with David Newhall II — 與 David Newhall II 的作品比較
 
 **unpoller/unpoller**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Carl-Gerhard Lindesvärd · Interpret product events · 解讀產品事件**
+**Carl-Gerhard Lindesvärd — Interpret product events · 解讀產品事件**
 
 Use a fictional onboarding report. Separate page views from completed registrations and check which population each rate uses.
 
 用虛構的新手引導報表，分開頁面瀏覽與完成註冊的人數，核對各項比率的分母。
 
-**David Newhall II · Read network metrics · 解讀網路量測資料**
+**David Newhall II — Read network metrics · 解讀網路量測資料**
 
 Compare two synthetic daily charts. Verify that their units, time zones and sample intervals agree before describing a spike.
 

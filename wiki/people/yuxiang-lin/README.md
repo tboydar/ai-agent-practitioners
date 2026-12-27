@@ -33,8 +33,8 @@ Map a sample billing project and ask where an invoice changes state. Check the r
 
 ### Attribution · 署名依據
 
-Lin identifies himself as the original creator and lead maintainer. EgonexAI now hosts the project.
+Lin identifies himself as the original creator and current main maintainer in his profile README. The project is now maintained under KnowifyLab.
 
-Yuxiang Lin 在個人頁說明自己是原創者與主要維護者。專案目前由 EgonexAI 管理。
+Yuxiang Lin 在個人檔案的 README 自述為原創者與現任主要維護者。專案目前由 KnowifyLab 維護。
 
-[Source · 出處](https://github.com/Lum1104) · [Lum1104](https://github.com/Lum1104)
+[Source · 出處](https://github.com/Lum1104/Lum1104/blob/362616b248fbaf50f136556b593801c66d5c3e2c/README.md) · [Lum1104](https://github.com/Lum1104)

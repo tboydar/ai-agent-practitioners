@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# David Ondrej · Isolate parallel coding tasks · 隔開並行開發任務
+# David Ondrej — Isolate parallel coding tasks · 隔開並行開發任務
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [David Ondrej](README.md) · [Mike Schwarz](../mike-schwarz/README.md)
 
@@ -15,7 +15,7 @@ David Ondrej pairs a four-round planning interview with a separate skill for kee
 
 David Ondrej 的技能集涵蓋四輪規劃訪談，也能透過獨立的 Git 工作樹隔開並行的程式開發任務。
 
-## Compared with Mike Schwarz · 與 Mike Schwarz 的作品比較
+## Compared with Mike Schwarz — 與 Mike Schwarz 的作品比較
 
 **mvschwarz/openrig**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**David Ondrej · Isolate parallel coding tasks · 隔開並行開發任務**
+**David Ondrej — Isolate parallel coding tasks · 隔開並行開發任務**
 
 Plan a search page and an export feature together. Verify that the plan reflects the answers and each worktree contains only its assigned changes.
 
 一起規劃搜尋頁和匯出功能，核對計畫是否反映訪談答案，再檢查各工作樹是否只包含分派到的變更。
 
-**Mike Schwarz · Coordinate persistent agent roles · 協調跨階段代理角色**
+**Mike Schwarz — Coordinate persistent agent roles · 協調跨階段代理角色**
 
 Assign a documentation task and an independent review to two agents. Reopen the workspace and check whether the roles and pending handoff are still identifiable.
 

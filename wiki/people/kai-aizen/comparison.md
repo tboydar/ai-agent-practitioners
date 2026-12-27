@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Kai Aizen · Separate plans from publications · 區分計畫與已發布文件
+# Kai Aizen — Separate plans from publications · 區分計畫與已發布文件
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Kai Aizen](README.md) · [Dan Jones](../dan-jones/README.md)
 
@@ -15,7 +15,7 @@ Kai Aizen’s Claude-Red documentation separates a categorized index from the pr
 
 Kai Aizen 的 Claude-Red 文件將分類索引、發展計畫與授權聲明分開編列。
 
-## Compared with Dan Jones · 與 Dan Jones 的作品比較
+## Compared with Dan Jones — 與 Dan Jones 的作品比較
 
 **cloudflare/security-audit-skill**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Kai Aizen · Separate plans from publications · 區分計畫與已發布文件**
+**Kai Aizen — Separate plans from publications · 區分計畫與已發布文件**
 
 Prepare a documentation inventory for a policy review. Check that planned entries remain distinct from published ones and that the inventory cites the applicable license.
 
 為政策審查整理文件清冊，確認規劃中的條目與已發布項目分開列示，並附上適用的授權依據。
 
-**Dan Jones · Document review ownership · 記錄審查資料歸屬**
+**Dan Jones — Document review ownership · 記錄審查資料歸屬**
 
 Prepare a catalog entry from the published documentation. Verify that it names the publisher, identifies the intended readers and links to the license for that revision.
 

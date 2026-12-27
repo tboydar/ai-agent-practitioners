@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# konlu · Stage a historical short · 規劃歷史短片
+# konlu — Stage a historical short · 規劃歷史短片
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [konlu](README.md) · [FANTASY 梵想美学](../fantasy-梵想美学/README.md)
 
@@ -15,7 +15,7 @@ konlu’s Story Studio connects period research and illustrated storyboards with
 
 konlu 的 Story Studio 把年代考據、插畫分鏡與旁白時間整合到可編輯的剪映草稿。
 
-## Compared with FANTASY 梵想美学 · 與 FANTASY 梵想美学 的作品比較
+## Compared with FANTASY 梵想美学 — 與 FANTASY 梵想美学 的作品比較
 
 **dacnay816y62-hub/cinema-dna-21x9x3**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**konlu · Stage a historical short · 規劃歷史短片**
+**konlu — Stage a historical short · 規劃歷史短片**
 
 Supply a recording about a nineteenth-century train station. Check the illustrated props against references and the captions against the recording.
 
 提供介紹十九世紀車站的錄音，對照史料檢查畫中物件，再跟著錄音核對字幕。
 
-**FANTASY 梵想美学 · Plan continuous shots · 規劃連貫鏡頭**
+**FANTASY 梵想美学 — Plan continuous shots · 規劃連貫鏡頭**
 
 Storyboard a cyclist passing a café. Check that the rider moves in the same screen direction in all three frames.
 

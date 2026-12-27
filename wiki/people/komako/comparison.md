@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Komako · Compare event definitions · 比較事件定義
+# Komako — Compare event definitions · 比較事件定義
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Komako](README.md) · [Ahmet Taner Atila](../ahmet-taner-atila/README.md)
 
@@ -15,7 +15,7 @@ Komako’s digital-oracle compares event definitions across prediction markets b
 
 Komako 的 digital-oracle 先比對不同預測市場的事件定義，再並列各自的報價機率。
 
-## Compared with Ahmet Taner Atila · 與 Ahmet Taner Atila 的作品比較
+## Compared with Ahmet Taner Atila — 與 Ahmet Taner Atila 的作品比較
 
 **atilaahmettaner/tradingmcp**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Komako · Compare event definitions · 比較事件定義**
+**Komako — Compare event definitions · 比較事件定義**
 
 Choose two archived questions about the same event. Check that the report records differing deadlines and outcome definitions.
 
 挑選兩個與同一事件有關的歷史題目，核對報告有沒有列出截止日與結果定義的差異。
 
-**Ahmet Taner Atila · Check market data provenance · 核對市場資料出處**
+**Ahmet Taner Atila — Check market data provenance · 核對市場資料出處**
 
 Compare two historical sample quotes. Check that their units and timestamps match before describing any difference.
 

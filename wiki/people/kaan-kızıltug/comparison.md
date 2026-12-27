@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Kaan Kızıltuğ · Check small logo sizes · 檢查小尺寸標誌
+# Kaan Kızıltuğ — Check small logo sizes · 檢查小尺寸標誌
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Kaan Kızıltuğ](README.md) · [Sida](../sida/README.md)
 
@@ -15,7 +15,7 @@ Kaan Kızıltuğ’s logo workflow compares grayscale concepts at small pixel si
 
 Kaan Kızıltuğ 的標誌設計流程先將灰階提案縮到小尺寸比對，再進入彩色預覽與 SVG 交付。
 
-## Compared with Sida · 與 Sida 的作品比較
+## Compared with Sida — 與 Sida 的作品比較
 
 **s1dashu/ip-as-logo-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Kaan Kızıltuğ · Check small logo sizes · 檢查小尺寸標誌**
+**Kaan Kızıltuğ — Check small logo sizes · 檢查小尺寸標誌**
 
 Try two original marks at 64 and 16 pixels. Check whether the inner gaps remain open at the smaller size before selecting a color palette.
 
 將兩款原創標誌分別縮到 64 與 16 像素，選色前先看小尺寸的內部留白有沒有糊成一片。
 
-**Sida · Design a simple mascot · 設計簡潔吉祥物**
+**Sida — Design a simple mascot · 設計簡潔吉祥物**
 
 Specify an original cloud mascot and a blue background. Shrink the result to an app icon and see whether the face remains recognizable without extra decoration.
 

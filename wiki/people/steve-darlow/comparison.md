@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Steve Darlow · Select a relevant skill · 挑選對應技能
+# Steve Darlow — Select a relevant skill · 挑選對應技能
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Steve Darlow](README.md) · [Abdelhamid Bakhta](../abdelhamid-bakhta/README.md)
 
@@ -15,7 +15,7 @@ Steve Darlow delegates small routing choices to Jev, including whether a turn ne
 
 Steve Darlow 把小型判斷工作交給 Jev，連當前對話是否需要動用已安裝的技能也列入判斷。
 
-## Compared with Abdelhamid Bakhta · 與 Abdelhamid Bakhta 的作品比較
+## Compared with Abdelhamid Bakhta — 與 Abdelhamid Bakhta 的作品比較
 
 **AbdelStark/awesome-typesafe-jev**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Steve Darlow · Select a relevant skill · 挑選對應技能**
+**Steve Darlow — Select a relevant skill · 挑選對應技能**
 
 Try a one-word acknowledgment and a clear translation request. Check that only the latter suggests a relevant skill.
 
 分別輸入一句簡短的致謝和明確的翻譯要求，檢查是否只有後者才建議使用對應技能。
 
-**Abdelhamid Bakhta · Study typed judgments · 理解有型別的判斷**
+**Abdelhamid Bakhta — Study typed judgments · 理解有型別的判斷**
 
 Read a starter example as a reviewer. Mark where a judgment enters the application and where an unexpected value would be handled.
 

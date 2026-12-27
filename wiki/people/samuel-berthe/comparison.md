@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Samuel Berthe · Benchmark Go code · 評測 Go 程式效能
+# Samuel Berthe — Benchmark Go code · 評測 Go 程式效能
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Samuel Berthe](README.md) · [Matteo Collina](../matteo-collina/README.md)
 
@@ -15,7 +15,7 @@ Samuel Berthe separates Go benchmarking from performance tuning so developers ca
 
 Samuel Berthe 將 Go 基準測試和效能調校分成兩項技能，方便開發者先取得基準數據再調整實作。
 
-## Compared with Matteo Collina · 與 Matteo Collina 的作品比較
+## Compared with Matteo Collina — 與 Matteo Collina 的作品比較
 
 **mcollina/skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Samuel Berthe · Benchmark Go code · 評測 Go 程式效能**
+**Samuel Berthe — Benchmark Go code · 評測 Go 程式效能**
 
 Benchmark two versions of a parser with identical fixtures. Compare time and allocations per operation after checking both return the same output.
 
 用同一組測試資料評估兩版解析器，先確認輸出相同，再比較每次操作耗時與記憶體配置次數。
 
-**Matteo Collina · Review Fastify route documentation · 核對路由說明**
+**Matteo Collina — Review Fastify route documentation · 核對路由說明**
 
 Review a sample JSON route and its reference page. Compare the documented response fields with the result of a local request.
 

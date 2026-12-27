@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# P.S Zhang · Search across paper indexes · 跨索引搜尋論文
+# P.S Zhang — Search across paper indexes · 跨索引搜尋論文
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [P.S Zhang](README.md) · [Joseph Blazick](../joseph-blazick/README.md)
 
@@ -15,7 +15,7 @@ P.S Zhang’s Paper Search MCP brings several scholarly indexes into one search 
 
 P.S Zhang 的 Paper Search MCP 整合多個學術索引並優先使用開放來源。不同索引的搜尋結果可能指向同一篇論文。
 
-## Compared with Joseph Blazick · 與 Joseph Blazick 的作品比較
+## Compared with Joseph Blazick — 與 Joseph Blazick 的作品比較
 
 **blazickjp/arxiv-mcp-server**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**P.S Zhang · Search across paper indexes · 跨索引搜尋論文**
+**P.S Zhang — Search across paper indexes · 跨索引搜尋論文**
 
 Search for one title across two sources. Compare identifiers and publication years before counting the results as distinct works.
 
 在兩個來源搜尋同一標題，先核對識別碼和出版年份，再判斷能否計為不同作品。
 
-**Joseph Blazick · Read one arXiv section · 精讀 arXiv 單一章節**
+**Joseph Blazick — Read one arXiv section · 精讀 arXiv 單一章節**
 
 Pick a paper with an appendix. Locate a formula in its original section and check that the citation refers to the same paper version.
 

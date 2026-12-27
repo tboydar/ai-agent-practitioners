@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Benyou Wang · Catalog medical references · 編目醫學參考資料
+# Benyou Wang — Catalog medical references · 編目醫學參考資料
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Benyou Wang](README.md) · [Song Xinyang](../song-xinyang/README.md)
 
@@ -15,7 +15,7 @@ Benyou Wang shares authorship of a medical reference collection that publishes a
 
 Benyou Wang 共同編寫的醫學參考資源集除了主題索引，也提供專案授權文件。
 
-## Compared with Song Xinyang · 與 Song Xinyang 的作品比較
+## Compared with Song Xinyang — 與 Song Xinyang 的作品比較
 
 **huang-sir1/radiology-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Benyou Wang · Catalog medical references · 編目醫學參考資料**
+**Benyou Wang — Catalog medical references · 編目醫學參考資料**
 
 Prepare a bibliography entry for the collection. Check the author list and license link against the original project before sharing the record.
 
 編寫資源集的書目條目，分享前回查原專案的作者名單與授權連結。
 
-**Song Xinyang · Catalog publication updates · 整理發表後更新**
+**Song Xinyang — Catalog publication updates · 整理發表後更新**
 
 Make a document inventory for a journal club. Verify that submission notes and post-publication updates have separate entries and clear source links.
 

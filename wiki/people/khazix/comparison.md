@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Khazix · Shape long-form Chinese prose · 調整中文長文節奏
+# Khazix — Shape long-form Chinese prose · 調整中文長文節奏
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Khazix](README.md) · [Raymond Hou](../raymond-hou/README.md)
 
@@ -15,7 +15,7 @@ Khazix’s writing skill spells out rules for pacing, narration and words to avo
 
 Khazix 的寫作技能把中文長文的節奏、敘事方式與應避免的用字整理成明確規則。
 
-## Compared with Raymond Hou · 與 Raymond Hou 的作品比較
+## Compared with Raymond Hou — 與 Raymond Hou 的作品比較
 
 **Raymondhou0917/speak-human-tw**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Khazix · Shape long-form Chinese prose · 調整中文長文節奏**
+**Khazix — Shape long-form Chinese prose · 調整中文長文節奏**
 
 Give it scattered notes from your own product launch. Read the opening and final paragraph together to check for a consistent voice and unsupported anecdotes.
 
 用自己發表產品時留下的零散筆記試寫。把首尾兩段放在一起讀，檢查語氣是否一致、有沒有憑空添加的故事。
 
-**Raymond Hou · Localize Traditional Chinese · 調整台灣繁中用語**
+**Raymond Hou — Localize Traditional Chinese · 調整台灣繁中用語**
 
 Revise a customer email with mixed regional terms. Check that the vocabulary reads naturally in Taiwan while dates and prices stay unchanged.
 

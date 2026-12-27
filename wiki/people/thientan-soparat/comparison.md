@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Thientan Soparat · Measure interface accessibility · 實測介面無障礙表現
+# Thientan Soparat — Measure interface accessibility · 實測介面無障礙表現
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Thientan Soparat](README.md) · [Julien Thibeaut](../julien-thibeaut/README.md)
 
@@ -15,7 +15,7 @@ Thientan Soparat pairs design tokens with browser checks that measure contrast a
 
 Thientan Soparat 將設計變數搭配瀏覽器檢查，實測介面在不同狀態下的對比度和鍵盤操作。
 
-## Compared with Julien Thibeaut · 與 Julien Thibeaut 的作品比較
+## Compared with Julien Thibeaut — 與 Julien Thibeaut 的作品比較
 
 **ibelick/skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Thientan Soparat · Measure interface accessibility · 實測介面無障礙表現**
+**Thientan Soparat — Measure interface accessibility · 實測介面無障礙表現**
 
 Try a dialog with a faint focus ring. Confirm the review identifies the affected state and that focus remains visible after the fix.
 
 用焦點外框過淡的對話框測試，確認審查能指出受影響的狀態，修改後每次移動焦點都清楚可見。
 
-**Julien Thibeaut · Plan interface fixes · 規劃介面修正**
+**Julien Thibeaut — Plan interface fixes · 規劃介面修正**
 
 Review a mobile checkout with a clipped button. Check that the plan identifies the affected screen size and gives a way to verify the fix.
 

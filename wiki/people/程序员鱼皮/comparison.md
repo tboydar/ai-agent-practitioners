@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# 程序员鱼皮 · Find a beginner tutorial · 查找入門教學
+# 程序员鱼皮 — Find a beginner tutorial · 查找入門教學
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [程序员鱼皮](README.md) · [Wenyu Chiou](../wenyu-chiou/README.md)
 
@@ -15,7 +15,7 @@
 
 程序员鱼皮 在中文 AI 指南中彙整工具評測、教學與專案案例，讓初學者能從手邊任務找到對應課程。
 
-## Compared with Wenyu Chiou · 與 Wenyu Chiou 的作品比較
+## Compared with Wenyu Chiou — 與 Wenyu Chiou 的作品比較
 
 **WenyuChiou/awesome-agentic-ai-zh**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**程序员鱼皮 · Find a beginner tutorial · 查找入門教學**
+**程序员鱼皮 — Find a beginner tutorial · 查找入門教學**
 
 Pick a personal website exercise. Identify its prerequisites and one visible change that shows the lesson worked.
 
 挑一項個人網頁練習，列出先備條件，指出一個能確認練習成功的畫面變化。
 
-**Wenyu Chiou · Choose a learning route · 挑選學習路線**
+**Wenyu Chiou — Choose a learning route · 挑選學習路線**
 
 Give a designer and a developer the same starting lesson. Ask each to choose the next exercise and explain what skill it builds.
 

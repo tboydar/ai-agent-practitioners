@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Mr omi · Stage a vertical story · 製作直式故事短片
+# Mr omi — Stage a vertical story · 製作直式故事短片
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Mr omi](README.md) · [Lemomo](../lemomo/README.md)
 
@@ -15,7 +15,7 @@ Mr omi’s Claude Animated Shorts places outlined 2D characters in colorful 3D e
 
 Mr omi 的 Claude Animated Shorts 把帶有輪廓線的平面角色放進彩色立體場景，搭配運鏡、配樂與音效製作直式故事短片。
 
-## Compared with Lemomo · 與 Lemomo 的作品比較
+## Compared with Lemomo — 與 Lemomo 的作品比較
 
 **lemomo-ai/lemo-opuscar**
 
@@ -50,13 +50,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Mr omi · Stage a vertical story · 製作直式故事短片**
+**Mr omi — Stage a vertical story · 製作直式故事短片**
 
 Use an original story about a courier crossing a plaza. Play it vertically and check that the character remains visible during the camera move and the narration is audible over the music.
 
 用原創的快遞員穿越廣場故事製作短片。直式播放時，確認運鏡過程仍看得到角色，旁白也沒有被配樂蓋過。
 
-**Lemomo · Adapt a film style · 調整影片風格**
+**Lemomo — Adapt a film style · 調整影片風格**
 
 Use an original story about a paper boat and two brand colors. Compare three shots to see whether the boat and palette stay consistent as the camera moves.
 

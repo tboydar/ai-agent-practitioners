@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Umut Bayraktar · Trace SEO audit rules · 回查 SEO 檢查依據
+# Umut Bayraktar — Trace SEO audit rules · 回查 SEO 檢查依據
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Umut Bayraktar](README.md) · [Agrici Daniel](../agrici-daniel/README.md)
 
@@ -15,7 +15,7 @@ Umut Bayraktar combines a technical SEO command-line checker, agent prompts and 
 
 Umut Bayraktar 整合技術 SEO 命令列檢查、代理提示詞和附來源的參考資料，方便審閱者回查判斷依據。
 
-## Compared with Agrici Daniel · 與 Agrici Daniel 的作品比較
+## Compared with Agrici Daniel — 與 Agrici Daniel 的作品比較
 
 **AgriciDaniel/claude-seo**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Umut Bayraktar · Trace SEO audit rules · 回查 SEO 檢查依據**
+**Umut Bayraktar — Trace SEO audit rules · 回查 SEO 檢查依據**
 
 Compare two sample pages with the same title. Ask which finding applies to each page and trace the recommendation to its cited rule.
 
 準備兩個標題相同的範例頁面，逐頁確認檢查結果，並回查建議所引用的規則。
 
-**Agrici Daniel · Audit product page coverage · 檢查商品頁涵蓋情形**
+**Agrici Daniel — Audit product page coverage · 檢查商品頁涵蓋情形**
 
 Use a sample catalog with one product missing from the sitemap and another missing its price markup. Check that the report distinguishes the two gaps by URL.
 

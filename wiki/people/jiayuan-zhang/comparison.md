@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Jiayuan Zhang · Keep changes focused · 限定修改範圍
+# Jiayuan Zhang — Keep changes focused · 限定修改範圍
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Jiayuan Zhang](README.md) · [Dietrich Gebert](../dietrich-gebert/README.md)
 
@@ -17,7 +17,7 @@ Jiayuan Zhang 把 Andrej Karpathy 的觀察整理成指引，要求代理說出�
 
 **Tools & skills · 工具與技能**　karpathy-guidelines, CLAUDE.md
 
-## Compared with Dietrich Gebert · 與 Dietrich Gebert 的作品比較
+## Compared with Dietrich Gebert — 與 Dietrich Gebert 的作品比較
 
 **DietrichGebert/ponytail**
 
@@ -46,13 +46,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Jiayuan Zhang · Keep changes focused · 限定修改範圍**
+**Jiayuan Zhang — Keep changes focused · 限定修改範圍**
 
 Request a fix for dates that sort incorrectly. Each changed line should address the sort order or test it, leaving date formatting intact.
 
 請代理修正日期排序，逐行檢查差異是否只涉及排序或相關測試，日期顯示格式應保持原樣。
 
-**Dietrich Gebert · Reuse existing components · 優先沿用元件**
+**Dietrich Gebert — Reuse existing components · 優先沿用元件**
 
 Ask for a date picker in a project that already has one. Check whether the proposed change reuses it and handles an empty value.
 

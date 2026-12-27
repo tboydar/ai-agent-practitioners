@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Trevin Chow · Carry review lessons forward · 讓下次規劃沿用審查心得
+# Trevin Chow — Carry review lessons forward · 讓下次規劃沿用審查心得
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Trevin Chow](README.md) · [Alex Newman](../alex-newman/README.md)
 
@@ -15,7 +15,7 @@ Trevin Chow is a coauthor of Compound Engineering with Kieran Klaassen. Their sh
 
 Trevin Chow 和 Kieran Klaassen 共同署名 Compound Engineering。這套流程在審查結束時，記下能供下次規劃沿用的經驗。
 
-## Compared with Alex Newman · 與 Alex Newman 的作品比較
+## Compared with Alex Newman — 與 Alex Newman 的作品比較
 
 **thedotmack/claude-mem**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Trevin Chow · Carry review lessons forward · 讓下次規劃沿用審查心得**
+**Trevin Chow — Carry review lessons forward · 讓下次規劃沿用審查心得**
 
 Save a review note about time zones. Plan a second calendar feature and look for a test that applies the earlier lesson.
 
 保留一則時區審查心得，規劃第二個行事曆功能時，查看測試是否運用了上次的經驗。
 
-**Alex Newman · Recall yesterday’s decision · 找回昨天的決策**
+**Alex Newman — Recall yesterday’s decision · 找回昨天的決策**
 
 Record why a test uses a fixed date. Start a new session and compare the reason it recalls with the original note.
 

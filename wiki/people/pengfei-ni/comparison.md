@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Pengfei Ni · Review before coding · 實作前審查
+# Pengfei Ni — Review before coding · 實作前審查
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Pengfei Ni](README.md) · [Fatih C. Akyon](../fatih-c-akyon/README.md)
 
@@ -15,7 +15,7 @@ Pengfei Ni’s Claude Code collection lets Codex inspect a plan before implement
 
 Pengfei Ni 整理的 Claude Code 技能可在實作前請 Codex 審查計畫，列出問題並保留原有檔案。
 
-## Compared with Fatih C. Akyon · 與 Fatih C. Akyon 的作品比較
+## Compared with Fatih C. Akyon — 與 Fatih C. Akyon 的作品比較
 
 **fcakyon/claude-codex-settings**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Pengfei Ni · Review before coding · 實作前審查**
+**Pengfei Ni — Review before coding · 實作前審查**
 
 Submit a checkout design that omits empty carts. Check the review identifies the missing state and leaves the working tree untouched.
 
 送審一份漏掉空購物車情境的結帳設計，確認審查結果指出遺漏，工作目錄也沒有變動。
 
-**Fatih C. Akyon · Align coding assistants · 統整開發助手設定**
+**Fatih C. Akyon — Align coding assistants · 統整開發助手設定**
 
 Pick one plugin documented for both tools. Give each the same sample task and check for equivalent results and any setup differences.
 

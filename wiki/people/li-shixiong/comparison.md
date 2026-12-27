@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Li Shixiong · Justify a research gap · 論證研究缺口
+# Li Shixiong — Justify a research gap · 論證研究缺口
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Li Shixiong](README.md) · [ganzhi-black](../ganzhi-black/README.md)
 
@@ -15,7 +15,7 @@ Li Shixiong separates the strategist who documents a research gap from the compo
 
 Li Shixiong 把哲學論文寫作拆成兩個角色，先由規劃者整理研究缺口的文獻依據，再由撰稿者依定稿大綱展開論證。
 
-## Compared with ganzhi-black · 與 ganzhi-black 的作品比較
+## Compared with ganzhi-black — 與 ganzhi-black 的作品比較
 
 **ganzhi-black/humanities-thesis-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Li Shixiong · Justify a research gap · 論證研究缺口**
+**Li Shixiong — Justify a research gap · 論證研究缺口**
 
 Supply three texts on free will. Verify the outline cites each position accurately before drafting a response.
 
 提供三篇討論自由意志的文章，先核對大綱對各方立場的引述，再撰寫回應。
 
-**ganzhi-black · Check scholarly terminology · 核對學術術語**
+**ganzhi-black — Check scholarly terminology · 核對學術術語**
 
 Compare a thesis paragraph with its translated abstract. Check that a key term keeps the same meaning and its supporting citation remains attached.
 

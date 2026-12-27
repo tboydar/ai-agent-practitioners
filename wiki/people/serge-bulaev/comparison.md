@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Serge Bulaev · Draft LinkedIn posts and replies · 試寫貼文與回覆
+# Serge Bulaev — Draft LinkedIn posts and replies · 試寫貼文與回覆
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Serge Bulaev](README.md) · [Charlie Hills](../charlie-hills/README.md)
 
@@ -15,7 +15,7 @@ Serge Bulaev’s LinkedIn skills draft posts, comments and replies in a chosen v
 
 Serge Bulaev 的 LinkedIn 技能依指定語氣撰寫貼文、留言與回覆草稿，發布前會等作者確認。
 
-## Compared with Charlie Hills · 與 Charlie Hills 的作品比較
+## Compared with Charlie Hills — 與 Charlie Hills 的作品比較
 
 **charlie947/social-media-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Serge Bulaev · Draft LinkedIn posts and replies · 試寫貼文與回覆**
+**Serge Bulaev — Draft LinkedIn posts and replies · 試寫貼文與回覆**
 
 Provide notes from a completed project and request a post plus a reply to a likely question. Check that both stay in draft form and cite only documented results.
 
 根據結案筆記試寫貼文和一則常見問題的回覆，確認兩者都停在草稿階段，且只提到有紀錄的成果。
 
-**Charlie Hills · Compare social post formats · 比較社群貼文格式**
+**Charlie Hills — Compare social post formats · 比較社群貼文格式**
 
 Provide a small table of post formats, views and replies. Recalculate replies per view for each format and check whether the comparison uses the same denominator throughout.
 

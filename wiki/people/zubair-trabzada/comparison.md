@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Zubair Trabzada · Assess citation readiness · 評估內容可引用性
+# Zubair Trabzada — Assess citation readiness · 評估內容可引用性
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Zubair Trabzada](README.md) · [Agrici Daniel](../agrici-daniel/README.md)
 
@@ -15,7 +15,7 @@ Zubair Trabzada’s GEO toolkit evaluates how easily an AI search service could 
 
 Zubair Trabzada 的 GEO 工具評估網頁內容是否適合被 AI 搜尋服務引用，同時保留傳統 SEO 檢查。
 
-## Compared with Agrici Daniel · 與 Agrici Daniel 的作品比較
+## Compared with Agrici Daniel — 與 Agrici Daniel 的作品比較
 
 **AgriciDaniel/claude-seo**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Zubair Trabzada · Assess citation readiness · 評估內容可引用性**
+**Zubair Trabzada — Assess citation readiness · 評估內容可引用性**
 
 Compare two versions of a help page, one with a direct answer near the top. Check which passages the assessment identifies and keep any prediction separate from observed citations.
 
 比較兩版說明頁，其中一版在開頭直接回答問題。檢查評估指出哪些段落，並將預測與實際被引用的紀錄分開。
 
-**Agrici Daniel · Audit product page coverage · 檢查商品頁涵蓋情形**
+**Agrici Daniel — Audit product page coverage · 檢查商品頁涵蓋情形**
 
 Use a sample catalog with one product missing from the sitemap and another missing its price markup. Check that the report distinguishes the two gaps by URL.
 

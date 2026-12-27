@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Boyang Hu · Verify a rebuilt page · 驗證重建頁面
+# Boyang Hu — Verify a rebuilt page · 驗證重建頁面
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Boyang Hu](README.md) · [Zhihuang Lin](../zhihuang-lin/README.md)
 
@@ -15,7 +15,7 @@ Boyang Hu’s website rebuilding workflow preserves reference material separatel
 
 Boyang Hu 的網站重建流程將參考資料分開保存，再以像素比對檢查重建後的網頁。
 
-## Compared with Zhihuang Lin · 與 Zhihuang Lin 的作品比較
+## Compared with Zhihuang Lin — 與 Zhihuang Lin 的作品比較
 
 **oil-oil/oil-ui**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Boyang Hu · Verify a rebuilt page · 驗證重建頁面**
+**Boyang Hu — Verify a rebuilt page · 驗證重建頁面**
 
 Rebuild your own landing page from an approved snapshot. Compare both versions at phone and desktop widths and document visible differences.
 
 依核准的快照重建自家網站到達頁，分別在手機和桌機寬度比對兩個版本，記錄看得出的差異。
 
-**Zhihuang Lin · Compare three interface directions · 比較三種介面方向**
+**Zhihuang Lin — Compare three interface directions · 比較三種介面方向**
 
 Use the same invoice data in three layouts. Check which one keeps the overdue total visible on a phone and record that choice.
 

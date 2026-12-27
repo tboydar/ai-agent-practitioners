@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Haider Ali Khan · Animate a Remotion title · 製作動態片頭
+# Haider Ali Khan — Animate a Remotion title · 製作動態片頭
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Haider Ali Khan](README.md) · [Bart](../bart/README.md)
 
@@ -15,7 +15,7 @@ Haider Ali Khan combines Remotion spring animation, staggered entrances and word
 
 Haider Ali Khan 的 Claude 剪輯技能整合 Remotion 彈簧動畫、錯開進場的節奏以及逐字字幕時間。
 
-## Compared with Bart · 與 Bart 的作品比較
+## Compared with Bart — 與 Bart 的作品比較
 
 **Barty-Bart/motion-graphics**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Haider Ali Khan · Animate a Remotion title · 製作動態片頭**
+**Haider Ali Khan — Animate a Remotion title · 製作動態片頭**
 
 Animate a three-word title over a voice track. Step through the frames and confirm each word settles before the next scene begins.
 
 配合旁白製作三個詞組的片頭動畫，逐格查看每個詞組是否都在下一幕開始前停穩。
 
-**Bart · Time graphics to narration · 依旁白安排圖像**
+**Bart — Time graphics to narration · 依旁白安排圖像**
 
 Use a recorded walkthrough that mentions three milestones. Check that the graphic for each milestone appears during its corresponding phrase.
 

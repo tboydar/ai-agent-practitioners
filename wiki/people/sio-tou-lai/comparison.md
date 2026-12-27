@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Sio Tou Lai · Assign a development specialist · 指派開發專家
+# Sio Tou Lai — Assign a development specialist · 指派開發專家
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Sio Tou Lai](README.md) · [jnMetaCode](../jnmetacode/README.md)
 
@@ -15,7 +15,7 @@ Sio Tou Lai’s Claude Code collection separates specialist subagents by develop
 
 Sio Tou Lai 依開發職責整理 Claude Code 專業子代理，讓讀者從角色說明把寬泛需求縮小成明確的審查任務。
 
-## Compared with jnMetaCode · 與 jnMetaCode 的作品比較
+## Compared with jnMetaCode — 與 jnMetaCode 的作品比較
 
 **jnMetaCode/agency-agents-zh**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Sio Tou Lai · Assign a development specialist · 指派開發專家**
+**Sio Tou Lai — Assign a development specialist · 指派開發專家**
 
 Choose roles for a slow query and a confusing filter panel. Check that each reviewer asks for different evidence.
 
 分別替緩慢查詢和難懂的篩選面板選擇角色，確認兩名審閱者要求的證據有所區別。
 
-**jnMetaCode · Choose a localized role · 選擇中文專業角色**
+**jnMetaCode — Choose a localized role · 選擇中文專業角色**
 
 Compare the roles of product manager and designer for a checkout change. Check where the requirement ends and the design deliverable begins.
 

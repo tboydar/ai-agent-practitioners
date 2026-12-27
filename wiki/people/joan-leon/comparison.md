@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Joan León · Measure page rendering · 量測頁面繪製速度
+# Joan León — Measure page rendering · 量測頁面繪製速度
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Joan León](README.md) · [Petr Baudis](../petr-baudis/README.md)
 
@@ -15,7 +15,7 @@ Joan León gives agents tested performance snippets with structured results, kee
 
 Joan León 提供經過測試的效能量測程式，讓代理每次用相同方法取得結構化結果。
 
-## Compared with Petr Baudis · 與 Petr Baudis 的作品比較
+## Compared with Petr Baudis — 與 Petr Baudis 的作品比較
 
 **pasky/chrome-cdp-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Joan León · Measure page rendering · 量測頁面繪製速度**
+**Joan León — Measure page rendering · 量測頁面繪製速度**
 
 Replace a large banner image and repeat the same measurement. Compare the largest contentful paint element and timing on both runs.
 
 換掉大型橫幅圖片後重做相同量測，比對兩次最大內容繪製的元素與耗時。
 
-**Petr Baudis · Inspect a live tab · 檢視現有分頁**
+**Petr Baudis — Inspect a live tab · 檢視現有分頁**
 
 Open a local demo and select a filter before inspection. Check that the agent reports the existing selection without reloading the page.
 

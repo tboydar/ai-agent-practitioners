@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# yjz211 · Export editable diagrams · 匯出可編輯圖解
+# yjz211 — Export editable diagrams · 匯出可編輯圖解
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [yjz211](README.md) · [Norman](../norman/README.md)
 
@@ -15,7 +15,7 @@ yjz211 offers separate paths for data charts and modular SVG diagrams, with arch
 
 yjz211 為數據圖表與模組化 SVG 圖解設計不同流程，架構圖還能匯出為可編輯的 PowerPoint 物件。
 
-## Compared with Norman · 與 Norman 的作品比較
+## Compared with Norman — 與 Norman 的作品比較
 
 **N-tongxue/norman-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**yjz211 · Export editable diagrams · 匯出可編輯圖解**
+**yjz211 — Export editable diagrams · 匯出可編輯圖解**
 
 Recreate a three-stage pipeline in a slide. Move the middle block and edit its label without redrawing the other two.
 
 在投影片重畫三階段流程，移動中間的方塊並修改標籤，確認不必重畫另外兩個方塊。
 
-**Norman · Rebuild paper figures · 重製論文插圖**
+**Norman — Rebuild paper figures · 重製論文插圖**
 
 Convert a labeled diagram you own. Change one label in PowerPoint and check the nearby shapes retain their alignment.
 

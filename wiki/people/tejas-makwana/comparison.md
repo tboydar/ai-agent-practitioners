@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Tejas Makwana · Tune motion easing · 微調動畫緩動曲線
+# Tejas Makwana — Tune motion easing · 微調動畫緩動曲線
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Tejas Makwana](README.md) · [Niaz Morshed](../niaz-morshed/README.md)
 
@@ -15,7 +15,7 @@ Tejas Makwana supplies measured easing curves in motionmaxxing so designers can 
 
 Tejas Makwana 在 motionmaxxing 中提供量測過的緩動曲線，方便設計師調整標題與圖形在關鍵影格之間的速度變化。
 
-## Compared with Niaz Morshed · 與 Niaz Morshed 的作品比較
+## Compared with Niaz Morshed — 與 Niaz Morshed 的作品比較
 
 **NiazMorshed2007/reanimate**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Tejas Makwana · Tune motion easing · 微調動畫緩動曲線**
+**Tejas Makwana — Tune motion easing · 微調動畫緩動曲線**
 
 Apply two curves to the same logo entrance. Compare the midpoint positions and confirm that both versions finish on the required beat.
 
 替同一個標誌進場動作套用兩種曲線，比較中途的位置，確認兩版都落在指定節拍上。
 
-**Niaz Morshed · Measure a recorded transition · 量測錄影轉場**
+**Niaz Morshed — Measure a recorded transition · 量測錄影轉場**
 
 Record your own accordion menu opening. Compare the first and final frames of the rebuilt transition with the recording at the same viewport size.
 

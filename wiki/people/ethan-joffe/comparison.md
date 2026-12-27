@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Ethan Joffe · Retrieve cited source lines · 找回引文行號
+# Ethan Joffe — Retrieve cited source lines · 找回引文行號
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Ethan Joffe](README.md) · [Arnav](../arnav/README.md)
 
@@ -15,7 +15,7 @@ Ethan Joffe’s local wiki compiler can return a fact with its source lines and 
 
 Ethan Joffe 的本機 Wiki 編譯工具能在回答時附上來源行號，處理大量文件中斷後也能接續工作。
 
-## Compared with Arnav · 與 Arnav 的作品比較
+## Compared with Arnav — 與 Arnav 的作品比較
 
 **Ar9av/obsidian-wiki**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Ethan Joffe · Retrieve cited source lines · 找回引文行號**
+**Ethan Joffe — Retrieve cited source lines · 找回引文行號**
 
 Compile two reports with different dates. Ask about the later figure and follow the citation to its exact line in the newer report.
 
 編入兩份日期不同的報告，詢問後一份的數據，沿引用連結回查新版報告中的確切行號。
 
-**Arnav · Retrieve a prior solution · 找回先前解法**
+**Arnav — Retrieve a prior solution · 找回先前解法**
 
 Save a bug fix with its explanation. Ask about the same symptom in a fresh session and follow the citation back to the original note.
 

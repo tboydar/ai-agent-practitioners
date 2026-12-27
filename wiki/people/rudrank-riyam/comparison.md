@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Rudrank Riyam · Plan a TestFlight release · 規劃測試版發布
+# Rudrank Riyam — Plan a TestFlight release · 規劃測試版發布
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Rudrank Riyam](README.md) · [Duy Nguyen](../duy-nguyen/README.md)
 
@@ -15,7 +15,7 @@ Rudrank Riyam’s community collection maps App Store Connect operations to dist
 
 Rudrank Riyam 的社群技能集把 App Store Connect 操作分成建置版本、TestFlight 群組與送審資料等獨立技能。
 
-## Compared with Duy Nguyen · 與 Duy Nguyen 的作品比較
+## Compared with Duy Nguyen — 與 Duy Nguyen 的作品比較
 
 **truongduy2611/app-store-preflight-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Rudrank Riyam · Plan a TestFlight release · 規劃測試版發布**
+**Rudrank Riyam — Plan a TestFlight release · 規劃測試版發布**
 
 Prepare a test release plan without uploading. Check its app identifier, build number and tester group against an existing test record.
 
 先擬定測試發布計畫，暫不上傳。比對既有測試紀錄，確認應用程式識別碼、建置編號與測試群組正確。
 
-**Duy Nguyen · Verify App Store settings · 核對 App Store 送審設定**
+**Duy Nguyen — Verify App Store settings · 核對 App Store 送審設定**
 
 Use a sample subscription app missing a description. Verify the report identifies the affected metadata and the relevant rule.
 

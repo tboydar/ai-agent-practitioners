@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Conor Bronsdon · Review wording before editing · 修改前先檢視用字
+# Conor Bronsdon — Review wording before editing · 修改前先檢視用字
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Conor Bronsdon](README.md) · [Siqi Chen](../siqi-chen/README.md)
 
@@ -15,7 +15,7 @@ Conor Bronsdon’s avoid-ai-writing can flag writing patterns without editing th
 
 Conor Bronsdon 的 avoid-ai-writing 可以先保留原稿、標示寫作慣性，再依語氣設定檔協助修訂。
 
-## Compared with Siqi Chen · 與 Siqi Chen 的作品比較
+## Compared with Siqi Chen — 與 Siqi Chen 的作品比較
 
 **blader/humanizer**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Conor Bronsdon · Review wording before editing · 修改前先檢視用字**
+**Conor Bronsdon — Review wording before editing · 修改前先檢視用字**
 
 Run the review on a newsletter you wrote and keep the initial draft. Compare the flagged phrases with the final changes and check that distinctive expressions remain.
 
 用自己的電子報進行檢查並保留初稿，比對標記的詞句與實際修改，確認有個人特色的表達仍然保留。
 
-**Siqi Chen · Edit from a voice sample · 依語氣樣本改稿**
+**Siqi Chen — Edit from a voice sample · 依語氣樣本改稿**
 
 Supply an announcement and a past newsletter. Compare how the opening reads, then confirm that the launch date and quoted customer comment remain intact.
 

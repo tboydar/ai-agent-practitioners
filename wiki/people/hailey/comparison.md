@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Hailey · Animate building assembly · 呈現建築組裝
+# Hailey — Animate building assembly · 呈現建築組裝
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Hailey](README.md) · [Nehal Kanak](../nehal-kanak/README.md)
 
@@ -15,7 +15,7 @@ Hailey builds orbitable Three.js architecture scenes in layers, revealing brickw
 
 Hailey 用 Three.js 建立可旋轉觀看的建築場景，隨組裝過程逐層呈現磚牆、木構架與屋頂細節。
 
-## Compared with Nehal Kanak · 與 Nehal Kanak 的作品比較
+## Compared with Nehal Kanak — 與 Nehal Kanak 的作品比較
 
 **sloemo01/diorama**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Hailey · Animate building assembly · 呈現建築組裝**
+**Hailey — Animate building assembly · 呈現建築組裝**
 
 Preview a small pavilion from two angles. Check that posts appear before the roof and each beam meets its support.
 
 從兩個角度預覽小亭子，確認立柱先於屋頂出現，每根橫梁也確實接到支撐點。
 
-**Nehal Kanak · Compose a miniature scene · 構築微縮場景**
+**Nehal Kanak — Compose a miniature scene · 構築微縮場景**
 
 Build a tabletop garden from simple shapes. Rotate the camera and check that the plants sit on the soil from every angle.
 

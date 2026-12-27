@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Daksh Jaitly · Retire obsolete review advice · 淘汰過時審查建議
+# Daksh Jaitly — Retire obsolete review advice · 淘汰過時審查建議
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Daksh Jaitly](README.md) · [Eoghan Henn](../eoghan-henn/README.md)
 
@@ -15,7 +15,7 @@ Daksh Jaitly’s MEX turns repeated pull request corrections into team rules and
 
 Daksh Jaitly 的 MEX 將 PR 中重複出現的修正意見整理成團隊規則，套用前先與現有程式碼核對。
 
-## Compared with Eoghan Henn · 與 Eoghan Henn 的作品比較
+## Compared with Eoghan Henn — 與 Eoghan Henn 的作品比較
 
 **rebelytics/one-skill-to-rule-them-all**
 
@@ -48,13 +48,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Daksh Jaitly · Retire obsolete review advice · 淘汰過時審查建議**
+**Daksh Jaitly — Retire obsolete review advice · 淘汰過時審查建議**
 
 Use review notes from before and after a library migration. Confirm that the rule for the retired library stays out of the new session.
 
 提供程式庫遷移前後的審查紀錄，確認已停用程式庫的規則不會出現在新的工作階段。
 
-**Eoghan Henn · Learn from repeated corrections · 從重複修正整理規則**
+**Eoghan Henn — Learn from repeated corrections · 從重複修正整理規則**
 
 Correct the same formatting mistake in two sessions. Review whether the proposed rule addresses both corrections without changing unrelated formatting.
 

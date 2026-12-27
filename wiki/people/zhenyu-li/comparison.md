@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Zhenyu Li · Compare source and interpretation · 比對原文與詮釋
+# Zhenyu Li — Compare source and interpretation · 比對原文與詮釋
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Zhenyu Li](README.md) · [花叔](../花叔/README.md)
 
@@ -15,7 +15,7 @@ Zhenyu Li organizes readings from Mao Zedong’s selected writings into seven co
 
 Zhenyu Li 從《毛澤東選集》整理出七種思考模型與十條決策原則。
 
-## Compared with 花叔 · 與 花叔 的作品比較
+## Compared with 花叔 — 與 花叔 的作品比較
 
 **alchaincyf/nuwa-skill**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Zhenyu Li · Compare source and interpretation · 比對原文與詮釋**
+**Zhenyu Li — Compare source and interpretation · 比對原文與詮釋**
 
 Choose one passage and compare it with the corresponding summary. Mark where the interpretation goes beyond the original text.
 
 選一段原文與對應摘要比讀，標出哪些說法屬於後來的詮釋。
 
-**花叔 · Extract decision rules · 整理決策準則**
+**花叔 — Extract decision rules · 整理決策準則**
 
 Use two public interviews about the same design decision. Check that each proposed rule points to an example and that differences between the interviews remain visible.
 

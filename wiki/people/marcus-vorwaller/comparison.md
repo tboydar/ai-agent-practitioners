@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Marcus Vorwaller · Inspect the actual diff · 檢查實際檔案差異
+# Marcus Vorwaller — Inspect the actual diff · 檢查實際檔案差異
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Marcus Vorwaller](README.md) · [Son Nguyen](../son-nguyen/README.md)
 
@@ -15,7 +15,7 @@ Marcus Vorwaller’s Sidecar places diffs, files and task information beside a c
 
 Marcus Vorwaller 的 Sidecar 在命令列代理旁顯示程式差異、檔案與任務資料，方便開發者對照代理回報和實際變動。
 
-## Compared with Son Nguyen · 與 Son Nguyen 的作品比較
+## Compared with Son Nguyen — 與 Son Nguyen 的作品比較
 
 **hoangsonww/Claude-Code-Agent-Monitor**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Marcus Vorwaller · Inspect the actual diff · 檢查實際檔案差異**
+**Marcus Vorwaller — Inspect the actual diff · 檢查實際檔案差異**
 
 Ask for a single label change. Inspect the diff for accidental edits outside the component.
 
 只交辦一處標籤變更，檢查差異，確認元件以外有沒有被意外修改。
 
-**Son Nguyen · Monitor multiple sessions · 監看多個工作階段**
+**Son Nguyen — Monitor multiple sessions · 監看多個工作階段**
 
 Start two sample tasks with different names. Match each tool event to its session and record when the shorter task finishes.
 

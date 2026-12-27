@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Sergey Parfenyuk · Bridge MCP transports · 串接 MCP 傳輸方式
+# Sergey Parfenyuk — Bridge MCP transports · 串接 MCP 傳輸方式
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Sergey Parfenyuk](README.md) · [Timothy Jaeryang Baek](../timothy-jaeryang-baek/README.md)
 
@@ -15,7 +15,7 @@ Sergey Parfenyuk’s mcp-proxy bridges different ways of transporting MCP messag
 
 Sergey Parfenyuk 的 mcp-proxy 串接不同的 MCP 訊息傳輸方式，讓本機程序和遠端服務能交換同一份工具描述。
 
-## Compared with Timothy Jaeryang Baek · 與 Timothy Jaeryang Baek 的作品比較
+## Compared with Timothy Jaeryang Baek — 與 Timothy Jaeryang Baek 的作品比較
 
 **open-webui/mcpo**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Sergey Parfenyuk · Bridge MCP transports · 串接 MCP 傳輸方式**
+**Sergey Parfenyuk — Bridge MCP transports · 串接 MCP 傳輸方式**
 
 Compare the inventory of a demonstration server on both sides of the bridge. Match tool names and required arguments.
 
 在橋接兩端比對示範服務的工具清單，核對名稱與必填參數。
 
-**Timothy Jaeryang Baek · Present tools through OpenAPI · 用 OpenAPI 呈現工具**
+**Timothy Jaeryang Baek — Present tools through OpenAPI · 用 OpenAPI 呈現工具**
 
 Compare a sample unit converter with its generated description. Check that both required units and the numeric input are present.
 

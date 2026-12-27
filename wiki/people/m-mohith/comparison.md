@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# M Mohith · Teach architecture choices · 解說架構取捨
+# M Mohith — Teach architecture choices · 解說架構取捨
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [M Mohith](README.md) · [Eric Zou](../eric-zou/README.md)
 
@@ -15,7 +15,7 @@ M Mohith’s AntiVibe can explain a code path as a lesson or examine the same de
 
 M Mohith 的 AntiVibe 能把一段程式執行路徑整理成教材，也能從架構審查的角度檢視同一份設計。
 
-## Compared with Eric Zou · 與 Eric Zou 的作品比較
+## Compared with Eric Zou — 與 Eric Zou 的作品比較
 
 **EricJujianZou/rederive**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**M Mohith · Teach architecture choices · 解說架構取捨**
+**M Mohith — Teach architecture choices · 解說架構取捨**
 
 Give it a cache lookup function. Check the walkthrough covers misses and the review explains one tradeoff of the chosen fallback.
 
 提供一個快取查詢函式，核對導讀有沒有涵蓋查無資料的分支，審查也要說明備援做法的取捨。
 
-**Eric Zou · Reconstruct a design decision · 推導設計決策**
+**Eric Zou — Reconstruct a design decision · 推導設計決策**
 
 Choose a caching module and explain why it needs an expiration policy. Compare your prediction with the code and one passing test.
 

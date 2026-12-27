@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Haojae · Choose a research figure · 選擇研究圖表
+# Haojae — Choose a research figure · 選擇研究圖表
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Haojae](README.md) · [袁一哲](../袁一哲/README.md)
 
@@ -15,7 +15,7 @@ Haojae’s SciPilot figure skill starts by identifying what a dataset should com
 
 Haojae 的 SciPilot 圖表技能先釐清研究資料要傳達的重點，再選擇圖表類型並繪圖。
 
-## Compared with 袁一哲 · 與 袁一哲 的作品比較
+## Compared with 袁一哲 — 與 袁一哲 的作品比較
 
 **Yuan1z0825/nature-skills**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Haojae · Choose a research figure · 選擇研究圖表**
+**Haojae — Choose a research figure · 選擇研究圖表**
 
 Compare travel times for two routes with the same average. Check that the chart exposes the wider spread and labels the units.
 
 比較平均通勤時間相同的兩條路線，確認圖表能顯示哪條路線的時間分布較分散，並標出單位。
 
-**袁一哲 · Inspect final figure layout · 檢查投稿圖表版面**
+**袁一哲 — Inspect final figure layout · 檢查投稿圖表版面**
 
 Prepare a two-panel chart with a deliberately long legend. Inspect the exported PDF at publication size for clipped labels and mismatched axes.
 

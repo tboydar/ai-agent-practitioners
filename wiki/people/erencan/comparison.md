@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Erencan · Refine App Store keywords · 調整商店關鍵字
+# Erencan — Refine App Store keywords · 調整商店關鍵字
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Erencan](README.md) · [Adam Lyttle](../adam-lyttle/README.md)
 
@@ -15,7 +15,7 @@ Erencan’s App Store skills use Appeeky data to connect keyword research with c
 
 Erencan 的 App Store 技能運用 Appeeky 資料，將關鍵字研究、競品比較及商店頁面中繼資料串連起來。
 
-## Compared with Adam Lyttle · 與 Adam Lyttle 的作品比較
+## Compared with Adam Lyttle — 與 Adam Lyttle 的作品比較
 
 **adamlyttleapps/claude-skill-aso-appstore-screenshots**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Erencan · Refine App Store keywords · 調整商店關鍵字**
+**Erencan — Refine App Store keywords · 調整商店關鍵字**
 
 Review a note-taking app listing. Check that every proposed keyword names an actual feature and that the revised title still reads naturally.
 
 檢視一款筆記應用程式的商店頁面，確認建議關鍵字都對應實際功能，修改後的標題也自然易讀。
 
-**Adam Lyttle · Pair benefits with screenshots · 配對賣點與截圖**
+**Adam Lyttle — Pair benefits with screenshots · 配對賣點與截圖**
 
 Provide screenshots from a calendar app. Check that the image paired with recurring events actually shows the repeat setting.
 

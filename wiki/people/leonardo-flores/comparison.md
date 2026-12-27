@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Leonardo Flores · Hand off API details · 交接 API 規格
+# Leonardo Flores — Hand off API details · 交接 API 規格
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Leonardo Flores](README.md) · [雪踏乌云](../雪踏乌云/README.md)
 
@@ -15,7 +15,7 @@ Leonardo Flores provides distinct handoff templates for API details going to fro
 
 Leonardo Flores 分別為後端交給前端的 API 說明，以及代理工作階段之間的脈絡交接提供範本。
 
-## Compared with 雪踏乌云 · 與 雪踏乌云 的作品比較
+## Compared with 雪踏乌云 — 與 雪踏乌云 的作品比較
 
 **Pluviobyte/rnskill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Leonardo Flores · Hand off API details · 交接 API 規格**
+**Leonardo Flores — Hand off API details · 交接 API 規格**
 
 Prepare a handoff for a new paginated endpoint. Ask a teammate to identify the next-page field and the empty response without opening the source.
 
 替新的分頁端點準備交接文件，請同事不看原始碼就找出下一頁欄位，以及沒有資料時的回應格式。
 
-**雪踏乌云 · Resume a production handoff · 接續製作交接**
+**雪踏乌云 — Resume a production handoff · 接續製作交接**
 
 Hand over a short script and a list of completed assets. Verify that the next session identifies the missing material and preserves the approved version.
 

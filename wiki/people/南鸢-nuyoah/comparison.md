@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# 南鸢 nuyoah · Plan a portrait series · 規劃系列人像
+# 南鸢 nuyoah — Plan a portrait series · 規劃系列人像
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [南鸢 nuyoah](README.md) · [Adrian Punk](../adrian-punk/README.md)
 
@@ -15,7 +15,7 @@
 
 南鸢 nuyoah 在規劃同系列人像變化時，把穩定的五官特徵與每張照片的表情、視線分開描述。
 
-## Compared with Adrian Punk · 與 Adrian Punk 的作品比較
+## Compared with Adrian Punk — 與 Adrian Punk 的作品比較
 
 **adrianpunk/Punk-Posters**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**南鸢 nuyoah · Plan a portrait series · 規劃系列人像**
+**南鸢 nuyoah — Plan a portrait series · 規劃系列人像**
 
 Use an authorized portrait to draft two shot descriptions. Check that both preserve the subject’s features while specifying different gestures.
 
 以已獲授權的肖像擬兩份拍攝說明，確認人物特徵一致，兩個鏡頭的動作則各有不同。
 
-**Adrian Punk · Derive a cover palette · 擷取封面配色**
+**Adrian Punk — Derive a cover palette · 擷取封面配色**
 
 Use your own portrait for a personal cover. Compare the palette with the original and inspect the cutout around the hair.
 

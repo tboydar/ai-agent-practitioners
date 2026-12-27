@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Nicolas Chourrout · Adjust CAD dimensions · 調整模型尺寸
+# Nicolas Chourrout — Adjust CAD dimensions · 調整模型尺寸
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Nicolas Chourrout](README.md) · [earthtojake](../earthtojake/README.md)
 
@@ -15,7 +15,7 @@ Nicolas Chourrout’s CadQuery workflow produces a parametric script alongside a
 
 Nicolas Chourrout 的 CadQuery 流程會產出參數化程式、STL 檔與預覽圖，方便逐次修改尺寸。
 
-## Compared with earthtojake · 與 earthtojake 的作品比較
+## Compared with earthtojake — 與 earthtojake 的作品比較
 
 **earthtojake/text-to-cad**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Nicolas Chourrout · Adjust CAD dimensions · 調整模型尺寸**
+**Nicolas Chourrout — Adjust CAD dimensions · 調整模型尺寸**
 
 Design a pencil tray and widen one compartment. Compare both previews and check the divider thickness stays fixed.
 
 設計一個鉛筆收納盤，加寬其中一格，比對兩版預覽，確認隔板厚度沒有改變。
 
-**earthtojake · Check model dimensions · 核對模型尺寸**
+**earthtojake — Check model dimensions · 核對模型尺寸**
 
 Specify a desk tray with two compartments. Change the overall width and verify that the drawing and model agree on both the width and divider position.
 

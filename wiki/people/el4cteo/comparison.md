@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# EL4CTEO · Optimize one slow function · 加速單一耗時函式
+# EL4CTEO — Optimize one slow function · 加速單一耗時函式
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [EL4CTEO](README.md) · [Erkam Yaman](../erkam-yaman/README.md)
 
@@ -15,7 +15,7 @@ EL4CTEO’s fast-anything isolates slow functions for a Rust rewrite and replays
 
 EL4CTEO 的 fast-anything 挑出耗時函式改用 Rust 實作，再重播記錄下來的呼叫，比對新舊版本的結果。
 
-## Compared with Erkam Yaman · 與 Erkam Yaman 的作品比較
+## Compared with Erkam Yaman — 與 Erkam Yaman 的作品比較
 
 **erkamyaman/rust-anything**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**EL4CTEO · Optimize one slow function · 加速單一耗時函式**
+**EL4CTEO — Optimize one slow function · 加速單一耗時函式**
 
 Try a slow CSV parser with synthetic data. Compare the returned rows for quoted and empty fields before measuring the change in processing time.
 
 用模擬資料測試較慢的 CSV 解析函式，先比對含引號與空白欄位的資料列，再量測處理時間差異。
 
-**Erkam Yaman · Verify a Rust port · 驗證 Rust 改寫結果**
+**Erkam Yaman — Verify a Rust port · 驗證 Rust 改寫結果**
 
 Port a word-count utility and run both versions on an empty file, a multilingual file and a missing path. Compare the counts and exit codes.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# lijigang · Learn through linked questions · 用連貫問答學習
+# lijigang — Learn through linked questions · 用連貫問答學習
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [lijigang](README.md) · [HJ Ding](../hj-ding/README.md)
 
@@ -15,7 +15,7 @@ lijigang’s reading skills can recast a difficult text as linked questions and 
 
 lijigang 的閱讀技能可把艱澀文章整理成一連串問答，分別交代結論、推理步驟與適用範圍。
 
-## Compared with HJ Ding · 與 HJ Ding 的作品比較
+## Compared with HJ Ding — 與 HJ Ding 的作品比較
 
 **917Dhj/DeepPaperNote**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**lijigang · Learn through linked questions · 用連貫問答學習**
+**lijigang — Learn through linked questions · 用連貫問答學習**
 
 Try one dense chapter about caching. Pick a question about invalidation and check that the answer includes both the method and a case where it falls short.
 
 選一章較難讀的快取教材，挑出關於快取失效的問題，檢查回答是否交代做法與一個不適用的情境。
 
-**HJ Ding · Annotate paper figures · 整理論文圖說**
+**HJ Ding — Annotate paper figures · 整理論文圖說**
 
 Import a paper with adjacent charts. Open the note and verify each caption, image and quoted value against the PDF.
 

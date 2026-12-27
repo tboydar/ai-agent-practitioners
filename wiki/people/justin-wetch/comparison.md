@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Justin Wetch · Compare Apple guidelines · 比對 Apple 準則
+# Justin Wetch — Compare Apple guidelines · 比對 Apple 準則
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Justin Wetch](README.md) · [Ivan Morgillo](../ivan-morgillo/README.md)
 
@@ -15,7 +15,7 @@ Justin Wetch organizes Apple interface references by platform and offers an opti
 
 Justin Wetch 依平台整理 Apple 介面設計參考資料，並提供選用的設計修改複審流程。
 
-## Compared with Ivan Morgillo · 與 Ivan Morgillo 的作品比較
+## Compared with Ivan Morgillo — 與 Ivan Morgillo 的作品比較
 
 **hamen/material-3-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Justin Wetch · Compare Apple guidelines · 比對 Apple 準則**
+**Justin Wetch — Compare Apple guidelines · 比對 Apple 準則**
 
 Review the same toolbar on iPhone and iPad. Check each recommendation cites the relevant platform guidance and identifies the affected control.
 
 分別檢視 iPhone 和 iPad 的同一組工具列，確認每項建議都對應該平台的準則與具體控制項。
 
-**Ivan Morgillo · Check Android layouts · 檢查 Android 版面**
+**Ivan Morgillo — Check Android layouts · 檢查 Android 版面**
 
 Preview a settings screen on a phone and tablet. Check that navigation adapts and the bottom control clears the system bar.
 

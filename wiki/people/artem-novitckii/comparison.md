@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Artem Novitckii · Label an exploded view · 標示立體分解圖
+# Artem Novitckii — Label an exploded view · 標示立體分解圖
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Artem Novitckii](README.md) · [Nyxera](../nyxera/README.md)
 
@@ -15,7 +15,7 @@ Artem Novitckii’s breakdown skill separates a product into animated 3D layers 
 
 Artem Novitckii 的 breakdown 技能將產品拆成立體動畫圖層，以引線連接各零件和名稱標籤。
 
-## Compared with Nyxera · 與 Nyxera 的作品比較
+## Compared with Nyxera — 與 Nyxera 的作品比較
 
 **Nyxera0x/cutaway**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Artem Novitckii · Label an exploded view · 標示立體分解圖**
+**Artem Novitckii — Label an exploded view · 標示立體分解圖**
 
 Use an original desk lamp model. Pause at full separation and verify that no label overlaps another or points to the wrong part.
 
 以原創檯燈模型測試，在零件完全展開時暫停，確認標籤互不重疊，引線也都指向正確零件。
 
-**Nyxera · Show an exploded view · 展示立體分解圖**
+**Nyxera — Show an exploded view · 展示立體分解圖**
 
 Use a drawing of a toy clock. Compare its closed silhouette with the drawing and label any imagined interior parts.
 

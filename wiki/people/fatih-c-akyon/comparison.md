@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Fatih C. Akyon · Align coding assistants · 統整開發助手設定
+# Fatih C. Akyon — Align coding assistants · 統整開發助手設定
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Fatih C. Akyon](README.md) · [Pengfei Ni](../pengfei-ni/README.md)
 
@@ -15,7 +15,7 @@ Fatih C. Akyon organizes Claude and Codex settings into optional plugins so a te
 
 Fatih C. Akyon 把 Claude 與 Codex 的設定整理成可選用的外掛，讓團隊自行挑選要共用的技能與自動化流程。
 
-## Compared with Pengfei Ni · 與 Pengfei Ni 的作品比較
+## Compared with Pengfei Ni — 與 Pengfei Ni 的作品比較
 
 **feiskyer/claude-code-settings**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Fatih C. Akyon · Align coding assistants · 統整開發助手設定**
+**Fatih C. Akyon — Align coding assistants · 統整開發助手設定**
 
 Pick one plugin documented for both tools. Give each the same sample task and check for equivalent results and any setup differences.
 
 選一個文件列明兩邊都能使用的外掛，交付相同範例任務，比對輸出是否一致並記下設定差異。
 
-**Pengfei Ni · Review before coding · 實作前審查**
+**Pengfei Ni — Review before coding · 實作前審查**
 
 Submit a checkout design that omits empty carts. Check the review identifies the missing state and leaves the working tree untouched.
 

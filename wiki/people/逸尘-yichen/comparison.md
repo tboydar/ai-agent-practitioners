@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# 逸尘 (Yichen) · Adapt one essay across formats · 將文章改成多種格式
+# 逸尘 (Yichen) — Adapt one essay across formats · 將文章改成多種格式
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [逸尘 (Yichen)](README.md) · [Serge Bulaev](../serge-bulaev/README.md)
 
@@ -15,7 +15,7 @@
 
 逸尘 (Yichen) 將長文寫作、拆分成 X 短貼文與準備 X Articles 草稿各自整理成獨立技能。
 
-## Compared with Serge Bulaev · 與 Serge Bulaev 的作品比較
+## Compared with Serge Bulaev — 與 Serge Bulaev 的作品比較
 
 **sergebulaev/linkedin-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**逸尘 (Yichen) · Adapt one essay across formats · 將文章改成多種格式**
+**逸尘 (Yichen) — Adapt one essay across formats · 將文章改成多種格式**
 
 Adapt your own essay into one article draft and three short posts. Check that each post makes sense independently and preserves the qualifications in the essay.
 
 把自己的文章改成一篇長文草稿與三則短貼文，逐則檢查能否單獨讀懂，並保留原文的適用條件。
 
-**Serge Bulaev · Draft LinkedIn posts and replies · 試寫貼文與回覆**
+**Serge Bulaev — Draft LinkedIn posts and replies · 試寫貼文與回覆**
 
 Provide notes from a completed project and request a post plus a reply to a likely question. Check that both stay in draft form and cite only documented results.
 

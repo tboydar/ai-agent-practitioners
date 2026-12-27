@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Michael Denyer · Verify adapted project rules · 驗證調整後的專案規則
+# Michael Denyer — Verify adapted project rules · 驗證調整後的專案規則
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Michael Denyer](README.md) · [Garry Tan](../garry-tan/README.md)
 
@@ -15,7 +15,7 @@ Michael Denyer adapted Lauren Tan’s pstack for multiple coding agents and reco
 
 Michael Denyer 將 Lauren Tan 的 pstack 調整成多種程式代理可用的版本，另行記錄相較於原專案有哪些規則變更，方便審查者追溯。
 
-## Compared with Garry Tan · 與 Garry Tan 的作品比較
+## Compared with Garry Tan — 與 Garry Tan 的作品比較
 
 **garrytan/gstack**
 
@@ -50,13 +50,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Michael Denyer · Verify adapted project rules · 驗證調整後的專案規則**
+**Michael Denyer — Verify adapted project rules · 驗證調整後的專案規則**
 
 Try a small change to a form validator. Check that the change is verified against valid and invalid examples and that any project-specific review rule is traceable.
 
 小幅修改表單驗證邏輯，確認有效與無效範例都經過驗證，並能追溯專案特有的審查規則。
 
-**Garry Tan · Test features in a browser · 實測功能行為**
+**Garry Tan — Test features in a browser · 實測功能行為**
 
 Try a saved-filter feature. Compare the reviewer’s predictions with what actually survives a browser reload.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Joseph Blazick · Read one arXiv section · 精讀 arXiv 單一章節
+# Joseph Blazick — Read one arXiv section · 精讀 arXiv 單一章節
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Joseph Blazick](README.md) · [P.S Zhang](../p-s-zhang/README.md)
 
@@ -15,7 +15,7 @@ Joseph Blazick’s arXiv server can take a reader from a paper ID to an outline,
 
 Joseph Blazick 的 arXiv 服務能從論文編號查看大綱，再讀取原始 LaTeX 的特定章節，引用資料則來自 arXiv 的書目欄位。
 
-## Compared with P.S Zhang · 與 P.S Zhang 的作品比較
+## Compared with P.S Zhang — 與 P.S Zhang 的作品比較
 
 **openags/paper-search-mcp**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Joseph Blazick · Read one arXiv section · 精讀 arXiv 單一章節**
+**Joseph Blazick — Read one arXiv section · 精讀 arXiv 單一章節**
 
 Pick a paper with an appendix. Locate a formula in its original section and check that the citation refers to the same paper version.
 
 挑一篇附有附錄的論文，定位公式所在的原文章節，確認引用指向相同版本。
 
-**P.S Zhang · Search across paper indexes · 跨索引搜尋論文**
+**P.S Zhang — Search across paper indexes · 跨索引搜尋論文**
 
 Search for one title across two sources. Compare identifiers and publication years before counting the results as distinct works.
 

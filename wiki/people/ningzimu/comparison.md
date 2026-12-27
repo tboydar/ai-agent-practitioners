@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# ningzimu · Build image-based slides · 製作全頁圖像簡報
+# ningzimu — Build image-based slides · 製作全頁圖像簡報
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [ningzimu](README.md) · [forguse MA](../forguse-ma/README.md)
 
@@ -15,7 +15,7 @@ ningzimu’s Codex PPT Skill plans an outline and visual style before generating
 
 ningzimu 的 Codex PPT Skill 先規劃大綱與視覺風格，再為每頁產生整張投影片圖片，最後在本機組成 PowerPoint 檔案。
 
-## Compared with forguse MA · 與 forguse MA 的作品比較
+## Compared with forguse MA — 與 forguse MA 的作品比較
 
 **forguse/ref-to-pptx-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**ningzimu · Build image-based slides · 製作全頁圖像簡報**
+**ningzimu — Build image-based slides · 製作全頁圖像簡報**
 
 Turn a short report into five slides. Open the deck in presentation mode and check whether the smallest chart label remains legible on the projected image.
 
 將短報告做成五張投影片，用放映模式開啟，確認圖表中最小的標籤投影後仍清楚可讀。
 
-**forguse MA · Match a slide reference · 比對參考簡報**
+**forguse MA — Match a slide reference · 比對參考簡報**
 
 Use a two-column reference slide. Compare the exported columns with the preview and edit one heading to check text wrapping.
 

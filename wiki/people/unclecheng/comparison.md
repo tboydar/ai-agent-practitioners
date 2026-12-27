@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Unclecheng · Animate a lesson · 製作教學動畫
+# Unclecheng — Animate a lesson · 製作教學動畫
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Unclecheng](README.md) · [Ryan](../ryan/README.md)
 
@@ -15,7 +15,7 @@ Unclecheng’s teaching workflow starts with explanatory text and produces HTML 
 
 Unclecheng 把科普文字做成 HTML 教學動畫，也提供另一條流程，把現有 HTML 改成動態流程圖。
 
-## Compared with Ryan · 與 Ryan 的作品比較
+## Compared with Ryan — 與 Ryan 的作品比較
 
 **wheresryan22/anatomy**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Unclecheng · Animate a lesson · 製作教學動畫**
+**Unclecheng — Animate a lesson · 製作教學動畫**
 
 Explain the water cycle in three stages. Pause at each transition and ask a learner to name what changes next.
 
 以三個階段說明水循環，每次轉場都暫停，請學習者說出下一步會發生什麼變化。
 
-**Ryan · Explain with moving parts · 用可操作零件解說**
+**Ryan — Explain with moving parts · 用可操作零件解說**
 
 Model a queue with three numbered items. Remove the first item and verify that the other two advance without changing their order.
 

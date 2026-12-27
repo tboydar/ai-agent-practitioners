@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Jack Roberts · Coordinate slides and sites · 統整簡報與網站
+# Jack Roberts — Coordinate slides and sites · 統整簡報與網站
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Jack Roberts](README.md) · [Iven Xu](../iven-xu/README.md)
 
@@ -15,7 +15,7 @@ Jack Roberts’s Power Design applies a shared brand identity through separate s
 
 Jack Roberts 的 Power Design 以同一套品牌識別為基礎，分別套用 HTML 簡報和響應式網站的設計規則。
 
-## Compared with Iven Xu · 與 Iven Xu 的作品比較
+## Compared with Iven Xu — 與 Iven Xu 的作品比較
 
 **feimacode/open-design-agent-kit**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Jack Roberts · Coordinate slides and sites · 統整簡報與網站**
+**Jack Roberts — Coordinate slides and sites · 統整簡報與網站**
 
 Create a title slide and mobile homepage for one brand. Check that the visual identity matches and the headline fits both screens.
 
 替同一品牌製作簡報封面與手機版首頁，核對品牌識別是否一致，並確認兩邊標題都能完整顯示。
 
-**Iven Xu · Share design systems · 共用設計系統**
+**Iven Xu — Share design systems · 共用設計系統**
 
 Apply one visual system to a dashboard and its pitch slide. Compare heading scale, accent colors and button styles.
 

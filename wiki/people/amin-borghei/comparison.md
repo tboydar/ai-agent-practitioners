@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Amin Borghei · Prepare board questions · 準備董事會提問
+# Amin Borghei — Prepare board questions · 準備董事會提問
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Amin Borghei](README.md) · [Chris Brock](../chris-brock/README.md)
 
@@ -15,7 +15,7 @@ Amin Borghei’s role-based collection includes a board preparation workflow tha
 
 Amin Borghei 依職務整理技能，其中的董事會準備流程把指標頁與董事可能提出的問題放在一起。
 
-## Compared with Chris Brock · 與 Chris Brock 的作品比較
+## Compared with Chris Brock — 與 Chris Brock 的作品比較
 
 **cbrock84/headcount**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Amin Borghei · Prepare board questions · 準備董事會提問**
+**Amin Borghei — Prepare board questions · 準備董事會提問**
 
 Supply two quarters of revenue and costs. Trace each figure to its source and look for a question about the biggest change.
 
 提供兩季營收與成本，逐一核對數字來源，並查看提問是否涵蓋變動最大的項目。
 
-**Chris Brock · Assign departmental responsibilities · 分派部門責任**
+**Chris Brock — Assign departmental responsibilities · 分派部門責任**
 
 Plan support for a product launch. Check that each task has one responsible department and that unresolved requests have a clear destination.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# handsomestWei · Organize disclosure materials · 整理技術揭露資料
+# handsomestWei — Organize disclosure materials · 整理技術揭露資料
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [handsomestWei](README.md) · [JOJO](../jojo/README.md)
 
@@ -15,7 +15,7 @@ handsomestWei’s project organizes invention disclosures into editable document
 
 handsomestWei 的專案把發明揭露資料整理成可編輯的文件和圖示，收到補充資料後也能留下修訂紀錄。
 
-## Compared with JOJO · 與 JOJO 的作品比較
+## Compared with JOJO — 與 JOJO 的作品比較
 
 **Fokkyp/SoftwareCopyright-Skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**handsomestWei · Organize disclosure materials · 整理技術揭露資料**
+**handsomestWei — Organize disclosure materials · 整理技術揭露資料**
 
 Use a fictional product description and a corrected sketch. Confirm that the component labels agree across the drawing and draft and that the change is traceable.
 
 提供虛構產品的說明與修正後的草圖，確認圖面和草稿中的元件名稱一致，也能追查這次修改。
 
-**JOJO · Reconcile software records · 核對軟體登記資料**
+**JOJO — Reconcile software records · 核對軟體登記資料**
 
 Use a fictional app with one outdated version label in its manual. Compare the draft documents and verify that the inconsistency is visible before export.
 

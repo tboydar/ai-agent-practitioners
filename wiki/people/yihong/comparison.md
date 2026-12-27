@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Yihong · Compare agent interfaces · 比對代理介面
+# Yihong — Compare agent interfaces · 比對代理介面
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Yihong](README.md) · [Shaun Smith](../shaun-smith/README.md)
 
@@ -15,7 +15,7 @@ Yihong coauthored Bub, where the chat application adds channels and plugins to t
 
 Yihong 共同開發的 Bub 讓聊天應用程式和嵌入式代理共用核心，通訊管道與外掛則由應用程式提供。
 
-## Compared with Shaun Smith · 與 Shaun Smith 的作品比較
+## Compared with Shaun Smith — 與 Shaun Smith 的作品比較
 
 **evalstate/fast-agent**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Yihong · Compare agent interfaces · 比對代理介面**
+**Yihong — Compare agent interfaces · 比對代理介面**
 
 Try the same unit conversion in the app and a small embedded agent. Check the numeric result in both.
 
 在聊天程式和自行嵌入的代理中各做一次相同的單位換算，核對兩邊的數值。
 
-**Shaun Smith · Compare agent configurations · 比較代理設定**
+**Shaun Smith — Compare agent configurations · 比較代理設定**
 
 Ask two configurations to classify the same five notes. Record which labels changed and whether both runs returned five answers.
 

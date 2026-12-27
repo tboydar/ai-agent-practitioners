@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Ole Lehmann · Weigh five perspectives · 權衡五種觀點
+# Ole Lehmann — Weigh five perspectives · 權衡五種觀點
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Ole Lehmann](README.md) · [Udit Akhouri](../udit-akhouri/README.md)
 
@@ -15,7 +15,7 @@ Ole Lehmann adapts the LLM Council method into a Claude skill that collects five
 
 Ole Lehmann 將 LLM Council 方法整理成 Claude 技能，針對同一問題蒐集五種觀點，再提出綜合建議。
 
-## Compared with Udit Akhouri · 與 Udit Akhouri 的作品比較
+## Compared with Udit Akhouri — 與 Udit Akhouri 的作品比較
 
 **UditAkhourii/adhd**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Ole Lehmann · Weigh five perspectives · 權衡五種觀點**
+**Ole Lehmann — Weigh five perspectives · 權衡五種觀點**
 
 Ask whether to hold a workshop online or in person. Check that the recommendation accounts for both the budget and a dissenting view.
 
 詢問工作坊適合線上還是實體舉辦，確認綜合建議同時回應預算限制及反對意見。
 
-**Udit Akhouri · Filter competing ideas · 篩選不同構想**
+**Udit Akhouri — Filter competing ideas · 篩選不同構想**
 
 Ask for ways to shorten checkout. Check that the shortlist combines duplicates and explains the biggest risk of each remaining option.
 

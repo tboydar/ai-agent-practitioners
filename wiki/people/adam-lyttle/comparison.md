@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Adam Lyttle · Pair benefits with screenshots · 配對賣點與截圖
+# Adam Lyttle — Pair benefits with screenshots · 配對賣點與截圖
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Adam Lyttle](README.md) · [Erencan](../erencan/README.md)
 
@@ -15,7 +15,7 @@ Adam Lyttle’s App Store screenshot skill looks for product benefits in an iOS 
 
 Adam Lyttle 的 App Store 截圖技能從 iOS 專案找出產品優點，再依每項優點評比模擬器截圖。
 
-## Compared with Erencan · 與 Erencan 的作品比較
+## Compared with Erencan — 與 Erencan 的作品比較
 
 **appeeky/aso-skills**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Adam Lyttle · Pair benefits with screenshots · 配對賣點與截圖**
+**Adam Lyttle — Pair benefits with screenshots · 配對賣點與截圖**
 
 Provide screenshots from a calendar app. Check that the image paired with recurring events actually shows the repeat setting.
 
 提供行事曆應用程式的截圖，確認用來介紹週期性活動的圖片確實顯示重複設定。
 
-**Erencan · Refine App Store keywords · 調整商店關鍵字**
+**Erencan — Refine App Store keywords · 調整商店關鍵字**
 
 Review a note-taking app listing. Check that every proposed keyword names an actual feature and that the revised title still reads naturally.
 

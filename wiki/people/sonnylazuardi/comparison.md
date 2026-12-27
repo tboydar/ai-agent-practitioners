@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# sonnylazuardi · Edit a Figma frame · 編輯 Figma 畫框
+# sonnylazuardi — Edit a Figma frame · 編輯 Figma 畫框
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [sonnylazuardi](README.md) · [Manav Arya Singh](../manav-arya-singh/README.md)
 
@@ -15,7 +15,7 @@ sonnylazuardi’s TalkToFigma project connects an agent to a Figma file for both
 
 sonnylazuardi 的 TalkToFigma 讓代理讀取與編輯 Figma 檔，審閱者能直接從設計稿確認變更。
 
-## Compared with Manav Arya Singh · 與 Manav Arya Singh 的作品比較
+## Compared with Manav Arya Singh — 與 Manav Arya Singh 的作品比較
 
 **Manavarya09/design-extract**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**sonnylazuardi · Edit a Figma frame · 編輯 Figma 畫框**
+**sonnylazuardi — Edit a Figma frame · 編輯 Figma 畫框**
 
 Duplicate a sample frame and rename one label. Compare the two frames to verify that the edit left the neighboring components alone.
 
 複製一個範例畫框，只改一處標籤，比對兩個畫框，確認旁邊的元件沒有變動。
 
-**Manav Arya Singh · Inventory design tokens · 盤點網站設計變數**
+**Manav Arya Singh — Inventory design tokens · 盤點網站設計變數**
 
 Inspect two buttons on your own site. Trace a shared radius and a differing fill color back to their visible components.
 

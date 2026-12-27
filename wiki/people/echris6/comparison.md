@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# echris6 · Critique a launch film · 審看發表短片
+# echris6 — Critique a launch film · 審看發表短片
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [echris6](README.md) · [Wei Yihao](../wei-yihao/README.md)
 
@@ -15,7 +15,7 @@ echris6 combines generated footage with HTML and GSAP animation, then adds an in
 
 echris6 把生成影片與 HTML、GSAP 動畫合成產品發表短片，再交由獨立的審查者檢視。
 
-## Compared with Wei Yihao · 與 Wei Yihao 的作品比較
+## Compared with Wei Yihao — 與 Wei Yihao 的作品比較
 
 **Vincentwei1021/video-shotcraft**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**echris6 · Critique a launch film · 審看發表短片**
+**echris6 — Critique a launch film · 審看發表短片**
 
 Cut a ten-second product reveal. Have the reviewer flag unreadable titles and verify the revised cut at normal speed.
 
 剪一段十秒的新品亮相畫面，請審查者標出來不及讀完的標題，修改後用正常速度重看。
 
-**Wei Yihao · Edit a launch sequence · 剪輯發表短片**
+**Wei Yihao — Edit a launch sequence · 剪輯發表短片**
 
 Use three screens from your own app. Slow down the feature reveal in the editor and check that the final title still appears at the intended moment.
 

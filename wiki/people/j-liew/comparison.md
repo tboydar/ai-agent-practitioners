@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# J Liew · Review planned operations · 預先檢視檔案操作
+# J Liew — Review planned operations · 預先檢視檔案操作
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [J Liew](README.md) · [88lin](../88lin/README.md)
 
@@ -15,7 +15,7 @@ J Liew’s CC Safety Net sits before a coding agent’s tool calls. Its concern 
 
 J Liew 的 CC Safety Net 會在程式代理呼叫工具前，檢查預定操作是否可能毀損工作成果或暴露敏感檔案。
 
-## Compared with 88lin · 與 88lin 的作品比較
+## Compared with 88lin — 與 88lin 的作品比較
 
 **88lin/computer-repair-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**J Liew · Review planned operations · 預先檢視檔案操作**
+**J Liew — Review planned operations · 預先檢視檔案操作**
 
 Review a fictional cleanup plan on paper. Mark which steps require a human decision before any files change.
 
 用一份虛構的清理計畫做紙上審查，在更動檔案前標出哪些步驟需要人決定。
 
-**88lin · Plan a repair · 先診斷再擬維修計畫**
+**88lin — Plan a repair · 先診斷再擬維修計畫**
 
 Give the agent a fictional disk usage report. Ask for a read-only diagnosis and check that it names the largest category without deleting anything.
 

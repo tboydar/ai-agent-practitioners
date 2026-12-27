@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Thomas Ricouard · Sequence a shared refactor · 安排共用模組重構
+# Thomas Ricouard — Sequence a shared refactor · 安排共用模組重構
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Thomas Ricouard](README.md) · [Antoine van der Lee](../antoine-van-der-lee/README.md)
 
@@ -15,7 +15,7 @@ Thomas Ricouard divides large refactors into bounded tasks and uses dependency a
 
 Thomas Ricouard 把大型重構拆成範圍明確的任務，依照相依關係判斷哪些工作可以並行。
 
-## Compared with Antoine van der Lee · 與 Antoine van der Lee 的作品比較
+## Compared with Antoine van der Lee — 與 Antoine van der Lee 的作品比較
 
 **AvdLee/SwiftUI-Agent-Skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Thomas Ricouard · Sequence a shared refactor · 安排共用模組重構**
+**Thomas Ricouard — Sequence a shared refactor · 安排共用模組重構**
 
 Plan a shared store refactor for two SwiftUI screens. Check that the store contract is settled before either screen depends on it.
 
 規劃兩個 SwiftUI 畫面共用的狀態儲存層重構，確認兩邊開始串接前已先確定共用介面。
 
-**Antoine van der Lee · Review SwiftUI state ownership · 檢查狀態歸屬**
+**Antoine van der Lee — Review SwiftUI state ownership · 檢查狀態歸屬**
 
 Review a form whose parent and child both store the selected date. After editing either control, verify that both display the same date.
 

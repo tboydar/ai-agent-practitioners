@@ -5,7 +5,7 @@
 
 # Jim Liu
 
-[People · 人物](../README.md) · [Compare with Gimi（米未可） · 作品比較與圖解](comparison.md)
+[People · 人物](../README.md) · [Compare with Gimi (米未可) · 作品比較與圖解](comparison.md)
 
 Jim Liu’s article illustrator first identifies passages that need a visual aid, then treats diagram type, drawing style and palette as separate choices.
 

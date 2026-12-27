@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Pedro H. C. Sant'Anna · Review slides against results · 比對簡報與研究結果
+# Pedro H. C. Sant'Anna — Review slides against results · 比對簡報與研究結果
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Pedro H. C. Sant'Anna](README.md) · [Gabberflast](../gabberflast/README.md)
 
@@ -15,7 +15,7 @@ Pedro H. C. Sant'Anna’s academic workflow distributes reviews to specialists a
 
 Pedro H. C. Sant'Anna 的學術工作流程將論文、分析與簡報分派給不同專長的代理審查，再用共通格式彙整結果。
 
-## Compared with Gabberflast · 與 Gabberflast 的作品比較
+## Compared with Gabberflast — 與 Gabberflast 的作品比較
 
 **Gabberflast/academic-pptx-skill**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Pedro H. C. Sant'Anna · Review slides against results · 比對簡報與研究結果**
+**Pedro H. C. Sant'Anna — Review slides against results · 比對簡報與研究結果**
 
 Give reviewers a results table and slides with one outdated value. Check that the combined report identifies the exact slide and source cell.
 
 提供一份結果表和含有一筆過期數據的簡報，確認彙整報告指出正確的頁碼與原始儲存格。
 
-**Gabberflast · Test the slide narrative · 檢查簡報論證脈絡**
+**Gabberflast — Test the slide narrative · 檢查簡報論證脈絡**
 
 Hide the figures in a five-slide presentation and read the titles aloud. Restore the figures and check that each supports its title.
 

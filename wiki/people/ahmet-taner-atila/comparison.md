@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Ahmet Taner Atila · Check market data provenance · 核對市場資料出處
+# Ahmet Taner Atila — Check market data provenance · 核對市場資料出處
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Ahmet Taner Atila](README.md) · [Xbt Lin](../xbt-lin/README.md)
 
@@ -15,7 +15,7 @@ Ahmet Taner Atila’s TradingMCP gives assistants a structured way to look up ma
 
 Ahmet Taner Atila 的 TradingMCP 提供結構化的市場資料查詢，讀者可從標的和觀測時間理解一筆報價。
 
-## Compared with Xbt Lin · 與 Xbt Lin 的作品比較
+## Compared with Xbt Lin — 與 Xbt Lin 的作品比較
 
 **xbtlin/ai-berkshire**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Ahmet Taner Atila · Check market data provenance · 核對市場資料出處**
+**Ahmet Taner Atila — Check market data provenance · 核對市場資料出處**
 
 Compare two historical sample quotes. Check that their units and timestamps match before describing any difference.
 
 比對兩筆歷史範例報價，先核對單位與時間戳記是否相符，再描述差異。
 
-**Xbt Lin · Compare research assumptions · 比較研究假設**
+**Xbt Lin — Compare research assumptions · 比較研究假設**
 
 Give two readers the same fictional annual report. Highlight each claim that depends on an assumption and identify the corresponding source table.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# lewis · Rehearse with presenter notes · 搭配講稿排練簡報
+# lewis — Rehearse with presenter notes · 搭配講稿排練簡報
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [lewis](README.md) · [歸藏](../歸藏/README.md)
 
@@ -15,7 +15,7 @@ lewis built a presenter mode for HTML PPT Studio that places a script, timer and
 
 lewis 為 HTML PPT Studio 製作講者模式，讓逐字稿、計時器與投影片預覽同時顯示在瀏覽器裡。
 
-## Compared with 歸藏 · 與 歸藏 的作品比較
+## Compared with 歸藏 — 與 歸藏 的作品比較
 
 **op7418/guizang-ppt-skill**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**lewis · Rehearse with presenter notes · 搭配講稿排練簡報**
+**lewis — Rehearse with presenter notes · 搭配講稿排練簡報**
 
 Rehearse a three-minute talk with two animated slides. Check the preview against each transition and confirm the timing display stays visible while advancing.
 
 用兩張含動畫的投影片排練三分鐘演講，比對轉場和預覽是否相符，並確認翻頁時仍看得到計時器。
 
-**歸藏 · Deliver a browser presentation · 用瀏覽器進行簡報**
+**歸藏 — Deliver a browser presentation · 用瀏覽器進行簡報**
 
 Build a five-slide talk with one private speaking cue. Open the presenter view and verify that the audience sees the slide without the cue.
 

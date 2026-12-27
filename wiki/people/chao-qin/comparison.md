@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Chao Qin · Direct timed scenes · 安排鏡頭時間
+# Chao Qin — Direct timed scenes · 安排鏡頭時間
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Chao Qin](README.md) · [James Russo](../james-russo/README.md)
 
@@ -15,7 +15,7 @@ Chao Qin approaches short video direction through code. The skill offers several
 
 Chao Qin 用程式碼安排短片鏡頭，提供 Canvas、SVG 等繪圖方式來製作有時間順序的場景。
 
-## Compared with James Russo · 與 James Russo 的作品比較
+## Compared with James Russo — 與 James Russo 的作品比較
 
 **heygen-com/hyperframes**
 
@@ -44,13 +44,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Chao Qin · Direct timed scenes · 安排鏡頭時間**
+**Chao Qin — Direct timed scenes · 安排鏡頭時間**
 
 Storyboard a ten-second logo reveal for a fictional café. Change the opening duration and check that the final title still gets time on screen.
 
 為虛構咖啡店規劃十秒標誌短片，調整開場長度後，確認片尾店名仍有足夠的停留時間。
 
-**James Russo · Time scenes in HTML · 用 HTML 安排場景時間**
+**James Russo — Time scenes in HTML · 用 HTML 安排場景時間**
 
 Place two captions over a short product clip and move only the second one later. Check that the first caption and the video still start on their original frames.
 

@@ -3,7 +3,7 @@
 
 [Home · 首頁](../../../README.md) / [Wiki · 索引](../../index.md)
 
-# Haris Musa · Edit an Excel workbook · 編輯 Excel 活頁簿
+# Haris Musa — Edit an Excel workbook · 編輯 Excel 活頁簿
 
 [All comparisons · 比較文章總覽](../../topics/creators.md) · [Haris Musa](README.md) · [Taylor Wilsdon](../taylor-wilsdon/README.md)
 
@@ -15,7 +15,7 @@ Haris Musa’s Excel server exposes workbook objects such as formulas, tables an
 
 Haris Musa 的 Excel 服務讓 MCP 用戶端操作公式、表格和圖表，修改一個儲存格後還能核對相依內容。
 
-## Compared with Taylor Wilsdon · 與 Taylor Wilsdon 的作品比較
+## Compared with Taylor Wilsdon — 與 Taylor Wilsdon 的作品比較
 
 **taylorwilsdon/google_workspace_mcp**
 
@@ -42,13 +42,13 @@ flowchart TD
 
 ### Try it yourself · 對照練習
 
-**Haris Musa · Edit an Excel workbook · 編輯 Excel 活頁簿**
+**Haris Musa — Edit an Excel workbook · 編輯 Excel 活頁簿**
 
 Add a row to a sample monthly budget. Open the workbook and verify that both the total and the chart include the new row.
 
 在範例月度預算裡加一列，開啟活頁簿確認總計與圖表都納入新增資料。
 
-**Taylor Wilsdon · Connect events and documents · 連結活動與文件**
+**Taylor Wilsdon — Connect events and documents · 連結活動與文件**
 
 Create a fictional meeting brief from a sample event and agenda. Verify the date, title and document reference without sending invitations.
 
